@@ -1,0 +1,152 @@
+{
+  "updated": "2026-12-01T22:50:00+05:30",
+  "items": [
+    {
+      "date": "2026-12-01",
+      "cat": "Google Search Console",
+      "title": "Search Console now shows clicks and queries for Google's AI features",
+      "short": "A new report and a cross-property dashboard help you measure AI search performance.",
+      "summary": "Google is adding click data, query groups and AI impression share to the Generative AI report in Search Console. It is also rolling out a dashboard that combines web, social and video properties so you can see AI Search performance in one place.",
+      "ml": "സെർച്ച് കൺസോളിലെ ജനറേറ്റീവ് AI റിപ്പോർട്ടിൽ ഇനി ക്ലിക്കുകൾ, ക്വറി ഗ്രൂപ്പുകൾ, AI ഇംപ്രഷൻ ഷെയർ എന്നിവ കാണാം. വെബ്, സോഷ്യൽ, വീഡിയോ പ്രോപ്പർട്ടികൾ ഒരുമിച്ച് കാണിക്കുന്ന പുതിയ ഡാഷ്ബോർഡും വരുന്നുണ്ട്.",
+      "why": "Your clients' sites can now see how much traffic AI answers send them. Add it to your monthly SEO reports.",
+      "links": [
+        {
+          "t": "Gen AI click & query data",
+          "u": "https://www.seroundtable.com/google-search-console-generative-ai-data-42650.html"
+        },
+        {
+          "t": "Cross-property dashboard",
+          "u": "https://www.seroundtable.com/google-search-console-cross-property-dashboard-42649.html"
+        },
+        {
+          "t": "AI report click data",
+          "u": "https://searchengineland.com/google-search-console-ai-performance-report-to-get-click-data-503153"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "cat": "Google Ads",
+      "title": "Demand Gen campaigns now need at least $5 a day",
+      "short": "Google Ads is setting a minimum daily budget for Demand Gen.",
+      "summary": "Google Ads is introducing a $5 minimum daily budget for Demand Gen campaigns. Campaigns set below that amount will need a budget change. Check the exact local-currency amount inside your account.",
+      "ml": "ഡിമാൻഡ് ജെൻ കാമ്പെയ്‌നുകൾക്ക് ഗൂഗിൾ ആഡ്സ് പ്രതിദിനം കുറഞ്ഞത് 5 ഡോളർ ബജറ്റ് നിർബന്ധമാക്കുന്നു. ഇതിൽ കുറവുള്ള കാമ്പെയ്‌നുകൾക്ക് ബജറ്റ് മാറ്റേണ്ടി വരും. കൃത്യമായ തുക നിങ്ങളുടെ അക്കൗണ്ടിൽ പരിശോധിക്കുക.",
+      "why": "Small-budget clients running Demand Gen should be checked this week.",
+      "links": [
+        {
+          "t": "Search Engine Land",
+          "u": "https://searchengineland.com/google-ads-introduces-5-daily-minimum-for-demand-gen-campaigns-503169"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "cat": "Google Search",
+      "title": "Google AI Mode checkout now works in India",
+      "short": "Shoppers in India and Australia can buy products directly inside Google Search.",
+      "summary": "AI Mode checkout, built on Google's Universal Commerce Protocol, has expanded from the US to India and Australia. People can now complete a purchase without leaving Search.",
+      "ml": "ഗൂഗിൾ AI മോഡിലെ ചെക്ക്ഔട്ട് സൗകര്യം അമേരിക്കയ്ക്ക് പുറമെ ഇന്ത്യയിലും ഓസ്ട്രേലിയയിലും എത്തി. ഇനി സെർച്ച് വിട്ടുപോകാതെ തന്നെ സാധനങ്ങൾ വാങ്ങാം.",
+      "why": "Online sellers in India should make sure their product feeds in Merchant Center are complete and accurate.",
+      "links": [
+        {
+          "t": "Search Engine Roundtable",
+          "u": "https://www.seroundtable.com/google-ai-mode-checkout-us-australia-india-42654.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "cat": "Google Ads",
+      "title": "New 'featured actions' bar for visitors from search ads",
+      "short": "Google published help docs for a communication bar shown on advertisers' sites.",
+      "summary": "Featured actions show a communication bar on an advertiser's website for visitors who arrive from search ads. Google has published the help documentation explaining how it works.",
+      "ml": "സെർച്ച് പരസ്യം വഴി വെബ്സൈറ്റിൽ വരുന്നവർക്ക് ഒരു കമ്മ്യൂണിക്കേഷൻ ബാർ കാണിക്കുന്ന 'ഫീച്ചേഡ് ആക്ഷൻസ്' സംവിധാനത്തിന്റെ ഹെൽപ്പ് ഡോക്യുമെന്റ് ഗൂഗിൾ പ്രസിദ്ധീകരിച്ചു.",
+      "why": "Worth testing for lead-generation clients once it appears in the account.",
+      "links": [
+        {
+          "t": "Search Engine Roundtable",
+          "u": "https://www.seroundtable.com/google-ads-featured-actions-42655.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "cat": "Google Ads",
+      "title": "Agency and partner verification rules documented",
+      "short": "Google explains how it checks that a partner really is an agency or third party.",
+      "summary": "Google Ads published a document describing how and why it verifies partners who manage accounts for customers as agencies or third-party partners.",
+      "ml": "ഉപഭോക്താക്കളുടെ അക്കൗണ്ടുകൾ മാനേജ് ചെയ്യുന്ന ഏജൻസികളെയും തേർഡ്-പാർട്ടി പാർട്ണർമാരെയും ഗൂഗിൾ എങ്ങനെ വെരിഫൈ ചെയ്യുന്നു എന്ന് വിശദീകരിക്കുന്ന പുതിയ ഡോക്യുമെന്റ് പ്രസിദ്ധീകരിച്ചു.",
+      "why": "Freelancers managing client ad accounts should read it to keep access safe.",
+      "links": [
+        {
+          "t": "Search Engine Roundtable",
+          "u": "https://www.seroundtable.com/google-ads-agency-and-third-party-partner-verification-requirement-42652.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "cat": "SEO",
+      "title": "Study: click-through rate at Google position 1 fell 44% in 2026",
+      "short": "Top rankings bring far fewer clicks than before.",
+      "summary": "An SE Ranking study reports that the click-through rate of the first organic result dropped 44% in 2026, which fits the growth of AI answers in search.",
+      "ml": "2026-ൽ ഗൂഗിളിലെ ഒന്നാം സ്ഥാനത്തെ ഓർഗാനിക് റിസൾട്ടിന്റെ ക്ലിക്ക്-ത്രൂ റേറ്റ് 44% കുറഞ്ഞതായി ഒരു പഠനം പറയുന്നു. സെർച്ചിൽ AI ഉത്തരങ്ങൾ കൂടിയതാണ് കാരണമെന്ന് കരുതപ്പെടുന്നു.",
+      "why": "Rankings alone are no longer enough. Track clicks and leads, not just position.",
+      "links": [
+        {
+          "t": "SE Ranking study",
+          "u": "https://seranking.com/blog/google-organic-ctr-benchmarks/"
+        },
+        {
+          "t": "Search Engine Land",
+          "u": "https://searchengineland.com/google-position-1-ctr-fell-2026-study-503159"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-24",
+      "cat": "Google Search · Coming in December",
+      "title": "Google has announced a December 2026 core update",
+      "short": "The first time Google has announced a core update in advance. It is not live yet.",
+      "summary": "Google pre-announced the December core update on its Search Status Dashboard. It will affect rankings for longer, more complex queries and personalized results. No start date has been given.",
+      "ml": "ഡിസംബർ 2026 കോർ അപ്ഡേറ്റ് ഗൂഗിൾ മുൻകൂട്ടി പ്രഖ്യാപിച്ചു. ദൈർഘ്യമേറിയ ചോദ്യങ്ങളുടെയും വ്യക്തിഗത ഫലങ്ങളുടെയും റാങ്കിംഗിനെ ഇത് ബാധിക്കും. ഇതുവരെ ആരംഭിച്ചിട്ടില്ല, തീയതിയും പറഞ്ഞിട്ടില്ല.",
+      "why": "Take a ranking snapshot of your key pages now so you can compare after the rollout.",
+      "links": [
+        {
+          "t": "Search Engine Land",
+          "u": "https://searchengineland.com/google-preannounced-the-december-2026-core-update-but-it-is-not-live-or-active-yet-502947"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-06",
+      "cat": "Meta Ads",
+      "title": "Meta can add 'detected offers' to your ads automatically",
+      "short": "Discounts found on your website may be shown in your ads. Switch off in Commerce Manager.",
+      "summary": "Meta can pick up discounts from an advertiser's website and other ads and add them to ads. According to a tracker of Meta changes, it can only be switched off in Commerce Manager.",
+      "ml": "നിങ്ങളുടെ വെബ്സൈറ്റിലെയും മറ്റു പരസ്യങ്ങളിലെയും ഡിസ്കൗണ്ടുകൾ മെറ്റ സ്വയം പരസ്യങ്ങളിൽ ചേർക്കാം. ഇത് ഓഫ് ചെയ്യാൻ കൊമേഴ്സ് മാനേജറിൽ മാത്രമേ സാധിക്കൂ എന്നാണ് റിപ്പോർട്ട്.",
+      "why": "If a client runs sales, check that the offers shown in their ads are correct.",
+      "links": [
+        {
+          "t": "Meta Ads updates, Nov 2026",
+          "u": "https://adsuploader.com/blog/meta-ads-updates"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-15",
+      "cat": "Meta Ads",
+      "title": "Meta launches Ads Super Burst and First Impression Ads",
+      "short": "New brand-advertising formats for Facebook and Instagram, plus a new video attention metric.",
+      "summary": "Meta announced Ads Super Burst, First Impression Ads, expanded Reels Trending Ads and a new way to measure video attention. Super Burst is moving to general availability through a phased rollout.",
+      "ml": "ആഡ്സ് സൂപ്പർ ബർസ്റ്റ്, ഫസ്റ്റ് ഇംപ്രഷൻ ആഡ്സ്, വിപുലീകരിച്ച റീൽസ് ട്രെൻഡിംഗ് ആഡ്സ്, വീഡിയോ ശ്രദ്ധ അളക്കാനുള്ള പുതിയ മാർഗം എന്നിവ മെറ്റ പ്രഖ്യാപിച്ചു. സൂപ്പർ ബർസ്റ്റ് ഘട്ടം ഘട്ടമായി എല്ലാവർക്കും ലഭ്യമാകുന്നു.",
+      "why": "Good topic for brand-awareness campaigns around festivals and sales.",
+      "links": [
+        {
+          "t": "Search Engine Land",
+          "u": "https://searchengineland.com/meta-introduces-new-brand-advertising-formats-across-facebook-and-instagram-496608"
+        }
+      ]
+    }
+  ]
+}
