@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T22:50:00+05:30",
+  "updated": "2026-12-03T06:30:00+05:30",
   "items": [
     {
       "date": "2026-12-01",
@@ -25,6 +25,40 @@
       ]
     },
     {
+      "date": "2026-12-02",
+      "cat": "Google Search Console",
+      "title": "Early data: AI Mode and AI Overview click-through rates vary widely",
+      "short": "SEOs comparing the new AI report find CTR depends on the query and content.",
+      "summary": "Search Console now reports clicks from AI Mode and AI Overviews, and early reports from SEOs show very different results. One 10-site sample had a weighted AI CTR of 0.15%, while some sites saw AI CTR higher than normal search. Pages that need an action, like login or support pages, did best.",
+      "ml": "സെർച്ച് കൺസോളിൽ ഇപ്പോൾ AI മോഡ്, AI ഓവർവ്യൂ എന്നിവയിൽ നിന്നുള്ള ക്ലിക്കുകൾ കാണാം. എസ്ഇഒ വിദഗ്ധരുടെ ആദ്യ കണക്കുകളിൽ വലിയ വ്യത്യാസമുണ്ട്: ഒരു 10 സൈറ്റ് സാമ്പിളിൽ ശരാശരി AI CTR 0.15% ആയിരുന്നു, ചില സൈറ്റുകളിൽ സാധാരണ സെർച്ചിനേക്കാൾ കൂടുതലും. ലോഗിൻ, സപ്പോർട്ട് പോലുള്ള ആക്ഷൻ ആവശ്യമുള്ള പേജുകൾക്ക് മികച്ച ഫലം കിട്ടി.",
+      "why": "Check the new report for your clients' sites before promising AI-search traffic; results depend on the type of page.",
+      "links": [
+        {
+          "t": "Search Engine Roundtable",
+          "u": "https://www.seroundtable.com/google-ai-mode-ai-overview-ctr-42658.html"
+        },
+        {
+          "t": "Search Engine Land",
+          "u": "https://searchengineland.com/google-search-console-adds-ai-click-data-query-groups-impression-share-more-503204"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "cat": "Google Ads",
+      "title": "Google Ads testing 'Ad created or edited with AI' disclosure label",
+      "short": "Some ads now show an AI disclosure label in a new format.",
+      "summary": "Google Ads is showing a new label, 'AI Disclosure: Ad created or edited with AI', on some ads, based on a screenshot shared on X. Advertisers can mark assets as AI-generated or AI-edited, and users can see this in the 'How this ad was made' section of My Ad Center.",
+      "ml": "ചില പരസ്യങ്ങളിൽ 'AI Disclosure: Ad created or edited with AI' എന്ന പുതിയ ലേബൽ ഗൂഗിൾ ആഡ്സ് കാണിച്ചു തുടങ്ങി. പരസ്യ അസറ്റുകൾ AI ഉണ്ടാക്കിയതോ എഡിറ്റ് ചെയ്തതോ ആണെന്ന് പരസ്യദാതാക്കൾക്ക് അടയാളപ്പെടുത്താം; ഉപയോക്താക്കൾക്ക് My Ad Center-ലെ 'How this ad was made' ഭാഗത്ത് ഇത് കാണാം.",
+      "why": "If you use AI images or copy in client ads, expect a visible label and set the AI setting honestly.",
+      "links": [
+        {
+          "t": "Search Engine Roundtable",
+          "u": "https://www.seroundtable.com/google-ai-disclosure-ad-label-42656.html"
+        }
+      ]
+    },
+    {
       "date": "2026-12-01",
       "cat": "Google Ads",
       "title": "Demand Gen campaigns now need at least $5 a day",
@@ -40,47 +74,21 @@
       ]
     },
     {
-      "date": "2026-12-01",
-      "cat": "Google Search",
-      "title": "Google AI Mode checkout now works in India",
-      "short": "Shoppers in India and Australia can buy products directly inside Google Search.",
-      "summary": "AI Mode checkout, built on Google's Universal Commerce Protocol, has expanded from the US to India and Australia. People can now complete a purchase without leaving Search.",
-      "ml": "ഗൂഗിൾ AI മോഡിലെ ചെക്ക്ഔട്ട് സൗകര്യം അമേരിക്കയ്ക്ക് പുറമെ ഇന്ത്യയിലും ഓസ്ട്രേലിയയിലും എത്തി. ഇനി സെർച്ച് വിട്ടുപോകാതെ തന്നെ സാധനങ്ങൾ വാങ്ങാം.",
-      "why": "Online sellers in India should make sure their product feeds in Merchant Center are complete and accurate.",
+      "date": "2026-11-24",
+      "cat": "Google Search · Coming in December",
+      "title": "Google has announced a December 2026 core update",
+      "short": "The first time Google has announced a core update in advance. It is not live yet.",
+      "summary": "Google pre-announced the December core update on its Search Status Dashboard. It will affect rankings for longer, more complex queries and personalized results. No start date has been given.",
+      "ml": "ഡിസംബർ 2026 കോർ അപ്ഡേറ്റ് ഗൂഗിൾ മുൻകൂട്ടി പ്രഖ്യാപിച്ചു. ദൈർഘ്യമേറിയ ചോദ്യങ്ങളുടെയും വ്യക്തിഗത ഫലങ്ങളുടെയും റാങ്കിംഗിനെ ഇത് ബാധിക്കും. ഇതുവരെ ആരംഭിച്ചിട്ടില്ല, തീയതിയും പറഞ്ഞിട്ടില്ല.",
+      "why": "Take a ranking snapshot of your key pages now so you can compare after the rollout.",
       "links": [
         {
-          "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/google-ai-mode-checkout-us-australia-india-42654.html"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-01",
-      "cat": "Google Ads",
-      "title": "New 'featured actions' bar for visitors from search ads",
-      "short": "Google published help docs for a communication bar shown on advertisers' sites.",
-      "summary": "Featured actions show a communication bar on an advertiser's website for visitors who arrive from search ads. Google has published the help documentation explaining how it works.",
-      "ml": "സെർച്ച് പരസ്യം വഴി വെബ്സൈറ്റിൽ വരുന്നവർക്ക് ഒരു കമ്മ്യൂണിക്കേഷൻ ബാർ കാണിക്കുന്ന 'ഫീച്ചേഡ് ആക്ഷൻസ്' സംവിധാനത്തിന്റെ ഹെൽപ്പ് ഡോക്യുമെന്റ് ഗൂഗിൾ പ്രസിദ്ധീകരിച്ചു.",
-      "why": "Worth testing for lead-generation clients once it appears in the account.",
-      "links": [
+          "t": "Search Engine Land",
+          "u": "https://searchengineland.com/google-preannounced-the-december-2026-core-update-but-it-is-not-live-or-active-yet-502947"
+        },
         {
-          "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/google-ads-featured-actions-42655.html"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-01",
-      "cat": "Google Ads",
-      "title": "Agency and partner verification rules documented",
-      "short": "Google explains how it checks that a partner really is an agency or third party.",
-      "summary": "Google Ads published a document describing how and why it verifies partners who manage accounts for customers as agencies or third-party partners.",
-      "ml": "ഉപഭോക്താക്കളുടെ അക്കൗണ്ടുകൾ മാനേജ് ചെയ്യുന്ന ഏജൻസികളെയും തേർഡ്-പാർട്ടി പാർട്ണർമാരെയും ഗൂഗിൾ എങ്ങനെ വെരിഫൈ ചെയ്യുന്നു എന്ന് വിശദീകരിക്കുന്ന പുതിയ ഡോക്യുമെന്റ് പ്രസിദ്ധീകരിച്ചു.",
-      "why": "Freelancers managing client ad accounts should read it to keep access safe.",
-      "links": [
-        {
-          "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/google-ads-agency-and-third-party-partner-verification-requirement-42652.html"
+          "t": "Dec 2026 Webmaster Report",
+          "u": "https://www.seroundtable.com/december-2026-google-webmaster-report-42657.html"
         }
       ]
     },
@@ -104,47 +112,66 @@
       ]
     },
     {
-      "date": "2026-11-24",
-      "cat": "Google Search · Coming in December",
-      "title": "Google has announced a December 2026 core update",
-      "short": "The first time Google has announced a core update in advance. It is not live yet.",
-      "summary": "Google pre-announced the December core update on its Search Status Dashboard. It will affect rankings for longer, more complex queries and personalized results. No start date has been given.",
-      "ml": "ഡിസംബർ 2026 കോർ അപ്ഡേറ്റ് ഗൂഗിൾ മുൻകൂട്ടി പ്രഖ്യാപിച്ചു. ദൈർഘ്യമേറിയ ചോദ്യങ്ങളുടെയും വ്യക്തിഗത ഫലങ്ങളുടെയും റാങ്കിംഗിനെ ഇത് ബാധിക്കും. ഇതുവരെ ആരംഭിച്ചിട്ടില്ല, തീയതിയും പറഞ്ഞിട്ടില്ല.",
-      "why": "Take a ranking snapshot of your key pages now so you can compare after the rollout.",
+      "date": "2026-12-01",
+      "cat": "Google Search",
+      "title": "Google AI Mode checkout now works in India",
+      "short": "Shoppers in India and Australia can buy products directly inside Google Search.",
+      "summary": "AI Mode checkout, built on Google's Universal Commerce Protocol, has expanded from the US to India and Australia. People can now complete a purchase without leaving Search.",
+      "ml": "ഗൂഗിൾ AI മോഡിലെ ചെക്ക്ഔട്ട് സൗകര്യം അമേരിക്കയ്ക്ക് പുറമെ ഇന്ത്യയിലും ഓസ്ട്രേലിയയിലും എത്തി. ഇനി സെർച്ച് വിട്ടുപോകാതെ തന്നെ സാധനങ്ങൾ വാങ്ങാം.",
+      "why": "Online sellers in India should make sure their product feeds in Merchant Center are complete and accurate.",
       "links": [
         {
-          "t": "Search Engine Land",
-          "u": "https://searchengineland.com/google-preannounced-the-december-2026-core-update-but-it-is-not-live-or-active-yet-502947"
+          "t": "Search Engine Roundtable",
+          "u": "https://www.seroundtable.com/google-ai-mode-checkout-us-australia-india-42654.html"
         }
       ]
     },
     {
-      "date": "2026-11-06",
-      "cat": "Meta Ads",
-      "title": "Meta can add 'detected offers' to your ads automatically",
-      "short": "Discounts found on your website may be shown in your ads. Switch off in Commerce Manager.",
-      "summary": "Meta can pick up discounts from an advertiser's website and other ads and add them to ads. According to a tracker of Meta changes, it can only be switched off in Commerce Manager.",
-      "ml": "നിങ്ങളുടെ വെബ്സൈറ്റിലെയും മറ്റു പരസ്യങ്ങളിലെയും ഡിസ്കൗണ്ടുകൾ മെറ്റ സ്വയം പരസ്യങ്ങളിൽ ചേർക്കാം. ഇത് ഓഫ് ചെയ്യാൻ കൊമേഴ്സ് മാനേജറിൽ മാത്രമേ സാധിക്കൂ എന്നാണ് റിപ്പോർട്ട്.",
-      "why": "If a client runs sales, check that the offers shown in their ads are correct.",
+      "date": "2026-12-01",
+      "cat": "Google Ads",
+      "title": "Agency and partner verification rules documented",
+      "short": "Google explains how it checks that a partner really is an agency or third party.",
+      "summary": "Google Ads published a document describing how and why it verifies partners who manage accounts for customers as agencies or third-party partners.",
+      "ml": "ഉപഭോക്താക്കളുടെ അക്കൗണ്ടുകൾ മാനേജ് ചെയ്യുന്ന ഏജൻസികളെയും തേർഡ്-പാർട്ടി പാർട്ണർമാരെയും ഗൂഗിൾ എങ്ങനെ വെരിഫൈ ചെയ്യുന്നു എന്ന് വിശദീകരിക്കുന്ന പുതിയ ഡോക്യുമെന്റ് പ്രസിദ്ധീകരിച്ചു.",
+      "why": "Freelancers managing client ad accounts should read it to keep access safe.",
       "links": [
         {
-          "t": "Meta Ads updates, Nov 2026",
-          "u": "https://adsuploader.com/blog/meta-ads-updates"
+          "t": "Search Engine Roundtable",
+          "u": "https://www.seroundtable.com/google-ads-agency-and-third-party-partner-verification-requirement-42652.html"
+        },
+        {
+          "t": "Search Engine Land (Dec 2)",
+          "u": "https://searchengineland.com/google-clarifies-agency-verification-requirements-for-google-partners-503476"
         }
       ]
     },
     {
-      "date": "2026-10-15",
-      "cat": "Meta Ads",
-      "title": "Meta launches Ads Super Burst and First Impression Ads",
-      "short": "New brand-advertising formats for Facebook and Instagram, plus a new video attention metric.",
-      "summary": "Meta announced Ads Super Burst, First Impression Ads, expanded Reels Trending Ads and a new way to measure video attention. Super Burst is moving to general availability through a phased rollout.",
-      "ml": "ആഡ്സ് സൂപ്പർ ബർസ്റ്റ്, ഫസ്റ്റ് ഇംപ്രഷൻ ആഡ്സ്, വിപുലീകരിച്ച റീൽസ് ട്രെൻഡിംഗ് ആഡ്സ്, വീഡിയോ ശ്രദ്ധ അളക്കാനുള്ള പുതിയ മാർഗം എന്നിവ മെറ്റ പ്രഖ്യാപിച്ചു. സൂപ്പർ ബർസ്റ്റ് ഘട്ടം ഘട്ടമായി എല്ലാവർക്കും ലഭ്യമാകുന്നു.",
-      "why": "Good topic for brand-awareness campaigns around festivals and sales.",
+      "date": "2026-12-01",
+      "cat": "Google Ads",
+      "title": "New 'featured actions' bar for visitors from search ads",
+      "short": "Google published help docs for a communication bar shown on advertisers' sites.",
+      "summary": "Featured actions show a communication bar on an advertiser's website for visitors who arrive from search ads. Google has published the help documentation explaining how it works.",
+      "ml": "സെർച്ച് പരസ്യം വഴി വെബ്സൈറ്റിൽ വരുന്നവർക്ക് ഒരു കമ്മ്യൂണിക്കേഷൻ ബാർ കാണിക്കുന്ന 'ഫീച്ചേഡ് ആക്ഷൻസ്' സംവിധാനത്തിന്റെ ഹെൽപ്പ് ഡോക്യുമെന്റ് ഗൂഗിൾ പ്രസിദ്ധീകരിച്ചു.",
+      "why": "Worth testing for lead-generation clients once it appears in the account.",
       "links": [
         {
-          "t": "Search Engine Land",
-          "u": "https://searchengineland.com/meta-introduces-new-brand-advertising-formats-across-facebook-and-instagram-496608"
+          "t": "Search Engine Roundtable",
+          "u": "https://www.seroundtable.com/google-ads-featured-actions-42655.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "cat": "Instagram",
+      "title": "Instagram adds Edits copyright check, saved-post search and more",
+      "short": "SocialBee's Dec 2 tracker lists new Instagram and Edits features for creators.",
+      "summary": "SocialBee's Instagram tracker lists new December features: a 'Check copyright' tool for videos made in Edits, search inside saved posts on iOS, and saving favourite sounds from Apple Music. Longer 90-minute video uploads are being tested with selected creators.",
+      "ml": "ഡിസംബറിലെ പുതിയ ഇൻസ്റ്റാഗ്രാം ഫീച്ചറുകൾ: Edits-ൽ ഉണ്ടാക്കുന്ന വീഡിയോകൾക്ക് 'Check copyright' ടൂൾ, iOS-ൽ സേവ് ചെയ്ത പോസ്റ്റുകൾ തിരയാനുള്ള സൗകര്യം, Apple Music-ൽ നിന്ന് ഇഷ്ടപ്പെട്ട സൗണ്ടുകൾ സേവ് ചെയ്യാം. തിരഞ്ഞെടുത്ത ക്രിയേറ്റർമാരിൽ 90 മിനിറ്റ് വരെയുള്ള വീഡിയോ അപ്‌ലോഡും പരീക്ഷിക്കുന്നു.",
+      "why": "The copyright check helps freelancers avoid reel takedowns for client content.",
+      "links": [
+        {
+          "t": "SocialBee Instagram updates",
+          "u": "https://socialbee.com/blog/instagram-updates/"
         }
       ]
     }
