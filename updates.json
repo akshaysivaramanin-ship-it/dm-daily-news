@@ -1,18 +1,56 @@
 {
-  "updated": "2026-12-04T06:25:12+05:30",
+  "updated": "2026-12-05T06:24:51+05:30",
   "items": [
     {
-      "date": "2026-12-02",
-      "cat": "Instagram",
-      "title": "Meta will stop recommending unlabelled realistic AI content",
-      "short": "Realistic AI posts without a label can lose reach on Instagram and Facebook.",
-      "summary": "Meta says realistic AI images, videos and audio that are not disclosed, and in some cases the profiles posting them, will not be eligible for recommendations. Creators can get eligibility back by adding the label or asking for a review. Clearly cartoon-style content and minor AI edits are exempt, and the label itself does not affect reach.",
-      "ml": "ലേബൽ ഇല്ലാത്ത യഥാർത്ഥമെന്ന് തോന്നുന്ന AI ചിത്രങ്ങൾ, വീഡിയോകൾ, ഓഡിയോ എന്നിവയും ചില സാഹചര്യങ്ങളിൽ അവ പോസ്റ്റ് ചെയ്യുന്ന പ്രൊഫൈലുകളും ഇനി റെക്കമെൻഡ് ചെയ്യില്ലെന്ന് മെറ്റ പറയുന്നു. ലേബൽ ചേർത്തോ റിവ്യൂ ആവശ്യപ്പെട്ടോ ക്രിയേറ്റർമാർക്ക് യോഗ്യത തിരികെ നേടാം. വ്യക്തമായും കാർട്ടൂൺ ശൈലിയിലുള്ള ഉള്ളടക്കത്തിനും ചെറിയ AI എഡിറ്റുകൾക്കും ഇളവുണ്ട്; ലേബൽ തന്നെ റീച്ചിനെ ബാധിക്കില്ല.",
-      "why": "If you use AI visuals or voice in your own or client reels, label them to protect reach.",
+      "date": "2026-12-04",
+      "cat": "Google Ads",
+      "title": "Exact and phrase match ads can now show in AI Overviews and AI Mode",
+      "short": "You do not need broad match for your Search ads to appear in Google's AI answers.",
+      "summary": "Google's help page now says exact and phrase match keywords are eligible in AI Overviews and AI Mode when a search shows direct buying intent. They are not eligible to be matched to broader, exploratory questions. Google confirmed to Search Engine Roundtable that the change is live.",
+      "ml": "ഒരു സെർച്ചിൽ നേരിട്ട് വാങ്ങാനുള്ള ഉദ്ദേശം കാണുമ്പോൾ എക്സാക്റ്റ്, ഫ്രേസ് മാച്ച് കീവേഡ് പരസ്യങ്ങൾക്കും AI Overviews-ലും AI Mode-ലും വരാമെന്ന് ഗൂഗിളിന്റെ ഹെൽപ്പ് പേജ് ഇപ്പോൾ പറയുന്നു. വിശാലമായ, വിവരം തേടുന്ന ചോദ്യങ്ങൾക്ക് ഇവ മാച്ച് ചെയ്യില്ല. ഈ മാറ്റം ലൈവ് ആണെന്ന് ഗൂഗിൾ സെർച്ച് എഞ്ചിൻ റൗണ്ട്ടേബിളിനോട് സ്ഥിരീകരിച്ചു.",
+      "why": "Small advertisers with tight keyword lists may now get AI placements, so check search terms and results.",
       "links": [
         {
-          "t": "MediaNama",
-          "u": "https://medianama.com/2026/12/223-meta-limit-unlabelled-ai-content-instagram-facebook"
+          "t": "Search Engine Roundtable",
+          "u": "https://www.seroundtable.com/google-ads-exact-phrase-match-ai-42680.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-26",
+      "cat": "WhatsApp Business · India",
+      "title": "WhatsApp API users in India face a 31 December INR billing deadline",
+      "short": "Eligible accounts not billed in rupees may stop delivering messages from 1 January 2027.",
+      "summary": "Eligible India-billed WhatsApp Business Platform (API) accounts must move to rupee billing by 31 December 2026. Messages from non-INR accounts will not be delivered from 1 January 2027. One provider says an existing dollar account cannot simply be switched, so ask your service provider what you need to do.",
+      "ml": "ഇന്ത്യയിൽ ബിൽ ചെയ്യുന്ന, യോഗ്യതയുള്ള വാട്സ്ആപ്പ് ബിസിനസ് പ്ലാറ്റ്ഫോം (API) അക്കൗണ്ടുകൾ 2026 ഡിസംബർ 31-നകം രൂപയിലുള്ള ബില്ലിംഗിലേക്ക് മാറണം. 2027 ജനുവരി 1 മുതൽ INR അല്ലാത്ത അക്കൗണ്ടുകളിൽ നിന്നുള്ള സന്ദേശങ്ങൾ ഡെലിവർ ചെയ്യില്ല. നിലവിലുള്ള ഡോളർ അക്കൗണ്ട് നേരിട്ട് മാറ്റാൻ കഴിയില്ലെന്ന് ഒരു പ്രൊവൈഡർ പറയുന്നു; അതിനാൽ എന്ത് ചെയ്യണമെന്ന് നിങ്ങളുടെ സർവീസ് പ്രൊവൈഡറോട് ചോദിക്കുക.",
+      "why": "If you or a client sends OTPs, order alerts or offers through the API, check the billing currency now.",
+      "links": [
+        {
+          "t": "Logic Launch",
+          "u": "https://logiclaunch.in/blog/whatsapp-inr-billing-deadline-31-december-2026-india"
+        },
+        {
+          "t": "Monty Mobile",
+          "u": "https://montymobile.com/blogs/whatsapp-business-api-pricing-in-india-inr-rates-gst-and-the-2026-currency-migration-deadline/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "cat": "Google Search Console",
+      "title": "Search Console now shows clicks and CTR from AI Overviews and AI Mode",
+      "short": "Site owners can finally see how many visits come from Google's AI features.",
+      "summary": "Search Console's generative AI reports now show clicks and click-through rate (CTR), not just impressions. Google is also rolling out 'query groups', which show search themes instead of individual queries, over the coming weeks. StudioHawk notes that AI Overviews and AI Mode are combined into one figure.",
+      "ml": "സെർച്ച് കൺസോളിലെ ജനറേറ്റീവ് AI റിപ്പോർട്ടുകളിൽ ഇനി ഇംപ്രഷനുകൾക്ക് പുറമെ ക്ലിക്കുകളും ക്ലിക്ക്-ത്രൂ റേറ്റും (CTR) കാണാം. ഓരോ ക്വറിക്ക് പകരം സെർച്ച് വിഷയങ്ങൾ കാണിക്കുന്ന 'ക്വറി ഗ്രൂപ്പുകളും' വരും ആഴ്ചകളിൽ ലഭ്യമാകും. AI Overviews-ന്റെയും AI Mode-ന്റെയും കണക്ക് ഒന്നിച്ചാണ് കാണിക്കുന്നതെന്ന് StudioHawk ചൂണ്ടിക്കാട്ടുന്നു.",
+      "why": "You can now report AI-driven traffic to clients with real numbers.",
+      "links": [
+        {
+          "t": "Search Engine Roundtable",
+          "u": "https://www.seroundtable.com/google-search-console-generative-ai-data-42650.html"
+        },
+        {
+          "t": "StudioHawk",
+          "u": "https://studiohawk.com.au/blog/google-search-console-ai-click-data"
         }
       ]
     },
@@ -26,12 +64,61 @@
       "why": "Take a ranking and traffic snapshot of key pages now so you can compare after the rollout.",
       "links": [
         {
-          "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/google-december-2026-core-update-42615.html"
+          "t": "PPC Land",
+          "u": "https://ppc.land/google-preannounces-a-december-core-update-as-ai-overview-links-slide-down/"
         },
         {
           "t": "Search Engine Journal",
           "u": "https://www.searchenginejournal.com/google-december-2026-core-update/598760/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "cat": "Instagram",
+      "title": "Meta will stop recommending unlabelled realistic AI content",
+      "short": "Realistic AI posts without a label can lose reach on Instagram and Facebook.",
+      "summary": "Meta says realistic AI images, videos and audio that are not disclosed, and in some cases the profiles posting them, will not be eligible for recommendations. Creators can get eligibility back by adding the label or asking for a review. Clearly cartoon-style content and minor AI edits are exempt, and the label itself does not affect reach.",
+      "ml": "ലേബൽ ഇല്ലാത്ത യഥാർത്ഥമെന്ന് തോന്നുന്ന AI ചിത്രങ്ങൾ, വീഡിയോകൾ, ഓഡിയോ എന്നിവയും ചില സാഹചര്യങ്ങളിൽ അവ പോസ്റ്റ് ചെയ്യുന്ന പ്രൊഫൈലുകളും ഇനി റെക്കമെൻഡ് ചെയ്യില്ലെന്ന് മെറ്റ പറയുന്നു. ലേബൽ ചേർത്തോ റിവ്യൂ ആവശ്യപ്പെട്ടോ ക്രിയേറ്റർമാർക്ക് യോഗ്യത തിരികെ നേടാം. വ്യക്തമായും കാർട്ടൂൺ ശൈലിയിലുള്ള ഉള്ളടക്കത്തിനും ചെറിയ AI എഡിറ്റുകൾക്കും ഇളവുണ്ട്; ലേബൽ തന്നെ റീച്ചിനെ ബാധിക്കില്ല.",
+      "why": "If you use AI visuals or voice in your own or client reels, label them to protect reach.",
+      "links": [
+        {
+          "t": "MediaNama",
+          "u": "https://medianama.com/2026/12/223-meta-limit-unlabelled-ai-content-instagram-facebook"
+        },
+        {
+          "t": "Technobaboy",
+          "u": "https://technobaboy.com/2026/12/04/instagram-tightens-rules-on-unlabeled-ai-generated-content"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "cat": "Google Search",
+      "title": "Google adds new label options for its 'Add to favorites' button",
+      "short": "Publishers can choose button text for a general, source or creator favourite.",
+      "summary": "Google updated its documentation for the Favorites button, which replaced Preferred Sources and Follow. Sites can now pick a label such as 'Add source to favorites' or 'Add creator to favorites'. Older button code still works, and follower counts that dropped during the move are expected to return next week.",
+      "ml": "Preferred Sources, Follow എന്നിവയ്ക്ക് പകരം വന്ന Favorites ബട്ടണിന്റെ ഡോക്യുമെന്റ് ഗൂഗിൾ പുതുക്കി. 'Add source to favorites', 'Add creator to favorites' തുടങ്ങിയ ലേബലുകൾ ഇനി സൈറ്റുകൾക്ക് തിരഞ്ഞെടുക്കാം. പഴയ ബട്ടൺ കോഡ് തുടർന്നും പ്രവർത്തിക്കും; മാറ്റത്തിനിടെ കുറഞ്ഞ ഫോളോവർ എണ്ണം അടുത്ത ആഴ്ച തിരികെ വരുമെന്നാണ് പ്രതീക്ഷ.",
+      "why": "Bloggers and publishers can add the button to invite loyal readers to favourite their site.",
+      "links": [
+        {
+          "t": "Search Engine Roundtable",
+          "u": "https://www.seroundtable.com/google-updates-favorites-button-documentation-42685.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "cat": "Google Search",
+      "title": "Gemini 4 Neon arrives in AI Mode for paid Google AI subscribers",
+      "short": "Google AI Pro and Ultra users get a newer model option in Search.",
+      "summary": "Google is rolling out its Gemini 4 Neon model in AI Mode, the chat-style part of Google Search. It is available to Google AI Pro and Ultra subscribers as a model option. Google says it is meant to help with complicated questions.",
+      "ml": "ഗൂഗിൾ സെർച്ചിലെ ചാറ്റ് രീതിയിലുള്ള AI Mode-ൽ Gemini 4 Neon മോഡൽ ഗൂഗിൾ ലഭ്യമാക്കിത്തുടങ്ങി. Google AI Pro, Ultra സബ്സ്ക്രൈബർമാർക്ക് ഇത് ഒരു മോഡൽ ഓപ്ഷനായി തിരഞ്ഞെടുക്കാം. സങ്കീർണ്ണമായ ചോദ്യങ്ങൾക്ക് സഹായിക്കാനാണ് ഇതെന്ന് ഗൂഗിൾ പറയുന്നു.",
+      "why": "AI Mode keeps getting more capable, so clear and detailed content matters more.",
+      "links": [
+        {
+          "t": "Search Engine Roundtable",
+          "u": "https://www.seroundtable.com/google-ai-mode-gemini-4-neon-42681.html"
         }
       ]
     },
@@ -51,21 +138,6 @@
       ]
     },
     {
-      "date": "2026-12-02",
-      "cat": "Google Search",
-      "title": "Google Search Live now runs on Gemini 4 Live",
-      "short": "Voice search gets faster replies and on-screen visuals, rolling out globally over weeks.",
-      "summary": "Google's new Gemini 4 Live model now powers Search Live, the voice conversation mode in Search. It will show visual answers such as product comparisons, local results or step-by-step instructions alongside audio. The rollout is global and will take place over the coming weeks.",
-      "ml": "സെർച്ചിലെ വോയ്സ് സംഭാഷണ മോഡായ സെർച്ച് ലൈവ് ഇനി ഗൂഗിളിന്റെ പുതിയ Gemini 4 Live മോഡലിലാണ് പ്രവർത്തിക്കുന്നത്. ശബ്ദ മറുപടിക്കൊപ്പം പ്രോഡക്റ്റ് താരതമ്യം, ലോക്കൽ റിസൾട്ടുകൾ, ഘട്ടം ഘട്ടമായുള്ള നിർദ്ദേശങ്ങൾ തുടങ്ങിയ ദൃശ്യങ്ങളും കാണിക്കും. വരും ആഴ്ചകളിൽ ആഗോളതലത്തിൽ ഇത് ലഭ്യമാകും.",
-      "why": "More people may search by voice and see local results, so keep your Google Business Profile accurate.",
-      "links": [
-        {
-          "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/google-search-live-gemini-4-42668.html"
-        }
-      ]
-    },
-    {
       "date": "2026-12-03",
       "cat": "SEO",
       "title": "Google: a domain's spam history can affect a new site for a while",
@@ -77,66 +149,6 @@
         {
           "t": "Search Engine Roundtable",
           "u": "https://www.seroundtable.com/google-spammy-domain-history-seo-42661.html"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-03",
-      "cat": "SEO",
-      "title": "Google corrects its robots.txt error-handling documentation",
-      "short": "The help page now explains 429, 5xx, DNS and network errors more accurately.",
-      "summary": "Robots.txt is a file that tells search crawlers where they may go. Google updated its documentation on what happens when that file returns errors, and says crawler behaviour itself has not changed. If the file cannot be fetched because of DNS or network problems, Google generally stops crawling the site until it is fixed.",
-      "ml": "സെർച്ച് ക്രോളറുകൾക്ക് സൈറ്റിൽ എവിടെയൊക്കെ പോകാമെന്ന് പറയുന്ന ഫയലാണ് robots.txt. ഈ ഫയൽ എറർ നൽകുമ്പോൾ എന്ത് സംഭവിക്കുമെന്ന ഡോക്യുമെന്റ് ഗൂഗിൾ തിരുത്തി; ക്രോളറിന്റെ പ്രവർത്തനം മാറിയിട്ടില്ലെന്നും പറയുന്നു. DNS അല്ലെങ്കിൽ നെറ്റ്‌വർക്ക് പ്രശ്നം കാരണം ഫയൽ കിട്ടിയില്ലെങ്കിൽ, അത് പരിഹരിക്കുന്നതുവരെ ഗൂഗിൾ സാധാരണയായി സൈറ്റ് ക്രോൾ ചെയ്യുന്നത് നിർത്തും.",
-      "why": "Hosting or DNS problems can stop Google crawling a client's site, so monitor uptime.",
-      "links": [
-        {
-          "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/googlebot-interprets-robots-txt-specifications-42670.html"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-02",
-      "cat": "Meta Ads",
-      "title": "Meta adds 28-day value optimisation for Android app campaigns",
-      "short": "App advertisers can now optimise for in-app spending over four weeks, not just one.",
-      "summary": "Meta added a 28-day window to value optimisation for in-app purchases, and the 7-day option stays. It is live for eligible Android app campaigns, while iOS is still in testing. Meta suggests testing for at least four weeks and says results are not guaranteed.",
-      "ml": "ഇൻ-ആപ്പ് പർച്ചേസുകൾക്കുള്ള വാല്യൂ ഒപ്റ്റിമൈസേഷനിൽ മെറ്റ 28 ദിവസത്തെ വിൻഡോ ചേർത്തു; 7 ദിവസത്തെ ഓപ്ഷനും തുടരും. യോഗ്യതയുള്ള ആൻഡ്രോയിഡ് ആപ്പ് കാമ്പെയ്‌നുകളിൽ ഇത് ലഭ്യമാണ്, iOS-ൽ ഇപ്പോഴും പരീക്ഷണത്തിലാണ്. കുറഞ്ഞത് നാല് ആഴ്ച ടെസ്റ്റ് ചെയ്യാൻ മെറ്റ നിർദ്ദേശിക്കുന്നു; ഫലം ഉറപ്പില്ലെന്നും പറയുന്നു.",
-      "why": "Anyone running app-install ads can test whether the longer window brings higher-value users.",
-      "links": [
-        {
-          "t": "PPC Land",
-          "u": "https://ppc.land/meta-lets-android-app-ads-chase-four-weeks-of-in-app-spending-not-one/"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-03",
-      "cat": "Meta Ads",
-      "title": "EU says Meta failed to protect users from scam ads",
-      "short": "A preliminary finding could lead to a large fine; it is not a final decision.",
-      "summary": "The European Commission preliminarily found that Meta breached the Digital Services Act over scam ads on Facebook and Instagram. Measures it lists include advertiser verification and better detection. No fine has been imposed, and Meta can reply before a final decision.",
-      "ml": "ഫേസ്ബുക്കിലെയും ഇൻസ്റ്റാഗ്രാമിലെയും തട്ടിപ്പ് പരസ്യങ്ങളുടെ കാര്യത്തിൽ മെറ്റ ഡിജിറ്റൽ സർവീസസ് ആക്ട് ലംഘിച്ചതായി യൂറോപ്യൻ കമ്മീഷൻ പ്രാഥമികമായി കണ്ടെത്തി. പരസ്യദാതാക്കളുടെ വെരിഫിക്കേഷൻ, മെച്ചപ്പെട്ട കണ്ടെത്തൽ സംവിധാനം തുടങ്ങിയ നടപടികൾ കമ്മീഷൻ പറയുന്നു. ഇതുവരെ പിഴ ചുമത്തിയിട്ടില്ല; അന്തിമ തീരുമാനത്തിന് മുമ്പ് മെറ്റയ്ക്ക് മറുപടി നൽകാം.",
-      "why": "It is an EU case, but it shows why honest ad claims and verified accounts matter.",
-      "links": [
-        {
-          "t": "PPC Land",
-          "u": "https://ppc.land/meta-faces-eu-fine-of-up-to-6-over-scam-ads-on-facebook-and-instagram/"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-03",
-      "cat": "Google Search",
-      "title": "Some creators lost Google Search Profile followers during a change",
-      "short": "Google says earlier follows should reappear in about a week or so.",
-      "summary": "Some publishers and creators saw followers disappear from their Google Search Profiles. Google is merging 'Preferred Sources' and 'Follows' into a new Favorites feature and is still moving the data. Google's Rajan Patel said previous follows should return in the next week or so.",
-      "ml": "ചില പബ്ലിഷർമാരുടെയും ക്രിയേറ്റർമാരുടെയും ഗൂഗിൾ സെർച്ച് പ്രൊഫൈലുകളിൽ നിന്ന് ഫോളോവേഴ്സ് അപ്രത്യക്ഷമായി. 'Preferred Sources', 'Follows' എന്നിവ ഗൂഗിൾ പുതിയ Favorites ഫീച്ചറിലേക്ക് ലയിപ്പിക്കുകയാണ്, ഡാറ്റ മാറ്റം പൂർത്തിയായിട്ടില്ല. പഴയ ഫോളോകൾ ഒരാഴ്ചയ്ക്കുള്ളിൽ തിരികെ വരുമെന്ന് ഗൂഗിളിന്റെ രാജൻ പട്ടേൽ പറഞ്ഞു.",
-      "why": "If your or a client's follower count dropped, wait a week before worrying.",
-      "links": [
-        {
-          "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/lost-followers-google-search-profile-favorites-42678.html"
         }
       ]
     }
