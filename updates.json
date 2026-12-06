@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-05T06:24:51+05:30",
+  "updated": "2026-12-06T06:24:15+05:30",
   "items": [
+    {
+      "date": "2026-12-05",
+      "cat": "Google Ads",
+      "title": "New Performance Max campaigns now pull website images by default",
+      "short": "Google can use pictures from your landing pages unless you opt out for that campaign.",
+      "summary": "From 4 December, image extraction is switched on by default for newly created Performance Max campaigns, even if the account-level 'Dynamic images' setting is off. Existing campaigns keep their settings, and you can opt out campaign by campaign. PPC Land notes that Google's help page and API reference did not yet mention the change.",
+      "ml": "ഡിസംബർ 4 മുതൽ പുതുതായി ഉണ്ടാക്കുന്ന Performance Max ക്യാമ്പെയ്നുകളിൽ ഇമേജ് എക്സ്ട്രാക്ഷൻ ഡിഫോൾട്ടായി ഓൺ ആയിരിക്കും; അക്കൗണ്ട് തലത്തിലെ 'Dynamic images' സെറ്റിംഗ് ഓഫ് ആണെങ്കിലും ഇത് ബാധകമാണ്. നിലവിലുള്ള ക്യാമ്പെയ്നുകളുടെ സെറ്റിംഗ്സ് മാറില്ല, ഓരോ ക്യാമ്പെയ്നിലും വേണമെങ്കിൽ ഒഴിവാകാം. ഗൂഗിളിന്റെ ഹെൽപ്പ് പേജിലും API റഫറൻസിലും ഈ മാറ്റം ഇതുവരെ പറഞ്ഞിട്ടില്ലെന്ന് PPC Land ചൂണ്ടിക്കാട്ടുന്നു.",
+      "why": "Check the image setting on every new campaign so unwanted or unlicensed website pictures do not appear in client ads.",
+      "links": [
+        {
+          "t": "PPC Land",
+          "u": "https://ppc.land/googles-off-switch-for-website-images-no-longer-covers-new-pmax-campaigns/"
+        }
+      ]
+    },
     {
       "date": "2026-12-04",
       "cat": "Google Ads",
@@ -13,6 +28,25 @@
         {
           "t": "Search Engine Roundtable",
           "u": "https://www.seroundtable.com/google-ads-exact-phrase-match-ai-42680.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-24",
+      "cat": "Google Search · Coming in December",
+      "title": "December 2026 core update is announced, with no start date yet",
+      "short": "Google says a core update is due in December, with no start date announced yet.",
+      "summary": "Google announced the December core update in advance. It aims to improve how Search understands longer and more complex questions, and personalised results, in all languages and locations. No exact start date had been given in the reports we checked up to 5 December.",
+      "ml": "ഡിസംബറിലെ കോർ അപ്ഡേറ്റ് ഗൂഗിൾ മുൻകൂട്ടി പ്രഖ്യാപിച്ചു. ദൈർഘ്യമേറിയതും സങ്കീർണ്ണവുമായ ചോദ്യങ്ങൾ സെർച്ച് മനസ്സിലാക്കുന്ന രീതിയും വ്യക്തിഗത ഫലങ്ങളും മെച്ചപ്പെടുത്തുകയാണ് ലക്ഷ്യം; എല്ലാ ഭാഷകൾക്കും രാജ്യങ്ങൾക്കും ബാധകമാണ്. ഡിസംബർ 5 വരെ ഞങ്ങൾ പരിശോധിച്ച റിപ്പോർട്ടുകളിൽ കൃത്യമായ ആരംഭ തീയതി ഉണ്ടായിരുന്നില്ല.",
+      "why": "Take a ranking and traffic snapshot of key pages now so you can compare after the rollout.",
+      "links": [
+        {
+          "t": "PPC Land",
+          "u": "https://ppc.land/google-preannounces-a-december-core-update-as-ai-overview-links-slide-down/"
+        },
+        {
+          "t": "Search Engine Journal",
+          "u": "https://www.searchenginejournal.com/google-december-2026-core-update/598760/"
         }
       ]
     },
@@ -55,25 +89,6 @@
       ]
     },
     {
-      "date": "2026-11-24",
-      "cat": "Google Search · Coming in December",
-      "title": "December 2026 core update is announced, with no start date yet",
-      "short": "Google says a core update is scheduled for December. Our sources show no rollout yet.",
-      "summary": "Google announced the December core update in advance. It focuses on how Search understands longer and more complex questions and on personalised results, and applies to all languages and locations. No exact start date has been given.",
-      "ml": "ഡിസംബറിലെ കോർ അപ്ഡേറ്റ് ഗൂഗിൾ മുൻകൂട്ടി പ്രഖ്യാപിച്ചു. ദൈർഘ്യമേറിയതും സങ്കീർണ്ണവുമായ ചോദ്യങ്ങൾ സെർച്ച് മനസ്സിലാക്കുന്ന രീതിയിലും വ്യക്തിഗത ഫലങ്ങളിലുമാണ് ഇത് ശ്രദ്ധിക്കുന്നത്; എല്ലാ ഭാഷകൾക്കും രാജ്യങ്ങൾക്കും ബാധകമാണ്. കൃത്യമായ ആരംഭ തീയതി പറഞ്ഞിട്ടില്ല.",
-      "why": "Take a ranking and traffic snapshot of key pages now so you can compare after the rollout.",
-      "links": [
-        {
-          "t": "PPC Land",
-          "u": "https://ppc.land/google-preannounces-a-december-core-update-as-ai-overview-links-slide-down/"
-        },
-        {
-          "t": "Search Engine Journal",
-          "u": "https://www.searchenginejournal.com/google-december-2026-core-update/598760/"
-        }
-      ]
-    },
-    {
       "date": "2026-12-02",
       "cat": "Instagram",
       "title": "Meta will stop recommending unlabelled realistic AI content",
@@ -94,61 +109,69 @@
     },
     {
       "date": "2026-12-04",
-      "cat": "Google Search",
-      "title": "Google adds new label options for its 'Add to favorites' button",
-      "short": "Publishers can choose button text for a general, source or creator favourite.",
-      "summary": "Google updated its documentation for the Favorites button, which replaced Preferred Sources and Follow. Sites can now pick a label such as 'Add source to favorites' or 'Add creator to favorites'. Older button code still works, and follower counts that dropped during the move are expected to return next week.",
-      "ml": "Preferred Sources, Follow എന്നിവയ്ക്ക് പകരം വന്ന Favorites ബട്ടണിന്റെ ഡോക്യുമെന്റ് ഗൂഗിൾ പുതുക്കി. 'Add source to favorites', 'Add creator to favorites' തുടങ്ങിയ ലേബലുകൾ ഇനി സൈറ്റുകൾക്ക് തിരഞ്ഞെടുക്കാം. പഴയ ബട്ടൺ കോഡ് തുടർന്നും പ്രവർത്തിക്കും; മാറ്റത്തിനിടെ കുറഞ്ഞ ഫോളോവർ എണ്ണം അടുത്ത ആഴ്ച തിരികെ വരുമെന്നാണ് പ്രതീക്ഷ.",
-      "why": "Bloggers and publishers can add the button to invite loyal readers to favourite their site.",
+      "cat": "YouTube",
+      "title": "YouTube drops fully AI-made songs from subscription payouts",
+      "short": "Fully AI-generated tracks will no longer earn from Premium and Music subscription money.",
+      "summary": "YouTube will exclude fully AI-generated tracks from its music subscription royalties, though they are not banned and may still earn ad revenue if they meet monetisation rules. It will also favour human-made music in recommendations. A new tool helps participating artists find AI copies of their singing voices.",
+      "ml": "പൂർണ്ണമായും AI നിർമ്മിച്ച പാട്ടുകളെ YouTube മ്യൂസിക് സബ്സ്ക്രിപ്ഷൻ റോയൽറ്റിയിൽ നിന്ന് ഒഴിവാക്കും. അവ നിരോധിക്കുന്നില്ല; മോണിറ്റൈസേഷൻ നിയമങ്ങൾ പാലിച്ചാൽ പരസ്യ വരുമാനം തുടർന്നും ലഭിക്കാം. റെക്കമെൻഡേഷനുകളിൽ മനുഷ്യർ നിർമ്മിച്ച സംഗീതത്തിന് മുൻഗണന നൽകും; പങ്കാളികളായ ഗായകർക്ക് സ്വന്തം ശബ്ദത്തിന്റെ AI പകർപ്പുകൾ കണ്ടെത്താൻ പുതിയ ടൂളും ഉണ്ട്.",
+      "why": "Creators relying on AI-made music should not count on subscription income or easy recommendations.",
       "links": [
         {
-          "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/google-updates-favorites-button-documentation-42685.html"
+          "t": "Business Standard",
+          "u": "https://www.business-standard.com/amp/technology/tech-news/youtube-to-stop-subscription-payouts-for-fully-ai-generated-music-126120500286_1.html"
+        },
+        {
+          "t": "Music Business Worldwide",
+          "u": "https://www.musicbusinessworldwide.com/youtube-is-cutting-fully-ai-generated-tracks-out-of-its-subscription-payouts-and-launching-a-tool-to-detect-ai-clones-of-artists-singing-voices/"
         }
       ]
     },
     {
       "date": "2026-12-03",
-      "cat": "Google Search",
-      "title": "Gemini 4 Neon arrives in AI Mode for paid Google AI subscribers",
-      "short": "Google AI Pro and Ultra users get a newer model option in Search.",
-      "summary": "Google is rolling out its Gemini 4 Neon model in AI Mode, the chat-style part of Google Search. It is available to Google AI Pro and Ultra subscribers as a model option. Google says it is meant to help with complicated questions.",
-      "ml": "ഗൂഗിൾ സെർച്ചിലെ ചാറ്റ് രീതിയിലുള്ള AI Mode-ൽ Gemini 4 Neon മോഡൽ ഗൂഗിൾ ലഭ്യമാക്കിത്തുടങ്ങി. Google AI Pro, Ultra സബ്സ്ക്രൈബർമാർക്ക് ഇത് ഒരു മോഡൽ ഓപ്ഷനായി തിരഞ്ഞെടുക്കാം. സങ്കീർണ്ണമായ ചോദ്യങ്ങൾക്ക് സഹായിക്കാനാണ് ഇതെന്ന് ഗൂഗിൾ പറയുന്നു.",
-      "why": "AI Mode keeps getting more capable, so clear and detailed content matters more.",
+      "cat": "Meta Ads",
+      "title": "EU says Meta failed to protect users from scam ads",
+      "short": "A preliminary finding could lead to a large fine and stricter checks on advertisers.",
+      "summary": "The European Commission has preliminarily found that Meta broke the EU's Digital Services Act by not doing enough against scam ads on Facebook and Instagram. Its suggested fixes include advertiser verification and better scam detection. This is not a final decision, and Meta can reply before any fine.",
+      "ml": "ഫേസ്ബുക്കിലെയും ഇൻസ്റ്റഗ്രാമിലെയും തട്ടിപ്പ് പരസ്യങ്ങൾ തടയാൻ വേണ്ടത്ര ചെയ്യാതെ മെറ്റ യൂറോപ്യൻ യൂണിയന്റെ Digital Services Act ലംഘിച്ചുവെന്ന് യൂറോപ്യൻ കമ്മീഷൻ പ്രാഥമികമായി കണ്ടെത്തി. അഡ്വർടൈസർ വെരിഫിക്കേഷനും മെച്ചപ്പെട്ട തട്ടിപ്പ് കണ്ടെത്തലും അവർ നിർദ്ദേശിക്കുന്ന പരിഹാരങ്ങളിൽ ഉൾപ്പെടുന്നു. ഇത് അന്തിമ തീരുമാനമല്ല; പിഴ ചുമത്തുന്നതിന് മുമ്പ് മെറ്റയ്ക്ക് മറുപടി നൽകാം.",
+      "why": "It is an EU case, but advertisers should keep their business details and ad claims clean in case checks get tighter.",
       "links": [
         {
-          "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/google-ai-mode-gemini-4-neon-42681.html"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-02",
-      "cat": "SEO",
-      "title": "Google updates AI search guide: basic SEO over 'AEO/GEO hacks'",
-      "short": "Google merged its AI features documentation and tells site owners to focus on SEO basics.",
-      "summary": "Google combined its documents about AI features in Search into its AI optimisation guide. The guide says to put foundational SEO ahead of 'AEO/GEO hacks', keep information accurate and up to date, and use Search Console data to monitor visibility. It also covers how to control the way content appears in AI features.",
-      "ml": "സെർച്ചിലെ AI ഫീച്ചറുകളെക്കുറിച്ചുള്ള ഡോക്യുമെന്റുകൾ ഗൂഗിൾ അവരുടെ AI ഒപ്റ്റിമൈസേഷൻ ഗൈഡിൽ ഒന്നിപ്പിച്ചു. 'AEO/GEO ഹാക്കുകളേക്കാൾ' അടിസ്ഥാന എസ്ഇഒയ്ക്ക് മുൻഗണന നൽകാനും വിവരങ്ങൾ കൃത്യവും പുതിയതുമായി സൂക്ഷിക്കാനും സെർച്ച് കൺസോൾ ഡാറ്റ നോക്കി വിസിബിലിറ്റി വിലയിരുത്താനും ഗൈഡ് പറയുന്നു. AI ഫീച്ചറുകളിൽ ഉള്ളടക്കം എങ്ങനെ കാണിക്കണമെന്ന് നിയന്ത്രിക്കുന്നതും ഇതിലുണ്ട്.",
-      "why": "Students and freelancers can learn solid SEO first and be careful with 'AI ranking tricks'.",
-      "links": [
+          "t": "PPC Land",
+          "u": "https://ppc.land/meta-faces-eu-fine-of-up-to-6-over-scam-ads-on-facebook-and-instagram/"
+        },
         {
-          "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/google-search-consolidated-ai-documentation-42667.html"
+          "t": "Help Net Security",
+          "u": "https://www.helpnetsecurity.com/2026/12/04/meta-scam-ads-facebook-instagram-eu-dsa/"
         }
       ]
     },
     {
       "date": "2026-12-03",
-      "cat": "SEO",
-      "title": "Google: a domain's spam history can affect a new site for a while",
-      "short": "Check an old domain's past before you buy it.",
-      "summary": "Google's John Mueller said spam on a domain in the past can still affect it for a while, even after cleanup or a change of owner. Recovery may take more work and time. He advises checking a domain's history on the Internet Archive (Wayback Machine) before buying it.",
-      "ml": "ഒരു ഡൊമെയ്നിൽ മുമ്പുണ്ടായിരുന്ന സ്പാം, വൃത്തിയാക്കിയാലും ഉടമ മാറിയാലും, കുറച്ചുകാലം അതിനെ ബാധിക്കാമെന്ന് ഗൂഗിളിന്റെ ജോൺ മുള്ളർ പറഞ്ഞു. തിരിച്ചുവരാൻ കൂടുതൽ പരിശ്രമവും സമയവും വേണ്ടിവരാം. ഡൊമെയ്ൻ വാങ്ങുന്നതിന് മുമ്പ് Internet Archive (Wayback Machine) വഴി അതിന്റെ ചരിത്രം പരിശോധിക്കാൻ അദ്ദേഹം ഉപദേശിക്കുന്നു.",
-      "why": "It can save a small business from paying for a domain that struggles to rank.",
+      "cat": "YouTube Ads",
+      "title": "Google launches YouTube Insights for trend and creator research",
+      "short": "A new tool helps advertisers spot rising trends, creators and products on YouTube.",
+      "summary": "YouTube Insights replaces and expands the older Insights Finder. It uses Google AI to show emerging trends, the creators driving conversations and details about your audiences, with brand presence measurement in beta. It is rolling out to eligible advertisers and agencies, and Google's post does not list countries.",
+      "ml": "പഴയ Insights Finder-ന് പകരം കൂടുതൽ സൗകര്യങ്ങളോടെ YouTube Insights വന്നു. പുതിയ ട്രെൻഡുകൾ, ചർച്ചകൾക്ക് നേതൃത്വം നൽകുന്ന ക്രിയേറ്റർമാർ, നിങ്ങളുടെ ഓഡിയൻസ് എന്നിവയെക്കുറിച്ച് ഗൂഗിൾ AI വിവരങ്ങൾ നൽകും; ബ്രാൻഡ് സാന്നിധ്യം അളക്കുന്ന ഫീച്ചർ ബീറ്റയിലാണ്. യോഗ്യരായ അഡ്വർടൈസർമാർക്കും ഏജൻസികൾക്കുമാണ് ഇത് ലഭ്യമാക്കുന്നത്; രാജ്യങ്ങളുടെ പട്ടിക ഗൂഗിളിന്റെ പോസ്റ്റിൽ ഇല്ല.",
+      "why": "If your account has access, it can help with video ideas and choosing creators to work with.",
+      "links": [
+        {
+          "t": "Google Ads & Commerce Blog",
+          "u": "https://blog.google/products/ads-commerce/youtube-insights-launch/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "cat": "Google Merchant Center",
+      "title": "Merchant Center can now create a shipping policy for you",
+      "short": "Online sellers can answer a few questions and get a ready shipping policy.",
+      "summary": "Search Engine Roundtable reports a Merchant Center feature that builds a shipping policy from a few questions and appears to use AI. Setup starts with one country, and you can preview how shoppers will see it on Google. The report does not say who has access, and you can still upload your own policy.",
+      "ml": "ഏതാനും ചോദ്യങ്ങളിൽ നിന്ന് ഷിപ്പിംഗ് പോളിസി തയ്യാറാക്കുന്ന ഒരു Merchant Center ഫീച്ചർ (AI ഉപയോഗിക്കുന്നതായി തോന്നുന്നു) സെർച്ച് എഞ്ചിൻ റൗണ്ട്ടേബിൾ റിപ്പോർട്ട് ചെയ്യുന്നു. ഒരു രാജ്യത്തിൽ നിന്നാണ് സെറ്റപ്പ് തുടങ്ങുന്നത്; ഷോപ്പർമാർക്ക് ഗൂഗിളിൽ ഇത് എങ്ങനെ കാണുമെന്ന് പ്രിവ്യൂ ചെയ്യാം. ആർക്കൊക്കെ ലഭ്യമാണെന്ന് റിപ്പോർട്ടിൽ ഇല്ല; സ്വന്തം പോളിസി അപ്‌ലോഡ് ചെയ്യാനും കഴിയും.",
+      "why": "Small online shops can set up shipping details faster, but should check that the generated text matches what they really offer.",
       "links": [
         {
           "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/google-spammy-domain-history-seo-42661.html"
+          "u": "https://www.seroundtable.com/google-merchant-center-generate-your-shipping-policy-42669.html"
         }
       ]
     }
