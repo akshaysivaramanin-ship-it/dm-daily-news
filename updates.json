@@ -1,18 +1,60 @@
 {
-  "updated": "2026-12-06T06:24:15+05:30",
+  "updated": "2026-12-07T06:19:49+05:30",
   "items": [
     {
-      "date": "2026-12-05",
+      "date": "2026-12-01",
       "cat": "Google Ads",
-      "title": "New Performance Max campaigns now pull website images by default",
-      "short": "Google can use pictures from your landing pages unless you opt out for that campaign.",
-      "summary": "From 4 December, image extraction is switched on by default for newly created Performance Max campaigns, even if the account-level 'Dynamic images' setting is off. Existing campaigns keep their settings, and you can opt out campaign by campaign. PPC Land notes that Google's help page and API reference did not yet mention the change.",
-      "ml": "ഡിസംബർ 4 മുതൽ പുതുതായി ഉണ്ടാക്കുന്ന Performance Max ക്യാമ്പെയ്നുകളിൽ ഇമേജ് എക്സ്ട്രാക്ഷൻ ഡിഫോൾട്ടായി ഓൺ ആയിരിക്കും; അക്കൗണ്ട് തലത്തിലെ 'Dynamic images' സെറ്റിംഗ് ഓഫ് ആണെങ്കിലും ഇത് ബാധകമാണ്. നിലവിലുള്ള ക്യാമ്പെയ്നുകളുടെ സെറ്റിംഗ്സ് മാറില്ല, ഓരോ ക്യാമ്പെയ്നിലും വേണമെങ്കിൽ ഒഴിവാകാം. ഗൂഗിളിന്റെ ഹെൽപ്പ് പേജിലും API റഫറൻസിലും ഈ മാറ്റം ഇതുവരെ പറഞ്ഞിട്ടില്ലെന്ന് PPC Land ചൂണ്ടിക്കാട്ടുന്നു.",
-      "why": "Check the image setting on every new campaign so unwanted or unlicensed website pictures do not appear in client ads.",
+      "title": "Google Ads can add a Call or WhatsApp bar to your website for ad visitors",
+      "short": "The new 'featured actions' bar is on by default for eligible campaigns, and you can opt out.",
+      "summary": "When someone clicks your Search ad in the Google app, Google can show a bar at the top of your page to call, message on WhatsApp or request a demo. Eligible campaigns with a communication conversion goal get it automatically, and you can turn it off in Account settings. It is a beta for a limited number of advertisers.",
+      "ml": "ഗൂഗിൾ ആപ്പിൽ നിങ്ങളുടെ സെർച്ച് പരസ്യം ക്ലിക്ക് ചെയ്ത് എത്തുന്നവർക്ക്, വെബ്സൈറ്റിന്റെ മുകളിൽ കോൾ ചെയ്യാനോ വാട്സ്ആപ്പിൽ മെസേജ് അയക്കാനോ ഡെമോ ആവശ്യപ്പെടാനോ ഉള്ള ഒരു ബാർ ഗൂഗിളിന് കാണിക്കാം. കമ്യൂണിക്കേഷൻ കൺവേർഷൻ ലക്ഷ്യമുള്ള യോഗ്യമായ ക്യാമ്പെയ്നുകളിൽ ഇത് സ്വയം ഓൺ ആകും; Account settings-ൽ ഓഫ് ചെയ്യാം. ഇത് പരിമിതമായ അഡ്വർടൈസർമാർക്കുള്ള ബീറ്റയാണ്.",
+      "why": "Lead-generation clients should check this setting, because it changes what visitors see on their landing page.",
+      "links": [
+        {
+          "t": "Search Engine Roundtable",
+          "u": "https://seroundtable.com/google-ads-featured-actions-42655.html"
+        },
+        {
+          "t": "PPC News Feed",
+          "u": "https://ppcnewsfeed.com/ppc-news/2026-12/google-ads-introduces-featured-actions/"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-24",
+      "cat": "Google Search · Coming in December",
+      "title": "December 2026 core update is announced, with no start date yet",
+      "short": "Google says a core update is due in December, with no start date announced yet.",
+      "summary": "Google announced the December core update in advance. It aims to improve how Search understands longer and more complex questions, and personalised results, in all languages and locations. No exact start date had been given in the latest reports we checked.",
+      "ml": "ഡിസംബറിലെ കോർ അപ്ഡേറ്റ് ഗൂഗിൾ മുൻകൂട്ടി പ്രഖ്യാപിച്ചു. ദൈർഘ്യമേറിയതും സങ്കീർണ്ണവുമായ ചോദ്യങ്ങൾ സെർച്ച് മനസ്സിലാക്കുന്ന രീതിയും വ്യക്തിഗത ഫലങ്ങളും മെച്ചപ്പെടുത്തുകയാണ് ലക്ഷ്യം; എല്ലാ ഭാഷകൾക്കും രാജ്യങ്ങൾക്കും ബാധകമാണ്. ഞങ്ങൾ പരിശോധിച്ച ഏറ്റവും പുതിയ റിപ്പോർട്ടുകളിൽ കൃത്യമായ ആരംഭ തീയതി ഉണ്ടായിരുന്നില്ല.",
+      "why": "Take a ranking and traffic snapshot of key pages now so you can compare after the rollout.",
       "links": [
         {
           "t": "PPC Land",
-          "u": "https://ppc.land/googles-off-switch-for-website-images-no-longer-covers-new-pmax-campaigns/"
+          "u": "https://ppc.land/google-preannounces-a-december-core-update-as-ai-overview-links-slide-down/"
+        },
+        {
+          "t": "Search Engine Journal",
+          "u": "https://www.searchenginejournal.com/google-december-2026-core-update/598760/"
+        },
+        {
+          "t": "Search Engine Roundtable",
+          "u": "https://www.seroundtable.com/december-2026-google-webmaster-report-42657.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "cat": "SEO",
+      "title": "Google's Search team: SEO is not dying, but it is becoming more strategic",
+      "short": "Googlers say useful, original content matters more than whether AI or a person wrote it.",
+      "summary": "In an interview with SEO consultant Aleyda Solis, John Mueller, Martin Splitt and Daniel Waisberg said AI is not killing SEO. They said Google does not particularly care whether content is written by AI or humans, as long as it offers real value and unique insights. They advised following your own data instead of AI hype.",
+      "ml": "AI വന്നതുകൊണ്ട് SEO ഇല്ലാതാകുന്നില്ല, പക്ഷേ അത് കൂടുതൽ സ്ട്രാറ്റജിക് ആകുകയാണെന്ന് ഗൂഗിളിലെ John Mueller, Martin Splitt, Daniel Waisberg എന്നിവർ Aleyda Solis-നുള്ള അഭിമുഖത്തിൽ പറഞ്ഞു. യഥാർത്ഥ മൂല്യവും പുതിയ ഉൾക്കാഴ്ചകളും ഉണ്ടെങ്കിൽ ഉള്ളടക്കം AI ആണോ മനുഷ്യനാണോ എഴുതിയത് എന്നത് ഗൂഗിളിന് പ്രധാനമല്ല. AI ഹൈപ്പിന് പിന്നാലെ പോകാതെ സ്വന്തം ഡാറ്റ നോക്കണമെന്നും അവർ ഉപദേശിച്ചു.",
+      "why": "Students should build business and audience understanding, not just publish large amounts of AI text.",
+      "links": [
+        {
+          "t": "Search Engine Roundtable",
+          "u": "https://seroundtable.com/google-search-interview-2027-42695.html"
         }
       ]
     },
@@ -32,21 +74,17 @@
       ]
     },
     {
-      "date": "2026-11-24",
-      "cat": "Google Search · Coming in December",
-      "title": "December 2026 core update is announced, with no start date yet",
-      "short": "Google says a core update is due in December, with no start date announced yet.",
-      "summary": "Google announced the December core update in advance. It aims to improve how Search understands longer and more complex questions, and personalised results, in all languages and locations. No exact start date had been given in the reports we checked up to 5 December.",
-      "ml": "ഡിസംബറിലെ കോർ അപ്ഡേറ്റ് ഗൂഗിൾ മുൻകൂട്ടി പ്രഖ്യാപിച്ചു. ദൈർഘ്യമേറിയതും സങ്കീർണ്ണവുമായ ചോദ്യങ്ങൾ സെർച്ച് മനസ്സിലാക്കുന്ന രീതിയും വ്യക്തിഗത ഫലങ്ങളും മെച്ചപ്പെടുത്തുകയാണ് ലക്ഷ്യം; എല്ലാ ഭാഷകൾക്കും രാജ്യങ്ങൾക്കും ബാധകമാണ്. ഡിസംബർ 5 വരെ ഞങ്ങൾ പരിശോധിച്ച റിപ്പോർട്ടുകളിൽ കൃത്യമായ ആരംഭ തീയതി ഉണ്ടായിരുന്നില്ല.",
-      "why": "Take a ranking and traffic snapshot of key pages now so you can compare after the rollout.",
+      "date": "2026-12-05",
+      "cat": "Google Ads",
+      "title": "New Performance Max campaigns now pull website images by default",
+      "short": "Google can use pictures from your landing pages unless you opt out for that campaign.",
+      "summary": "From 4 December, image extraction is switched on by default for newly created Performance Max campaigns, even if the account-level 'Dynamic images' setting is off. Existing campaigns keep their settings, and you can opt out campaign by campaign. PPC Land notes that Google's help page and API reference did not yet mention the change.",
+      "ml": "ഡിസംബർ 4 മുതൽ പുതുതായി ഉണ്ടാക്കുന്ന Performance Max ക്യാമ്പെയ്നുകളിൽ ഇമേജ് എക്സ്ട്രാക്ഷൻ ഡിഫോൾട്ടായി ഓൺ ആയിരിക്കും; അക്കൗണ്ട് തലത്തിലെ 'Dynamic images' സെറ്റിംഗ് ഓഫ് ആണെങ്കിലും ഇത് ബാധകമാണ്. നിലവിലുള്ള ക്യാമ്പെയ്നുകളുടെ സെറ്റിംഗ്സ് മാറില്ല, ഓരോ ക്യാമ്പെയ്നിലും വേണമെങ്കിൽ ഒഴിവാകാം. ഗൂഗിളിന്റെ ഹെൽപ്പ് പേജിലും API റഫറൻസിലും ഈ മാറ്റം ഇതുവരെ പറഞ്ഞിട്ടില്ലെന്ന് PPC Land ചൂണ്ടിക്കാട്ടുന്നു.",
+      "why": "Check the image setting on every new campaign so unwanted or unlicensed website pictures do not appear in client ads.",
       "links": [
         {
           "t": "PPC Land",
-          "u": "https://ppc.land/google-preannounces-a-december-core-update-as-ai-overview-links-slide-down/"
-        },
-        {
-          "t": "Search Engine Journal",
-          "u": "https://www.searchenginejournal.com/google-december-2026-core-update/598760/"
+          "u": "https://ppc.land/googles-off-switch-for-website-images-no-longer-covers-new-pmax-campaigns/"
         }
       ]
     },
@@ -108,70 +146,32 @@
       ]
     },
     {
-      "date": "2026-12-04",
-      "cat": "YouTube",
-      "title": "YouTube drops fully AI-made songs from subscription payouts",
-      "short": "Fully AI-generated tracks will no longer earn from Premium and Music subscription money.",
-      "summary": "YouTube will exclude fully AI-generated tracks from its music subscription royalties, though they are not banned and may still earn ad revenue if they meet monetisation rules. It will also favour human-made music in recommendations. A new tool helps participating artists find AI copies of their singing voices.",
-      "ml": "പൂർണ്ണമായും AI നിർമ്മിച്ച പാട്ടുകളെ YouTube മ്യൂസിക് സബ്സ്ക്രിപ്ഷൻ റോയൽറ്റിയിൽ നിന്ന് ഒഴിവാക്കും. അവ നിരോധിക്കുന്നില്ല; മോണിറ്റൈസേഷൻ നിയമങ്ങൾ പാലിച്ചാൽ പരസ്യ വരുമാനം തുടർന്നും ലഭിക്കാം. റെക്കമെൻഡേഷനുകളിൽ മനുഷ്യർ നിർമ്മിച്ച സംഗീതത്തിന് മുൻഗണന നൽകും; പങ്കാളികളായ ഗായകർക്ക് സ്വന്തം ശബ്ദത്തിന്റെ AI പകർപ്പുകൾ കണ്ടെത്താൻ പുതിയ ടൂളും ഉണ്ട്.",
-      "why": "Creators relying on AI-made music should not count on subscription income or easy recommendations.",
-      "links": [
-        {
-          "t": "Business Standard",
-          "u": "https://www.business-standard.com/amp/technology/tech-news/youtube-to-stop-subscription-payouts-for-fully-ai-generated-music-126120500286_1.html"
-        },
-        {
-          "t": "Music Business Worldwide",
-          "u": "https://www.musicbusinessworldwide.com/youtube-is-cutting-fully-ai-generated-tracks-out-of-its-subscription-payouts-and-launching-a-tool-to-detect-ai-clones-of-artists-singing-voices/"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-03",
-      "cat": "Meta Ads",
-      "title": "EU says Meta failed to protect users from scam ads",
-      "short": "A preliminary finding could lead to a large fine and stricter checks on advertisers.",
-      "summary": "The European Commission has preliminarily found that Meta broke the EU's Digital Services Act by not doing enough against scam ads on Facebook and Instagram. Its suggested fixes include advertiser verification and better scam detection. This is not a final decision, and Meta can reply before any fine.",
-      "ml": "ഫേസ്ബുക്കിലെയും ഇൻസ്റ്റഗ്രാമിലെയും തട്ടിപ്പ് പരസ്യങ്ങൾ തടയാൻ വേണ്ടത്ര ചെയ്യാതെ മെറ്റ യൂറോപ്യൻ യൂണിയന്റെ Digital Services Act ലംഘിച്ചുവെന്ന് യൂറോപ്യൻ കമ്മീഷൻ പ്രാഥമികമായി കണ്ടെത്തി. അഡ്വർടൈസർ വെരിഫിക്കേഷനും മെച്ചപ്പെട്ട തട്ടിപ്പ് കണ്ടെത്തലും അവർ നിർദ്ദേശിക്കുന്ന പരിഹാരങ്ങളിൽ ഉൾപ്പെടുന്നു. ഇത് അന്തിമ തീരുമാനമല്ല; പിഴ ചുമത്തുന്നതിന് മുമ്പ് മെറ്റയ്ക്ക് മറുപടി നൽകാം.",
-      "why": "It is an EU case, but advertisers should keep their business details and ad claims clean in case checks get tighter.",
+      "date": "2026-12-06",
+      "cat": "Google Ads · Test",
+      "title": "Google tests product descriptions on Shopping ads in AI Mode",
+      "short": "Some Shopping ads below AI Mode answers now show a short line about the product.",
+      "summary": "PPC Land reports that Google is testing short descriptions or feature lines on some Shopping ads at the bottom of AI Mode answers. It is only a test and Google has not commented. It is not known which countries see it or where the text comes from.",
+      "ml": "AI Mode ഉത്തരങ്ങളുടെ താഴെ വരുന്ന ചില Shopping പരസ്യങ്ങളിൽ ഉൽപ്പന്നത്തെക്കുറിച്ചുള്ള ചെറിയ വിവരണം ഗൂഗിൾ പരീക്ഷിക്കുന്നതായി PPC Land റിപ്പോർട്ട് ചെയ്യുന്നു. ഇത് ഒരു ടെസ്റ്റ് മാത്രമാണ്; ഗൂഗിൾ പ്രതികരിച്ചിട്ടില്ല. ഏതൊക്കെ രാജ്യങ്ങളിൽ കാണുന്നുവെന്നോ ഈ ടെക്സ്റ്റ് എവിടെ നിന്ന് വരുന്നുവെന്നോ വ്യക്തമല്ല.",
+      "why": "Online sellers should keep product details accurate and complete, as more of them may be shown in ads.",
       "links": [
         {
           "t": "PPC Land",
-          "u": "https://ppc.land/meta-faces-eu-fine-of-up-to-6-over-scam-ads-on-facebook-and-instagram/"
-        },
-        {
-          "t": "Help Net Security",
-          "u": "https://www.helpnetsecurity.com/2026/12/04/meta-scam-ads-facebook-instagram-eu-dsa/"
+          "u": "https://ppc.land/google-tests-product-descriptions-on-shopping-ads-at-the-bottom-of-ai-mode"
         }
       ]
     },
     {
-      "date": "2026-12-03",
-      "cat": "YouTube Ads",
-      "title": "Google launches YouTube Insights for trend and creator research",
-      "short": "A new tool helps advertisers spot rising trends, creators and products on YouTube.",
-      "summary": "YouTube Insights replaces and expands the older Insights Finder. It uses Google AI to show emerging trends, the creators driving conversations and details about your audiences, with brand presence measurement in beta. It is rolling out to eligible advertisers and agencies, and Google's post does not list countries.",
-      "ml": "പഴയ Insights Finder-ന് പകരം കൂടുതൽ സൗകര്യങ്ങളോടെ YouTube Insights വന്നു. പുതിയ ട്രെൻഡുകൾ, ചർച്ചകൾക്ക് നേതൃത്വം നൽകുന്ന ക്രിയേറ്റർമാർ, നിങ്ങളുടെ ഓഡിയൻസ് എന്നിവയെക്കുറിച്ച് ഗൂഗിൾ AI വിവരങ്ങൾ നൽകും; ബ്രാൻഡ് സാന്നിധ്യം അളക്കുന്ന ഫീച്ചർ ബീറ്റയിലാണ്. യോഗ്യരായ അഡ്വർടൈസർമാർക്കും ഏജൻസികൾക്കുമാണ് ഇത് ലഭ്യമാക്കുന്നത്; രാജ്യങ്ങളുടെ പട്ടിക ഗൂഗിളിന്റെ പോസ്റ്റിൽ ഇല്ല.",
-      "why": "If your account has access, it can help with video ideas and choosing creators to work with.",
+      "date": "2026-11-28",
+      "cat": "ChatGPT Ads",
+      "title": "ChatGPT Ads partner apps get default access from 9 December; opt out by 8 December",
+      "short": "Advertisers who want to block this must reply to OpenAI's email by 8 December.",
+      "summary": "From 9 December, approved partner apps can connect to ChatGPT Ads accounts by default. A partner still needs the advertiser to sign in and give permission before it can see or manage anything. The report does not say whether this differs by country.",
+      "ml": "ഡിസംബർ 9 മുതൽ അംഗീകൃത പാർട്ണർ ആപ്പുകൾക്ക് ChatGPT Ads അക്കൗണ്ടുകളുമായി ഡിഫോൾട്ടായി കണക്ട് ചെയ്യാം. എന്നാൽ അഡ്വർടൈസർ സൈൻ ഇൻ ചെയ്ത് അനുമതി നൽകിയാൽ മാത്രമേ അവർക്ക് എന്തെങ്കിലും കാണാനോ മാനേജ് ചെയ്യാനോ കഴിയൂ. ഇത് തടയണമെങ്കിൽ ഡിസംബർ 8-നകം OpenAI-യുടെ ഇമെയിലിന് മറുപടി നൽകണം; രാജ്യം അനുസരിച്ച് വ്യത്യാസമുണ്ടോ എന്ന് റിപ്പോർട്ടിൽ പറയുന്നില്ല.",
+      "why": "If you run ChatGPT ads for yourself or a client, decide on third-party access before the deadline.",
       "links": [
         {
-          "t": "Google Ads & Commerce Blog",
-          "u": "https://blog.google/products/ads-commerce/youtube-insights-launch/"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-04",
-      "cat": "Google Merchant Center",
-      "title": "Merchant Center can now create a shipping policy for you",
-      "short": "Online sellers can answer a few questions and get a ready shipping policy.",
-      "summary": "Search Engine Roundtable reports a Merchant Center feature that builds a shipping policy from a few questions and appears to use AI. Setup starts with one country, and you can preview how shoppers will see it on Google. The report does not say who has access, and you can still upload your own policy.",
-      "ml": "ഏതാനും ചോദ്യങ്ങളിൽ നിന്ന് ഷിപ്പിംഗ് പോളിസി തയ്യാറാക്കുന്ന ഒരു Merchant Center ഫീച്ചർ (AI ഉപയോഗിക്കുന്നതായി തോന്നുന്നു) സെർച്ച് എഞ്ചിൻ റൗണ്ട്ടേബിൾ റിപ്പോർട്ട് ചെയ്യുന്നു. ഒരു രാജ്യത്തിൽ നിന്നാണ് സെറ്റപ്പ് തുടങ്ങുന്നത്; ഷോപ്പർമാർക്ക് ഗൂഗിളിൽ ഇത് എങ്ങനെ കാണുമെന്ന് പ്രിവ്യൂ ചെയ്യാം. ആർക്കൊക്കെ ലഭ്യമാണെന്ന് റിപ്പോർട്ടിൽ ഇല്ല; സ്വന്തം പോളിസി അപ്‌ലോഡ് ചെയ്യാനും കഴിയും.",
-      "why": "Small online shops can set up shipping details faster, but should check that the generated text matches what they really offer.",
-      "links": [
-        {
-          "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/google-merchant-center-generate-your-shipping-policy-42669.html"
+          "t": "The Keyword",
+          "u": "https://www.thekeyword.co/news/chatgpt-ads-partner-app-access"
         }
       ]
     }
