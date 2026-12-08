@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-07T06:19:49+05:30",
+  "updated": "2026-12-08T06:19:17+05:30",
   "items": [
     {
-      "date": "2026-12-01",
-      "cat": "Google Ads",
-      "title": "Google Ads can add a Call or WhatsApp bar to your website for ad visitors",
-      "short": "The new 'featured actions' bar is on by default for eligible campaigns, and you can opt out.",
-      "summary": "When someone clicks your Search ad in the Google app, Google can show a bar at the top of your page to call, message on WhatsApp or request a demo. Eligible campaigns with a communication conversion goal get it automatically, and you can turn it off in Account settings. It is a beta for a limited number of advertisers.",
-      "ml": "ഗൂഗിൾ ആപ്പിൽ നിങ്ങളുടെ സെർച്ച് പരസ്യം ക്ലിക്ക് ചെയ്ത് എത്തുന്നവർക്ക്, വെബ്സൈറ്റിന്റെ മുകളിൽ കോൾ ചെയ്യാനോ വാട്സ്ആപ്പിൽ മെസേജ് അയക്കാനോ ഡെമോ ആവശ്യപ്പെടാനോ ഉള്ള ഒരു ബാർ ഗൂഗിളിന് കാണിക്കാം. കമ്യൂണിക്കേഷൻ കൺവേർഷൻ ലക്ഷ്യമുള്ള യോഗ്യമായ ക്യാമ്പെയ്നുകളിൽ ഇത് സ്വയം ഓൺ ആകും; Account settings-ൽ ഓഫ് ചെയ്യാം. ഇത് പരിമിതമായ അഡ്വർടൈസർമാർക്കുള്ള ബീറ്റയാണ്.",
-      "why": "Lead-generation clients should check this setting, because it changes what visitors see on their landing page.",
+      "date": "2026-12-07",
+      "cat": "SEO",
+      "title": "Google warns: blocking Googlebot with 403 errors can drop pages from Search",
+      "short": "If your server or firewall refuses Google's crawler, important pages can slowly disappear.",
+      "summary": "Google's John Mueller shared the Search Console message sent to sites that block Googlebot with HTTP 403 (access forbidden) errors. It says affected pages can drop out of Search over time, and you can check them with the URL Inspection tool. Security company Fortinet also appeared to vanish from results, and a 403 block is one possible cause, though this is not confirmed.",
+      "ml": "HTTP 403 (access forbidden) എറർ വഴി Googlebot-നെ തടയുന്ന സൈറ്റുകൾക്ക് Search Console അയക്കുന്ന മുന്നറിയിപ്പ് സന്ദേശം ഗൂഗിളിന്റെ John Mueller പങ്കുവെച്ചു. അത്തരം പേജുകൾ കാലക്രമേണ സെർച്ചിൽ നിന്ന് പുറത്താകാം; URL Inspection ടൂൾ ഉപയോഗിച്ച് ഇത് പരിശോധിക്കാം. സെക്യൂരിറ്റി കമ്പനിയായ Fortinet സെർച്ച് ഫലങ്ങളിൽ നിന്ന് അപ്രത്യക്ഷമായതായി കണ്ടിരുന്നു; 403 ബ്ലോക്ക് ഒരു സാധ്യതയുള്ള കാരണമാണെങ്കിലും ഇത് സ്ഥിരീകരിച്ചിട്ടില്ല.",
+      "why": "Check Search Console messages and your firewall or security plugin settings before blaming a traffic drop on a Google update.",
       "links": [
         {
           "t": "Search Engine Roundtable",
-          "u": "https://seroundtable.com/google-ads-featured-actions-42655.html"
+          "u": "https://www.seroundtable.com/google-notification-blocking-googlebot-http-403-42705.html"
         },
         {
-          "t": "PPC News Feed",
-          "u": "https://ppcnewsfeed.com/ppc-news/2026-12/google-ads-introduces-featured-actions/"
+          "t": "Search Engine Roundtable: Fortinet",
+          "u": "https://www.seroundtable.com/billion-dollar-google-penalty-42701.html"
         }
       ]
     },
@@ -44,47 +44,81 @@
       ]
     },
     {
-      "date": "2026-12-06",
-      "cat": "SEO",
-      "title": "Google's Search team: SEO is not dying, but it is becoming more strategic",
-      "short": "Googlers say useful, original content matters more than whether AI or a person wrote it.",
-      "summary": "In an interview with SEO consultant Aleyda Solis, John Mueller, Martin Splitt and Daniel Waisberg said AI is not killing SEO. They said Google does not particularly care whether content is written by AI or humans, as long as it offers real value and unique insights. They advised following your own data instead of AI hype.",
-      "ml": "AI വന്നതുകൊണ്ട് SEO ഇല്ലാതാകുന്നില്ല, പക്ഷേ അത് കൂടുതൽ സ്ട്രാറ്റജിക് ആകുകയാണെന്ന് ഗൂഗിളിലെ John Mueller, Martin Splitt, Daniel Waisberg എന്നിവർ Aleyda Solis-നുള്ള അഭിമുഖത്തിൽ പറഞ്ഞു. യഥാർത്ഥ മൂല്യവും പുതിയ ഉൾക്കാഴ്ചകളും ഉണ്ടെങ്കിൽ ഉള്ളടക്കം AI ആണോ മനുഷ്യനാണോ എഴുതിയത് എന്നത് ഗൂഗിളിന് പ്രധാനമല്ല. AI ഹൈപ്പിന് പിന്നാലെ പോകാതെ സ്വന്തം ഡാറ്റ നോക്കണമെന്നും അവർ ഉപദേശിച്ചു.",
-      "why": "Students should build business and audience understanding, not just publish large amounts of AI text.",
+      "date": "2026-12-07",
+      "cat": "Google Search Console",
+      "title": "Search Console may show fewer branded clicks from 5 December",
+      "short": "Google changed how it decides which searches count as searches for your brand name.",
+      "summary": "Google made what it calls precision improvements to the branded queries filter in Search Console. Branded clicks and impressions may look lower from 5 December. Google says this is only a reporting change and does not affect Search itself.",
+      "ml": "Search Console-ലെ branded queries ഫിൽട്ടറിൽ കൃത്യത കൂട്ടുന്ന മാറ്റങ്ങൾ വരുത്തിയെന്ന് ഗൂഗിൾ പറയുന്നു. ഡിസംബർ 5 മുതൽ ബ്രാൻഡ് ക്ലിക്കുകളും ഇംപ്രഷനുകളും കുറഞ്ഞതായി കാണാം. ഇത് റിപ്പോർട്ടിംഗിലെ മാറ്റം മാത്രമാണ്, സെർച്ചിനെ ബാധിക്കില്ലെന്ന് ഗൂഗിൾ പറയുന്നു.",
+      "why": "Mention this change in client reports so a dip in brand traffic is not mistaken for a real loss.",
       "links": [
         {
           "t": "Search Engine Roundtable",
-          "u": "https://seroundtable.com/google-search-interview-2027-42695.html"
+          "u": "https://www.seroundtable.com/google-search-console-improvements-in-branded-query-classification-42704.html"
+        },
+        {
+          "t": "PPC Land",
+          "u": "https://ppc.land/googles-search-console-counts-fewer-searches-as-branded-from-december-5/"
         }
       ]
     },
     {
-      "date": "2026-12-04",
-      "cat": "Google Ads",
-      "title": "Exact and phrase match ads can now show in AI Overviews and AI Mode",
-      "short": "You do not need broad match for your Search ads to appear in Google's AI answers.",
-      "summary": "Google's help page now says exact and phrase match keywords are eligible in AI Overviews and AI Mode when a search shows direct buying intent. They are not eligible to be matched to broader, exploratory questions. Google confirmed to Search Engine Roundtable that the change is live.",
-      "ml": "ഒരു സെർച്ചിൽ നേരിട്ട് വാങ്ങാനുള്ള ഉദ്ദേശം കാണുമ്പോൾ എക്സാക്റ്റ്, ഫ്രേസ് മാച്ച് കീവേഡ് പരസ്യങ്ങൾക്കും AI Overviews-ലും AI Mode-ലും വരാമെന്ന് ഗൂഗിളിന്റെ ഹെൽപ്പ് പേജ് ഇപ്പോൾ പറയുന്നു. വിശാലമായ, വിവരം തേടുന്ന ചോദ്യങ്ങൾക്ക് ഇവ മാച്ച് ചെയ്യില്ല. ഈ മാറ്റം ലൈവ് ആണെന്ന് ഗൂഗിൾ സെർച്ച് എഞ്ചിൻ റൗണ്ട്ടേബിളിനോട് സ്ഥിരീകരിച്ചു.",
-      "why": "Small advertisers with tight keyword lists may now get AI placements, so check search terms and results.",
-      "links": [
-        {
-          "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/google-ads-exact-phrase-match-ai-42680.html"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-05",
-      "cat": "Google Ads",
-      "title": "New Performance Max campaigns now pull website images by default",
-      "short": "Google can use pictures from your landing pages unless you opt out for that campaign.",
-      "summary": "From 4 December, image extraction is switched on by default for newly created Performance Max campaigns, even if the account-level 'Dynamic images' setting is off. Existing campaigns keep their settings, and you can opt out campaign by campaign. PPC Land notes that Google's help page and API reference did not yet mention the change.",
-      "ml": "ഡിസംബർ 4 മുതൽ പുതുതായി ഉണ്ടാക്കുന്ന Performance Max ക്യാമ്പെയ്നുകളിൽ ഇമേജ് എക്സ്ട്രാക്ഷൻ ഡിഫോൾട്ടായി ഓൺ ആയിരിക്കും; അക്കൗണ്ട് തലത്തിലെ 'Dynamic images' സെറ്റിംഗ് ഓഫ് ആണെങ്കിലും ഇത് ബാധകമാണ്. നിലവിലുള്ള ക്യാമ്പെയ്നുകളുടെ സെറ്റിംഗ്സ് മാറില്ല, ഓരോ ക്യാമ്പെയ്നിലും വേണമെങ്കിൽ ഒഴിവാകാം. ഗൂഗിളിന്റെ ഹെൽപ്പ് പേജിലും API റഫറൻസിലും ഈ മാറ്റം ഇതുവരെ പറഞ്ഞിട്ടില്ലെന്ന് PPC Land ചൂണ്ടിക്കാട്ടുന്നു.",
-      "why": "Check the image setting on every new campaign so unwanted or unlicensed website pictures do not appear in client ads.",
+      "date": "2026-12-07",
+      "cat": "Google Business Profile · Local SEO",
+      "title": "Business Profiles get on/off control for booking partners and Messenger chat",
+      "short": "Owners can switch individual booking providers off and add Facebook Messenger as a chat option.",
+      "summary": "You can now turn each booking or reservation provider on or off from your Business Profile dashboard. Facebook Messenger can be added as a chat option alongside WhatsApp and text. Google says chat options are rolling out in select regions and may differ between profiles.",
+      "ml": "ഓരോ ബുക്കിംഗ് അല്ലെങ്കിൽ റിസർവേഷൻ പ്രൊവൈഡറെയും Business Profile ഡാഷ്‌ബോർഡിൽ നിന്ന് ഇനി ഓണോ ഓഫോ ആക്കാം. WhatsApp, ടെക്സ്റ്റ് എന്നിവയ്ക്കൊപ്പം Facebook Messenger-ഉം ചാറ്റ് ഓപ്ഷനായി ചേർക്കാം. ചാറ്റ് ഓപ്ഷനുകൾ തിരഞ്ഞെടുത്ത പ്രദേശങ്ങളിലാണ് വരുന്നതെന്നും പ്രൊഫൈൽ അനുസരിച്ച് വ്യത്യാസപ്പെടാമെന്നും ഗൂഗിൾ പറയുന്നു.",
+      "why": "Review the booking links and chat buttons on every local client's profile.",
       "links": [
         {
           "t": "PPC Land",
-          "u": "https://ppc.land/googles-off-switch-for-website-images-no-longer-covers-new-pmax-campaigns/"
+          "u": "https://ppc.land/google-hands-local-businesses-the-off-switch-for-their-booking-partners/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "cat": "AI Tools · Google",
+      "title": "Google's free Pomelli tool now turns shop photos into promo videos",
+      "short": "Small businesses, including in India, can make short promo videos from a few photos.",
+      "summary": "Pomelli, an experimental Google Labs marketing tool, added promo videos from photos, highlight reels from phone clips and short looping clips from a single image. It is free, works in English only and is for users aged 18 and over. PPC Land reports that India is among the supported countries.",
+      "ml": "Google Labs-ന്റെ പരീക്ഷണ മാർക്കറ്റിംഗ് ടൂളായ Pomelli-യിൽ ഫോട്ടോകളിൽ നിന്ന് പ്രൊമോ വീഡിയോ, ഫോൺ ക്ലിപ്പുകളിൽ നിന്ന് ഹൈലൈറ്റ് റീൽ, ഒറ്റ ചിത്രത്തിൽ നിന്ന് ചെറിയ ലൂപ്പിംഗ് ക്ലിപ്പ് എന്നിവ ഉണ്ടാക്കാനുള്ള സൗകര്യം ചേർത്തു. ഇത് സൗജന്യമാണ്, ഇംഗ്ലീഷിൽ മാത്രം പ്രവർത്തിക്കുന്നു, 18 വയസ്സും അതിനു മുകളിലുമുള്ളവർക്കാണ്. പിന്തുണയുള്ള രാജ്യങ്ങളിൽ ഇന്ത്യയും ഉണ്ടെന്ന് PPC Land റിപ്പോർട്ട് ചെയ്യുന്നു.",
+      "why": "It is a no-cost way for freelancers and shop owners to try video creatives for reels and ads.",
+      "links": [
+        {
+          "t": "PPC Land",
+          "u": "https://ppc.land/googles-pomelli-turns-a-few-shop-photos-into-a-free-promo-video/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "cat": "Google Ads · AI",
+      "title": "Google job listing points to ads coming to the Gemini app",
+      "short": "A hiring post describes a role to bring advertising to Gemini; no launch date is given.",
+      "summary": "A Google job listing for an engineering director says the role is to bring advertising to the Gemini app. Google had earlier said it had no plans for ads there. On an earnings call, Google's business chief said the current focus is AI Mode and that they are not rushing.",
+      "ml": "Gemini ആപ്പിൽ പരസ്യങ്ങൾ കൊണ്ടുവരാനുള്ള എഞ്ചിനീയറിംഗ് ഡയറക്ടർ തസ്തികയിലേക്ക് ഗൂഗിൾ ഒരു ജോലി പരസ്യം നൽകിയിട്ടുണ്ട്. Gemini-യിൽ പരസ്യം കൊണ്ടുവരാൻ പദ്ധതിയില്ലെന്നാണ് ഗൂഗിൾ മുമ്പ് പറഞ്ഞിരുന്നത്. ഇപ്പോഴത്തെ ശ്രദ്ധ AI Mode-ലാണെന്നും തിരക്കുകൂട്ടുന്നില്ലെന്നും ഒരു ഏണിംഗ്സ് കോളിൽ ഗൂഗിളിന്റെ ചീഫ് ബിസിനസ് ഓഫീസർ പറഞ്ഞു.",
+      "why": "AI assistants are likely to become another ad channel, so it is worth learning how ads work in AI answers.",
+      "links": [
+        {
+          "t": "Search Engine Roundtable",
+          "u": "https://www.seroundtable.com/google-ads-to-gemini-42692.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "cat": "Google Discover · SEO",
+      "title": "Google says Discover now uses Search signals to fight low-quality AI content",
+      "short": "Content must pass policy, quality and trust checks, and good large images help.",
+      "summary": "At a Search Central Live event in Zurich, Google showed that Discover uses Search signals against AI slop. Content is checked for policy compliance, E-E-A-T quality (experience, expertise, authority, trust) and safety. Google also advised using large thumbnail images, though some of these changes date back to February 2026.",
+      "ml": "നിലവാരം കുറഞ്ഞ AI ഉള്ളടക്കം തടയാൻ Discover ഇപ്പോൾ സെർച്ച് സിഗ്നലുകൾ ഉപയോഗിക്കുന്നുവെന്ന് സൂറിച്ചിലെ Search Central Live പരിപാടിയിൽ ഗൂഗിൾ വ്യക്തമാക്കി. പോളിസി പാലിക്കുന്നുണ്ടോ, E-E-A-T നിലവാരം (അനുഭവം, വൈദഗ്ധ്യം, ആധികാരികത, വിശ്വാസ്യത), സുരക്ഷ എന്നിവ പരിശോധിക്കും. വലിയ തംബ്നെയിൽ ചിത്രങ്ങൾ ഉപയോഗിക്കണമെന്നും ഗൂഗിൾ ഉപദേശിച്ചു; എന്നാൽ ഇതിൽ ചില മാറ്റങ്ങൾ 2026 ഫെബ്രുവരി മുതൽ ഉള്ളതാണ്.",
+      "why": "Bloggers who want Discover traffic should publish original, trustworthy articles with strong images.",
+      "links": [
+        {
+          "t": "Search Engine Roundtable",
+          "u": "https://www.seroundtable.com/google-discover-ai-slop-eligibility-gate-42689.html"
         }
       ]
     },
@@ -108,25 +142,6 @@
       ]
     },
     {
-      "date": "2026-12-01",
-      "cat": "Google Search Console",
-      "title": "Search Console now shows clicks and CTR from AI Overviews and AI Mode",
-      "short": "Site owners can finally see how many visits come from Google's AI features.",
-      "summary": "Search Console's generative AI reports now show clicks and click-through rate (CTR), not just impressions. Google is also rolling out 'query groups', which show search themes instead of individual queries, over the coming weeks. StudioHawk notes that AI Overviews and AI Mode are combined into one figure.",
-      "ml": "സെർച്ച് കൺസോളിലെ ജനറേറ്റീവ് AI റിപ്പോർട്ടുകളിൽ ഇനി ഇംപ്രഷനുകൾക്ക് പുറമെ ക്ലിക്കുകളും ക്ലിക്ക്-ത്രൂ റേറ്റും (CTR) കാണാം. ഓരോ ക്വറിക്ക് പകരം സെർച്ച് വിഷയങ്ങൾ കാണിക്കുന്ന 'ക്വറി ഗ്രൂപ്പുകളും' വരും ആഴ്ചകളിൽ ലഭ്യമാകും. AI Overviews-ന്റെയും AI Mode-ന്റെയും കണക്ക് ഒന്നിച്ചാണ് കാണിക്കുന്നതെന്ന് StudioHawk ചൂണ്ടിക്കാട്ടുന്നു.",
-      "why": "You can now report AI-driven traffic to clients with real numbers.",
-      "links": [
-        {
-          "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/google-search-console-generative-ai-data-42650.html"
-        },
-        {
-          "t": "StudioHawk",
-          "u": "https://studiohawk.com.au/blog/google-search-console-ai-click-data"
-        }
-      ]
-    },
-    {
       "date": "2026-12-02",
       "cat": "Instagram",
       "title": "Meta will stop recommending unlabelled realistic AI content",
@@ -146,32 +161,17 @@
       ]
     },
     {
-      "date": "2026-12-06",
-      "cat": "Google Ads · Test",
-      "title": "Google tests product descriptions on Shopping ads in AI Mode",
-      "short": "Some Shopping ads below AI Mode answers now show a short line about the product.",
-      "summary": "PPC Land reports that Google is testing short descriptions or feature lines on some Shopping ads at the bottom of AI Mode answers. It is only a test and Google has not commented. It is not known which countries see it or where the text comes from.",
-      "ml": "AI Mode ഉത്തരങ്ങളുടെ താഴെ വരുന്ന ചില Shopping പരസ്യങ്ങളിൽ ഉൽപ്പന്നത്തെക്കുറിച്ചുള്ള ചെറിയ വിവരണം ഗൂഗിൾ പരീക്ഷിക്കുന്നതായി PPC Land റിപ്പോർട്ട് ചെയ്യുന്നു. ഇത് ഒരു ടെസ്റ്റ് മാത്രമാണ്; ഗൂഗിൾ പ്രതികരിച്ചിട്ടില്ല. ഏതൊക്കെ രാജ്യങ്ങളിൽ കാണുന്നുവെന്നോ ഈ ടെക്സ്റ്റ് എവിടെ നിന്ന് വരുന്നുവെന്നോ വ്യക്തമല്ല.",
-      "why": "Online sellers should keep product details accurate and complete, as more of them may be shown in ads.",
+      "date": "2026-12-04",
+      "cat": "Google Ads",
+      "title": "Exact and phrase match ads can now show in AI Overviews and AI Mode",
+      "short": "You do not need broad match for your Search ads to appear in Google's AI answers.",
+      "summary": "Google's help page now says exact and phrase match keywords are eligible in AI Overviews and AI Mode when a search shows direct buying intent. They are not eligible to be matched to broader, exploratory questions. Google confirmed to Search Engine Roundtable that the change is live.",
+      "ml": "ഒരു സെർച്ചിൽ നേരിട്ട് വാങ്ങാനുള്ള ഉദ്ദേശം കാണുമ്പോൾ എക്സാക്റ്റ്, ഫ്രേസ് മാച്ച് കീവേഡ് പരസ്യങ്ങൾക്കും AI Overviews-ലും AI Mode-ലും വരാമെന്ന് ഗൂഗിളിന്റെ ഹെൽപ്പ് പേജ് ഇപ്പോൾ പറയുന്നു. വിശാലമായ, വിവരം തേടുന്ന ചോദ്യങ്ങൾക്ക് ഇവ മാച്ച് ചെയ്യില്ല. ഈ മാറ്റം ലൈവ് ആണെന്ന് ഗൂഗിൾ സെർച്ച് എഞ്ചിൻ റൗണ്ട്ടേബിളിനോട് സ്ഥിരീകരിച്ചു.",
+      "why": "Small advertisers with tight keyword lists may now get AI placements, so check search terms and results.",
       "links": [
         {
-          "t": "PPC Land",
-          "u": "https://ppc.land/google-tests-product-descriptions-on-shopping-ads-at-the-bottom-of-ai-mode"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-28",
-      "cat": "ChatGPT Ads",
-      "title": "ChatGPT Ads partner apps get default access from 9 December; opt out by 8 December",
-      "short": "Advertisers who want to block this must reply to OpenAI's email by 8 December.",
-      "summary": "From 9 December, approved partner apps can connect to ChatGPT Ads accounts by default. A partner still needs the advertiser to sign in and give permission before it can see or manage anything. The report does not say whether this differs by country.",
-      "ml": "ഡിസംബർ 9 മുതൽ അംഗീകൃത പാർട്ണർ ആപ്പുകൾക്ക് ChatGPT Ads അക്കൗണ്ടുകളുമായി ഡിഫോൾട്ടായി കണക്ട് ചെയ്യാം. എന്നാൽ അഡ്വർടൈസർ സൈൻ ഇൻ ചെയ്ത് അനുമതി നൽകിയാൽ മാത്രമേ അവർക്ക് എന്തെങ്കിലും കാണാനോ മാനേജ് ചെയ്യാനോ കഴിയൂ. ഇത് തടയണമെങ്കിൽ ഡിസംബർ 8-നകം OpenAI-യുടെ ഇമെയിലിന് മറുപടി നൽകണം; രാജ്യം അനുസരിച്ച് വ്യത്യാസമുണ്ടോ എന്ന് റിപ്പോർട്ടിൽ പറയുന്നില്ല.",
-      "why": "If you run ChatGPT ads for yourself or a client, decide on third-party access before the deadline.",
-      "links": [
-        {
-          "t": "The Keyword",
-          "u": "https://www.thekeyword.co/news/chatgpt-ads-partner-app-access"
+          "t": "Search Engine Roundtable",
+          "u": "https://www.seroundtable.com/google-ads-exact-phrase-match-ai-42680.html"
         }
       ]
     }
