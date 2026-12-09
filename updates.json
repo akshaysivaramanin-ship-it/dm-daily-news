@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-08T06:19:17+05:30",
+  "updated": "2026-12-09T06:25:02+05:30",
   "items": [
     {
-      "date": "2026-12-07",
-      "cat": "SEO",
-      "title": "Google warns: blocking Googlebot with 403 errors can drop pages from Search",
-      "short": "If your server or firewall refuses Google's crawler, important pages can slowly disappear.",
-      "summary": "Google's John Mueller shared the Search Console message sent to sites that block Googlebot with HTTP 403 (access forbidden) errors. It says affected pages can drop out of Search over time, and you can check them with the URL Inspection tool. Security company Fortinet also appeared to vanish from results, and a 403 block is one possible cause, though this is not confirmed.",
-      "ml": "HTTP 403 (access forbidden) എറർ വഴി Googlebot-നെ തടയുന്ന സൈറ്റുകൾക്ക് Search Console അയക്കുന്ന മുന്നറിയിപ്പ് സന്ദേശം ഗൂഗിളിന്റെ John Mueller പങ്കുവെച്ചു. അത്തരം പേജുകൾ കാലക്രമേണ സെർച്ചിൽ നിന്ന് പുറത്താകാം; URL Inspection ടൂൾ ഉപയോഗിച്ച് ഇത് പരിശോധിക്കാം. സെക്യൂരിറ്റി കമ്പനിയായ Fortinet സെർച്ച് ഫലങ്ങളിൽ നിന്ന് അപ്രത്യക്ഷമായതായി കണ്ടിരുന്നു; 403 ബ്ലോക്ക് ഒരു സാധ്യതയുള്ള കാരണമാണെങ്കിലും ഇത് സ്ഥിരീകരിച്ചിട്ടില്ല.",
-      "why": "Check Search Console messages and your firewall or security plugin settings before blaming a traffic drop on a Google update.",
+      "date": "2026-12-08",
+      "cat": "Google Search · SEO",
+      "title": "Google's December 2026 spam update is now rolling out",
+      "short": "A global spam update began on 8 December and may take one to two weeks to finish.",
+      "summary": "Google started its December 2026 spam update, the fifth spam update of this year, and it applies to all languages and countries. Google's status page says it may take up to a week, while its LinkedIn post says up to two weeks. Sites that lose traffic should check Google's spam policies, and recovery can take many months.",
+      "ml": "ഗൂഗിൾ 2026 ഡിസംബർ സ്പാം അപ്ഡേറ്റ് ആരംഭിച്ചു; ഈ വർഷത്തെ അഞ്ചാമത്തെ സ്പാം അപ്ഡേറ്റാണിത്, എല്ലാ ഭാഷകൾക്കും രാജ്യങ്ങൾക്കും ബാധകമാണ്. ഇത് പൂർത്തിയാകാൻ ഒരാഴ്ച വരെ എടുക്കാമെന്ന് ഗൂഗിളിന്റെ സ്റ്റാറ്റസ് പേജും രണ്ടാഴ്ച വരെ എന്ന് LinkedIn പോസ്റ്റും പറയുന്നു. ട്രാഫിക് കുറയുന്ന സൈറ്റുകൾ ഗൂഗിളിന്റെ സ്പാം പോളിസികൾ പരിശോധിക്കണം; തിരിച്ചുവരവിന് മാസങ്ങൾ എടുത്തേക്കാം.",
+      "why": "Watch your rankings over the next two weeks and note the 8 December start date in client reports.",
       "links": [
         {
           "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/google-notification-blocking-googlebot-http-403-42705.html"
+          "u": "https://www.seroundtable.com/google-december-2026-spam-update-42709.html"
         },
         {
-          "t": "Search Engine Roundtable: Fortinet",
-          "u": "https://www.seroundtable.com/billion-dollar-google-penalty-42701.html"
+          "t": "PPC Land",
+          "u": "https://ppc.land/googles-december-spam-update-one-week-on-its-dashboard-two-on-linkedin/"
         }
       ]
     },
     {
       "date": "2026-11-24",
       "cat": "Google Search · Coming in December",
-      "title": "December 2026 core update is announced, with no start date yet",
-      "short": "Google says a core update is due in December, with no start date announced yet.",
-      "summary": "Google announced the December core update in advance. It aims to improve how Search understands longer and more complex questions, and personalised results, in all languages and locations. No exact start date had been given in the latest reports we checked.",
-      "ml": "ഡിസംബറിലെ കോർ അപ്ഡേറ്റ് ഗൂഗിൾ മുൻകൂട്ടി പ്രഖ്യാപിച്ചു. ദൈർഘ്യമേറിയതും സങ്കീർണ്ണവുമായ ചോദ്യങ്ങൾ സെർച്ച് മനസ്സിലാക്കുന്ന രീതിയും വ്യക്തിഗത ഫലങ്ങളും മെച്ചപ്പെടുത്തുകയാണ് ലക്ഷ്യം; എല്ലാ ഭാഷകൾക്കും രാജ്യങ്ങൾക്കും ബാധകമാണ്. ഞങ്ങൾ പരിശോധിച്ച ഏറ്റവും പുതിയ റിപ്പോർട്ടുകളിൽ കൃത്യമായ ആരംഭ തീയതി ഉണ്ടായിരുന്നില്ല.",
-      "why": "Take a ranking and traffic snapshot of key pages now so you can compare after the rollout.",
+      "title": "December 2026 core update is still to come, separate from the spam update",
+      "short": "Google has announced a December core update, but it had not started as of 8 December.",
+      "summary": "Google announced the December core update in advance. It aims to improve how Search understands longer and more complex questions, and personalised results, in all languages and locations. It is different from the spam update now rolling out and had not started in the latest report we checked.",
+      "ml": "ഡിസംബറിലെ കോർ അപ്ഡേറ്റ് ഗൂഗിൾ മുൻകൂട്ടി പ്രഖ്യാപിച്ചിരുന്നു. ദൈർഘ്യമേറിയതും സങ്കീർണ്ണവുമായ ചോദ്യങ്ങൾ സെർച്ച് മനസ്സിലാക്കുന്ന രീതിയും വ്യക്തിഗത ഫലങ്ങളും മെച്ചപ്പെടുത്തുകയാണ് ലക്ഷ്യം; എല്ലാ ഭാഷകൾക്കും രാജ്യങ്ങൾക്കും ബാധകമാണ്. ഇപ്പോൾ നടക്കുന്ന സ്പാം അപ്ഡേറ്റിൽ നിന്ന് ഇത് വ്യത്യസ്തമാണ്; ഞങ്ങൾ പരിശോധിച്ച ഏറ്റവും പുതിയ റിപ്പോർട്ട് പ്രകാരം ഇത് തുടങ്ങിയിട്ടില്ല.",
+      "why": "Take a traffic snapshot now so you can tell the effects of the two updates apart.",
       "links": [
         {
           "t": "PPC Land",
@@ -36,89 +36,108 @@
         {
           "t": "Search Engine Journal",
           "u": "https://www.searchenginejournal.com/google-december-2026-core-update/598760/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "cat": "Google Ads",
+      "title": "Google Ads can place a Call or WhatsApp banner over your landing page",
+      "short": "The new Featured actions beta is on by default for eligible campaigns, but you can switch it off.",
+      "summary": "When someone taps your Search ad in the Google Search app, a Google banner can appear on top of your page with a button such as Call, WhatsApp or Request demo. It is a beta for campaigns that optimise for calls, messages or similar leads, and Google says there is no extra fee beyond the click. You can turn it off under Admin, Account settings, Featured actions.",
+      "ml": "Google Search ആപ്പിൽ ഒരാൾ നിങ്ങളുടെ സെർച്ച് പരസ്യത്തിൽ ടാപ്പ് ചെയ്യുമ്പോൾ, നിങ്ങളുടെ പേജിന് മുകളിൽ Call, WhatsApp, Request demo പോലുള്ള ബട്ടണുള്ള ഒരു ഗൂഗിൾ ബാനർ വരാം. കോൾ, മെസേജ് പോലുള്ള ലീഡുകൾ ലക്ഷ്യമിടുന്ന ക്യാമ്പെയ്‌നുകൾക്കുള്ള ബീറ്റ ഫീച്ചറാണിത്; ക്ലിക്കിന് പുറമെ അധിക ഫീസില്ലെന്ന് ഗൂഗിൾ പറയുന്നു. Admin, Account settings, Featured actions എന്ന ഭാഗത്ത് ഇത് ഓഫ് ചെയ്യാം.",
+      "why": "Check this setting for lead generation clients so a banner they did not plan does not surprise them.",
+      "links": [
+        {
+          "t": "PPC Land",
+          "u": "https://ppc.land/googles-search-app-pins-its-own-contact-banner-over-advertisers-pages/"
         },
         {
-          "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/december-2026-google-webmaster-report-42657.html"
+          "t": "PPC News Feed",
+          "u": "https://ppcnewsfeed.com/ppc-news/2026-12/google-ads-introduces-featured-actions/"
         }
       ]
     },
     {
-      "date": "2026-12-07",
-      "cat": "Google Search Console",
-      "title": "Search Console may show fewer branded clicks from 5 December",
-      "short": "Google changed how it decides which searches count as searches for your brand name.",
-      "summary": "Google made what it calls precision improvements to the branded queries filter in Search Console. Branded clicks and impressions may look lower from 5 December. Google says this is only a reporting change and does not affect Search itself.",
-      "ml": "Search Console-ലെ branded queries ഫിൽട്ടറിൽ കൃത്യത കൂട്ടുന്ന മാറ്റങ്ങൾ വരുത്തിയെന്ന് ഗൂഗിൾ പറയുന്നു. ഡിസംബർ 5 മുതൽ ബ്രാൻഡ് ക്ലിക്കുകളും ഇംപ്രഷനുകളും കുറഞ്ഞതായി കാണാം. ഇത് റിപ്പോർട്ടിംഗിലെ മാറ്റം മാത്രമാണ്, സെർച്ചിനെ ബാധിക്കില്ലെന്ന് ഗൂഗിൾ പറയുന്നു.",
-      "why": "Mention this change in client reports so a dip in brand traffic is not mistaken for a real loss.",
+      "date": "2026-11-30",
+      "cat": "Google Ads · Performance Max",
+      "title": "New Performance Max campaigns now pull images from your website by default",
+      "short": "From 4 December you must opt out in each new campaign if you do not want this.",
+      "summary": "New Performance Max campaigns now let Google AI pick images from your landing pages and use them in ads, even if Dynamic images is off for the account. Existing campaigns keep their settings. To opt out, untick the Landing page images box in the Images section, and remember that opting in means you confirm you have rights to those images.",
+      "ml": "പുതിയ Performance Max ക്യാമ്പെയ്‌നുകളിൽ, അക്കൗണ്ടിൽ Dynamic images ഓഫ് ആണെങ്കിലും, Google AI നിങ്ങളുടെ ലാൻഡിംഗ് പേജിൽ നിന്ന് ചിത്രങ്ങൾ എടുത്ത് പരസ്യങ്ങളിൽ ഉപയോഗിക്കും. നിലവിലുള്ള ക്യാമ്പെയ്‌നുകളുടെ സെറ്റിംഗ്സ് മാറില്ല. വേണ്ടെങ്കിൽ Images ഭാഗത്തെ Landing page images ടിക്ക് ഒഴിവാക്കുക; ഇത് ഓണാക്കി വെച്ചാൽ ആ ചിത്രങ്ങളുടെ അവകാശം നിങ്ങൾക്കുണ്ടെന്ന് സ്ഥിരീകരിക്കുന്നതായി കണക്കാക്കും.",
+      "why": "Stock or borrowed photos on a client's site could end up in ads, so check this before launch.",
       "links": [
         {
-          "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/google-search-console-improvements-in-branded-query-classification-42704.html"
+          "t": "Search Engine Journal",
+          "u": "https://www.searchenginejournal.com/google-pmax-image-extraction-default/599475/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "cat": "WhatsApp · India",
+      "title": "WhatsApp launches Scam Alert in India with inputs from SEBI",
+      "short": "An optional setting pauses suspicious chats from unknown senders, including investment scams.",
+      "summary": "Scam Alert warns you when a message from a stranger looks like a scam and pauses the chat so you can check first. It runs on your phone, so end-to-end encryption stays in place, and you can turn it on under Settings, Account, Scam Alert. Meta says it starts in countries where English is widely spoken, with more languages next year.",
+      "ml": "അപരിചിതരിൽ നിന്നുള്ള സന്ദേശം തട്ടിപ്പാണെന്ന് തോന്നിയാൽ Scam Alert മുന്നറിയിപ്പ് നൽകുകയും പരിശോധിക്കാൻ ചാറ്റ് താൽക്കാലികമായി നിർത്തുകയും ചെയ്യും. ഇത് നിങ്ങളുടെ ഫോണിൽ തന്നെ പ്രവർത്തിക്കുന്നതിനാൽ എൻഡ്-ടു-എൻഡ് എൻക്രിപ്ഷൻ തുടരും; Settings, Account, Scam Alert വഴി ഓണാക്കാം. ഇംഗ്ലീഷ് വ്യാപകമായി ഉപയോഗിക്കുന്ന രാജ്യങ്ങളിലാണ് ആദ്യം വരുന്നതെന്നും അടുത്ത വർഷം കൂടുതൽ ഭാഷകൾ ചേർക്കുമെന്നും മെറ്റ പറയുന്നു.",
+      "why": "Businesses that message new customers should introduce themselves clearly and message only people who expect it.",
+      "links": [
+        {
+          "t": "Meta Newsroom",
+          "u": "https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/"
+        },
+        {
+          "t": "Business Today",
+          "u": "https://www.businesstoday.in/technology/news/story/meta-and-sebi-join-forces-to-tackle-investment-scams-in-india-know-about-new-scam-alert-feature-on-whatsapp-571835-2026-12-08"
         },
         {
           "t": "PPC Land",
-          "u": "https://ppc.land/googles-search-console-counts-fewer-searches-as-branded-from-december-5/"
+          "u": "https://ppc.land/whatsapps-opt-in-scam-alert-pauses-chats-from-suspicious-strangers/"
         }
       ]
     },
     {
-      "date": "2026-12-07",
-      "cat": "Google Business Profile · Local SEO",
-      "title": "Business Profiles get on/off control for booking partners and Messenger chat",
-      "short": "Owners can switch individual booking providers off and add Facebook Messenger as a chat option.",
-      "summary": "You can now turn each booking or reservation provider on or off from your Business Profile dashboard. Facebook Messenger can be added as a chat option alongside WhatsApp and text. Google says chat options are rolling out in select regions and may differ between profiles.",
-      "ml": "ഓരോ ബുക്കിംഗ് അല്ലെങ്കിൽ റിസർവേഷൻ പ്രൊവൈഡറെയും Business Profile ഡാഷ്‌ബോർഡിൽ നിന്ന് ഇനി ഓണോ ഓഫോ ആക്കാം. WhatsApp, ടെക്സ്റ്റ് എന്നിവയ്ക്കൊപ്പം Facebook Messenger-ഉം ചാറ്റ് ഓപ്ഷനായി ചേർക്കാം. ചാറ്റ് ഓപ്ഷനുകൾ തിരഞ്ഞെടുത്ത പ്രദേശങ്ങളിലാണ് വരുന്നതെന്നും പ്രൊഫൈൽ അനുസരിച്ച് വ്യത്യാസപ്പെടാമെന്നും ഗൂഗിൾ പറയുന്നു.",
-      "why": "Review the booking links and chat buttons on every local client's profile.",
+      "date": "2026-12-08",
+      "cat": "Google Ads",
+      "title": "Google Ads now lets some users hide recommendations until a chosen date",
+      "short": "A new dismiss menu offers 7, 30 or 60 days, 6 months or a custom date.",
+      "summary": "Advertisers have spotted a new menu for dismissing Google Ads recommendations. You can dismiss one suggestion, or all current and future ones for the account, and choose how long. Google has not announced it, so your account may not show it yet.",
+      "ml": "Google Ads-ലെ recommendations ഒഴിവാക്കാനുള്ള പുതിയ മെനു ചില പരസ്യദാതാക്കൾ കണ്ടെത്തി. ഒരു നിർദ്ദേശം മാത്രമോ, അക്കൗണ്ടിലെ ഇപ്പോഴത്തെയും ഭാവിയിലെയും എല്ലാ നിർദ്ദേശങ്ങളുമോ ഒഴിവാക്കാം; എത്ര കാലത്തേക്ക് എന്നും തിരഞ്ഞെടുക്കാം. ഗൂഗിൾ ഇത് ഔദ്യോഗികമായി പ്രഖ്യാപിച്ചിട്ടില്ല, അതിനാൽ നിങ്ങളുടെ അക്കൗണ്ടിൽ ഇപ്പോൾ കാണണമെന്നില്ല.",
+      "why": "It can cut repeated suggestions that do not suit a small budget.",
       "links": [
         {
           "t": "PPC Land",
-          "u": "https://ppc.land/google-hands-local-businesses-the-off-switch-for-their-booking-partners/"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-07",
-      "cat": "AI Tools · Google",
-      "title": "Google's free Pomelli tool now turns shop photos into promo videos",
-      "short": "Small businesses, including in India, can make short promo videos from a few photos.",
-      "summary": "Pomelli, an experimental Google Labs marketing tool, added promo videos from photos, highlight reels from phone clips and short looping clips from a single image. It is free, works in English only and is for users aged 18 and over. PPC Land reports that India is among the supported countries.",
-      "ml": "Google Labs-ന്റെ പരീക്ഷണ മാർക്കറ്റിംഗ് ടൂളായ Pomelli-യിൽ ഫോട്ടോകളിൽ നിന്ന് പ്രൊമോ വീഡിയോ, ഫോൺ ക്ലിപ്പുകളിൽ നിന്ന് ഹൈലൈറ്റ് റീൽ, ഒറ്റ ചിത്രത്തിൽ നിന്ന് ചെറിയ ലൂപ്പിംഗ് ക്ലിപ്പ് എന്നിവ ഉണ്ടാക്കാനുള്ള സൗകര്യം ചേർത്തു. ഇത് സൗജന്യമാണ്, ഇംഗ്ലീഷിൽ മാത്രം പ്രവർത്തിക്കുന്നു, 18 വയസ്സും അതിനു മുകളിലുമുള്ളവർക്കാണ്. പിന്തുണയുള്ള രാജ്യങ്ങളിൽ ഇന്ത്യയും ഉണ്ടെന്ന് PPC Land റിപ്പോർട്ട് ചെയ്യുന്നു.",
-      "why": "It is a no-cost way for freelancers and shop owners to try video creatives for reels and ads.",
-      "links": [
-        {
-          "t": "PPC Land",
-          "u": "https://ppc.land/googles-pomelli-turns-a-few-shop-photos-into-a-free-promo-video/"
+          "u": "https://ppc.land/google-ads-lets-advertisers-snooze-recommendations-until-a-date-they-pick/"
         }
       ]
     },
     {
       "date": "2026-12-07",
       "cat": "Google Ads · AI",
-      "title": "Google job listing points to ads coming to the Gemini app",
-      "short": "A hiring post describes a role to bring advertising to Gemini; no launch date is given.",
-      "summary": "A Google job listing for an engineering director says the role is to bring advertising to the Gemini app. Google had earlier said it had no plans for ads there. On an earnings call, Google's business chief said the current focus is AI Mode and that they are not rushing.",
-      "ml": "Gemini ആപ്പിൽ പരസ്യങ്ങൾ കൊണ്ടുവരാനുള്ള എഞ്ചിനീയറിംഗ് ഡയറക്ടർ തസ്തികയിലേക്ക് ഗൂഗിൾ ഒരു ജോലി പരസ്യം നൽകിയിട്ടുണ്ട്. Gemini-യിൽ പരസ്യം കൊണ്ടുവരാൻ പദ്ധതിയില്ലെന്നാണ് ഗൂഗിൾ മുമ്പ് പറഞ്ഞിരുന്നത്. ഇപ്പോഴത്തെ ശ്രദ്ധ AI Mode-ലാണെന്നും തിരക്കുകൂട്ടുന്നില്ലെന്നും ഒരു ഏണിംഗ്സ് കോളിൽ ഗൂഗിളിന്റെ ചീഫ് ബിസിനസ് ഓഫീസർ പറഞ്ഞു.",
-      "why": "AI assistants are likely to become another ad channel, so it is worth learning how ads work in AI answers.",
+      "title": "Google Ads' Ask Advisor will soon help fix broken conversion tracking",
+      "short": "The AI assistant is set to find tracking problems and fix tags after you approve.",
+      "summary": "Google says Ask Advisor will soon detect and troubleshoot broken conversion tracking. It will scan your store, capture test checkout details and fix tags only after you approve. It is marked as coming soon, with no launch date.",
+      "ml": "തകരാറിലായ കൺവേർഷൻ ട്രാക്കിംഗ് കണ്ടെത്തി പരിഹരിക്കാൻ Ask Advisor ഉടൻ സഹായിക്കുമെന്ന് ഗൂഗിൾ പറയുന്നു. ഇത് നിങ്ങളുടെ സ്റ്റോർ സ്കാൻ ചെയ്ത് ടെസ്റ്റ് ചെക്ക്ഔട്ട് വിവരങ്ങൾ എടുക്കും; നിങ്ങൾ അനുമതി നൽകിയ ശേഷമേ ടാഗുകൾ ശരിയാക്കൂ. 'coming soon' എന്നാണ് പറയുന്നത്, ലോഞ്ച് തീയതി നൽകിയിട്ടില്ല.",
+      "why": "Students should still learn to test conversion tags, because wrong tracking wastes ad money.",
       "links": [
         {
-          "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/google-ads-to-gemini-42692.html"
+          "t": "PPC News Feed",
+          "u": "https://ppcnewsfeed.com/ppc-news/2026-12/ask-advisor-in-google-ads-to-spot-and-fix-broken-tags/"
         }
       ]
     },
     {
       "date": "2026-12-07",
-      "cat": "Google Discover · SEO",
-      "title": "Google says Discover now uses Search signals to fight low-quality AI content",
-      "short": "Content must pass policy, quality and trust checks, and good large images help.",
-      "summary": "At a Search Central Live event in Zurich, Google showed that Discover uses Search signals against AI slop. Content is checked for policy compliance, E-E-A-T quality (experience, expertise, authority, trust) and safety. Google also advised using large thumbnail images, though some of these changes date back to February 2026.",
-      "ml": "നിലവാരം കുറഞ്ഞ AI ഉള്ളടക്കം തടയാൻ Discover ഇപ്പോൾ സെർച്ച് സിഗ്നലുകൾ ഉപയോഗിക്കുന്നുവെന്ന് സൂറിച്ചിലെ Search Central Live പരിപാടിയിൽ ഗൂഗിൾ വ്യക്തമാക്കി. പോളിസി പാലിക്കുന്നുണ്ടോ, E-E-A-T നിലവാരം (അനുഭവം, വൈദഗ്ധ്യം, ആധികാരികത, വിശ്വാസ്യത), സുരക്ഷ എന്നിവ പരിശോധിക്കും. വലിയ തംബ്നെയിൽ ചിത്രങ്ങൾ ഉപയോഗിക്കണമെന്നും ഗൂഗിൾ ഉപദേശിച്ചു; എന്നാൽ ഇതിൽ ചില മാറ്റങ്ങൾ 2026 ഫെബ്രുവരി മുതൽ ഉള്ളതാണ്.",
-      "why": "Bloggers who want Discover traffic should publish original, trustworthy articles with strong images.",
+      "cat": "SEO · Google Search Console",
+      "title": "Google warns: blocking Googlebot with 403 errors can drop pages from Search",
+      "short": "If your server or firewall refuses Google's crawler, important pages can slowly disappear.",
+      "summary": "Google's John Mueller shared an example of the Search Console message sent to sites that block Googlebot with HTTP 403 (access forbidden) errors. It says affected pages can drop out of Search over time. You can check sample pages with the URL Inspection tool.",
+      "ml": "HTTP 403 (access forbidden) എറർ വഴി Googlebot-നെ തടയുന്ന സൈറ്റുകൾക്ക് Search Console അയക്കുന്ന സന്ദേശത്തിന്റെ ഒരു ഉദാഹരണം ഗൂഗിളിന്റെ John Mueller പങ്കുവെച്ചു. അത്തരം പേജുകൾ കാലക്രമേണ സെർച്ചിൽ നിന്ന് പുറത്താകാം. URL Inspection ടൂൾ ഉപയോഗിച്ച് പേജുകൾ പരിശോധിക്കാം.",
+      "why": "Check your firewall or security plugin before blaming a traffic drop on a Google update.",
       "links": [
         {
           "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/google-discover-ai-slop-eligibility-gate-42689.html"
+          "u": "https://www.seroundtable.com/google-notification-blocking-googlebot-http-403-42705.html"
         }
       ]
     },
@@ -126,52 +145,33 @@
       "date": "2026-11-26",
       "cat": "WhatsApp Business · India",
       "title": "WhatsApp API users in India face a 31 December INR billing deadline",
-      "short": "Eligible accounts not billed in rupees may stop delivering messages from 1 January 2027.",
-      "summary": "Eligible India-billed WhatsApp Business Platform (API) accounts must move to rupee billing by 31 December 2026. Messages from non-INR accounts will not be delivered from 1 January 2027. One provider says an existing dollar account cannot simply be switched, so ask your service provider what you need to do.",
-      "ml": "ഇന്ത്യയിൽ ബിൽ ചെയ്യുന്ന, യോഗ്യതയുള്ള വാട്സ്ആപ്പ് ബിസിനസ് പ്ലാറ്റ്ഫോം (API) അക്കൗണ്ടുകൾ 2026 ഡിസംബർ 31-നകം രൂപയിലുള്ള ബില്ലിംഗിലേക്ക് മാറണം. 2027 ജനുവരി 1 മുതൽ INR അല്ലാത്ത അക്കൗണ്ടുകളിൽ നിന്നുള്ള സന്ദേശങ്ങൾ ഡെലിവർ ചെയ്യില്ല. നിലവിലുള്ള ഡോളർ അക്കൗണ്ട് നേരിട്ട് മാറ്റാൻ കഴിയില്ലെന്ന് ഒരു പ്രൊവൈഡർ പറയുന്നു; അതിനാൽ എന്ത് ചെയ്യണമെന്ന് നിങ്ങളുടെ സർവീസ് പ്രൊവൈഡറോട് ചോദിക്കുക.",
+      "short": "Eligible accounts not billed in rupees will stop delivering messages from 1 January 2027.",
+      "summary": "Eligible WhatsApp Business Platform (API) accounts must move to rupee billing by 31 December 2026. Messages from accounts that have not moved will not be delivered from 1 January 2027. The move uses a new WhatsApp Business Account rather than switching the old one, so ask your service provider early.",
+      "ml": "യോഗ്യതയുള്ള വാട്സ്ആപ്പ് ബിസിനസ് പ്ലാറ്റ്ഫോം (API) അക്കൗണ്ടുകൾ 2026 ഡിസംബർ 31-നകം രൂപയിലുള്ള ബില്ലിംഗിലേക്ക് മാറണം. മാറാത്ത അക്കൗണ്ടുകളിൽ നിന്നുള്ള സന്ദേശങ്ങൾ 2027 ജനുവരി 1 മുതൽ ഡെലിവർ ചെയ്യില്ല. പഴയ അക്കൗണ്ട് മാറ്റുന്നതിന് പകരം പുതിയ WhatsApp Business Account ഉണ്ടാക്കിയാണ് ഈ മാറ്റം, അതിനാൽ സർവീസ് പ്രൊവൈഡറോട് നേരത്തെ ചോദിക്കുക.",
       "why": "If you or a client sends OTPs, order alerts or offers through the API, check the billing currency now.",
       "links": [
         {
-          "t": "Logic Launch",
-          "u": "https://logiclaunch.in/blog/whatsapp-inr-billing-deadline-31-december-2026-india"
+          "t": "Zoho Community",
+          "u": "https://help.zoho.com/portal/en/community/topic/important-update-whatsapp-business-account-migration-to-inr"
         },
         {
           "t": "Monty Mobile",
-          "u": "https://montymobile.com/blogs/whatsapp-business-api-pricing-in-india-inr-rates-gst-and-the-2026-currency-migration-deadline/"
+          "u": "https://montymobile.com/blogs/whatsapp-business-api-pricing-in-india-inr-rates-gst-and-the-2026-currency-migration-deadline"
         }
       ]
     },
     {
-      "date": "2026-12-02",
-      "cat": "Instagram",
-      "title": "Meta will stop recommending unlabelled realistic AI content",
-      "short": "Realistic AI posts without a label can lose reach on Instagram and Facebook.",
-      "summary": "Meta says realistic AI images, videos and audio that are not disclosed, and in some cases the profiles posting them, will not be eligible for recommendations. Creators can get eligibility back by adding the label or asking for a review. Clearly cartoon-style content and minor AI edits are exempt, and the label itself does not affect reach.",
-      "ml": "ലേബൽ ഇല്ലാത്ത യഥാർത്ഥമെന്ന് തോന്നുന്ന AI ചിത്രങ്ങൾ, വീഡിയോകൾ, ഓഡിയോ എന്നിവയും ചില സാഹചര്യങ്ങളിൽ അവ പോസ്റ്റ് ചെയ്യുന്ന പ്രൊഫൈലുകളും ഇനി റെക്കമെൻഡ് ചെയ്യില്ലെന്ന് മെറ്റ പറയുന്നു. ലേബൽ ചേർത്തോ റിവ്യൂ ആവശ്യപ്പെട്ടോ ക്രിയേറ്റർമാർക്ക് യോഗ്യത തിരികെ നേടാം. വ്യക്തമായും കാർട്ടൂൺ ശൈലിയിലുള്ള ഉള്ളടക്കത്തിനും ചെറിയ AI എഡിറ്റുകൾക്കും ഇളവുണ്ട്; ലേബൽ തന്നെ റീച്ചിനെ ബാധിക്കില്ല.",
-      "why": "If you use AI visuals or voice in your own or client reels, label them to protect reach.",
+      "date": "2026-12-07",
+      "cat": "Threads · Social Media",
+      "title": "Meta explains how to get more reach for your posts on Threads",
+      "short": "Original opinions, thoughtful replies and relevant topic tags can help posts travel.",
+      "summary": "Meta says Threads can show your posts and even your replies to people who do not follow you. How people respond early on affects how widely a post is recommended. It suggests sharing your own experience, being specific, using a relevant topic tag or community and commenting on trends while they are fresh.",
+      "ml": "നിങ്ങളുടെ പോസ്റ്റുകളും റിപ്ലൈകളും പോലും ഫോളോ ചെയ്യാത്തവർക്ക് Threads കാണിച്ചേക്കാമെന്ന് മെറ്റ പറയുന്നു. തുടക്കത്തിലെ പ്രതികരണങ്ങൾ പോസ്റ്റ് എത്രത്തോളം റെക്കമെൻഡ് ചെയ്യപ്പെടും എന്നതിനെ സ്വാധീനിക്കും. സ്വന്തം അനുഭവം പങ്കുവെക്കുക, കൃത്യമായ വിഷയം പറയുക, അനുയോജ്യമായ ടോപ്പിക് ടാഗോ കമ്മ്യൂണിറ്റിയോ ഉപയോഗിക്കുക, ട്രെൻഡുകളെക്കുറിച്ച് സമയത്ത് പ്രതികരിക്കുക എന്നിവയാണ് നിർദ്ദേശങ്ങൾ.",
+      "why": "It is a free, official checklist for students and small brands trying to grow without ads.",
       "links": [
         {
-          "t": "MediaNama",
-          "u": "https://medianama.com/2026/12/223-meta-limit-unlabelled-ai-content-instagram-facebook"
-        },
-        {
-          "t": "Technobaboy",
-          "u": "https://technobaboy.com/2026/12/04/instagram-tightens-rules-on-unlabeled-ai-generated-content"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-04",
-      "cat": "Google Ads",
-      "title": "Exact and phrase match ads can now show in AI Overviews and AI Mode",
-      "short": "You do not need broad match for your Search ads to appear in Google's AI answers.",
-      "summary": "Google's help page now says exact and phrase match keywords are eligible in AI Overviews and AI Mode when a search shows direct buying intent. They are not eligible to be matched to broader, exploratory questions. Google confirmed to Search Engine Roundtable that the change is live.",
-      "ml": "ഒരു സെർച്ചിൽ നേരിട്ട് വാങ്ങാനുള്ള ഉദ്ദേശം കാണുമ്പോൾ എക്സാക്റ്റ്, ഫ്രേസ് മാച്ച് കീവേഡ് പരസ്യങ്ങൾക്കും AI Overviews-ലും AI Mode-ലും വരാമെന്ന് ഗൂഗിളിന്റെ ഹെൽപ്പ് പേജ് ഇപ്പോൾ പറയുന്നു. വിശാലമായ, വിവരം തേടുന്ന ചോദ്യങ്ങൾക്ക് ഇവ മാച്ച് ചെയ്യില്ല. ഈ മാറ്റം ലൈവ് ആണെന്ന് ഗൂഗിൾ സെർച്ച് എഞ്ചിൻ റൗണ്ട്ടേബിളിനോട് സ്ഥിരീകരിച്ചു.",
-      "why": "Small advertisers with tight keyword lists may now get AI placements, so check search terms and results.",
-      "links": [
-        {
-          "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/google-ads-exact-phrase-match-ai-42680.html"
+          "t": "Meta Newsroom",
+          "u": "https://about.fb.com/news/2026/12/how-to-make-your-posts-go-further-on-threads/"
         }
       ]
     }
