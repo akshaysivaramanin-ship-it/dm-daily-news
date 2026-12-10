@@ -1,22 +1,56 @@
 {
-  "updated": "2026-12-09T06:25:02+05:30",
+  "updated": "2026-12-10T06:30:15+05:30",
   "items": [
     {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "cat": "Google Search · SEO",
-      "title": "Google's December 2026 spam update is now rolling out",
-      "short": "A global spam update began on 8 December and may take one to two weeks to finish.",
-      "summary": "Google started its December 2026 spam update, the fifth spam update of this year, and it applies to all languages and countries. Google's status page says it may take up to a week, while its LinkedIn post says up to two weeks. Sites that lose traffic should check Google's spam policies, and recovery can take many months.",
-      "ml": "ഗൂഗിൾ 2026 ഡിസംബർ സ്പാം അപ്ഡേറ്റ് ആരംഭിച്ചു; ഈ വർഷത്തെ അഞ്ചാമത്തെ സ്പാം അപ്ഡേറ്റാണിത്, എല്ലാ ഭാഷകൾക്കും രാജ്യങ്ങൾക്കും ബാധകമാണ്. ഇത് പൂർത്തിയാകാൻ ഒരാഴ്ച വരെ എടുക്കാമെന്ന് ഗൂഗിളിന്റെ സ്റ്റാറ്റസ് പേജും രണ്ടാഴ്ച വരെ എന്ന് LinkedIn പോസ്റ്റും പറയുന്നു. ട്രാഫിക് കുറയുന്ന സൈറ്റുകൾ ഗൂഗിളിന്റെ സ്പാം പോളിസികൾ പരിശോധിക്കണം; തിരിച്ചുവരവിന് മാസങ്ങൾ എടുത്തേക്കാം.",
-      "why": "Watch your rankings over the next two weeks and note the 8 December start date in client reports.",
+      "title": "Google's December 2026 spam update has finished rolling out in about a day",
+      "short": "The global spam update that began on 8 December was completed on 9 December.",
+      "summary": "Google's December 2026 spam update started on 8 December and Google confirmed it was complete on 9 December, so it took only about one day. It applied to all regions and languages and targeted sites that break Google's spam policies. Google says affected sites should review its spam policies, and recovery can take many months.",
+      "ml": "ഡിസംബർ 8-ന് ആരംഭിച്ച ഗൂഗിളിന്റെ 2026 ഡിസംബർ സ്പാം അപ്ഡേറ്റ് ഡിസംബർ 9-ന് പൂർത്തിയായതായി ഗൂഗിൾ സ്ഥിരീകരിച്ചു; ഏകദേശം ഒരു ദിവസം മാത്രമാണ് എടുത്തത്. എല്ലാ രാജ്യങ്ങൾക്കും ഭാഷകൾക്കും ബാധകമായ ഈ അപ്ഡേറ്റ് ഗൂഗിളിന്റെ സ്പാം നയങ്ങൾ ലംഘിക്കുന്ന സൈറ്റുകളെയാണ് ലക്ഷ്യമിട്ടത്. ട്രാഫിക് കുറഞ്ഞ സൈറ്റുകൾ സ്പാം നയങ്ങൾ പരിശോധിക്കണം; തിരിച്ചുവരവിന് മാസങ്ങൾ എടുത്തേക്കാം.",
+      "why": "If your or a client's traffic dropped on 8–9 December, now is the time to check the site against Google's spam policies.",
       "links": [
         {
           "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/google-december-2026-spam-update-42709.html"
+          "u": "https://www.seroundtable.com/google-december-2026-spam-update-done-42721.html"
         },
         {
-          "t": "PPC Land",
-          "u": "https://ppc.land/googles-december-spam-update-one-week-on-its-dashboard-two-on-linkedin/"
+          "t": "SER Daily Recap, 9 Dec",
+          "u": "https://www.seroundtable.com/recap-12-09-2026-42725.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "cat": "Google Search Console",
+      "title": "Search Console API now gives AI Overviews and AI Mode performance data",
+      "short": "Developers and tools can now pull clicks and impressions from Google's AI features through the API.",
+      "summary": "Google added generative AI performance data to the Search Console API, showing clicks, impressions and CTR from AI Overviews, AI Mode and AI features in Discover, with data from 18 May 2026. Average position and query-level details are not included. The API also now supports platform properties for creator profiles on YouTube, Instagram, TikTok and X.",
+      "ml": "Search Console API വഴി ഇനി AI Overviews, AI Mode, Discover-ലെ AI ഫീച്ചറുകൾ എന്നിവയിൽ നിന്നുള്ള ക്ലിക്കുകൾ, ഇംപ്രഷനുകൾ, CTR എന്നിവ ലഭിക്കും; 2026 മേയ് 18 മുതലുള്ള ഡാറ്റ ലഭ്യമാണ്. ശരാശരി പൊസിഷനും ക്വറി തിരിച്ചുള്ള വിവരങ്ങളും ഇതിൽ ഇല്ല. YouTube, Instagram, TikTok, X എന്നിവയിലെ ക്രിയേറ്റർ പ്രൊഫൈലുകൾക്കുള്ള platform properties-ഉം ഇനി API-യിൽ പിന്തുണയ്ക്കുന്നു.",
+      "why": "SEO reports and Looker Studio dashboards can soon show how much traffic a site gets from Google's AI answers.",
+      "links": [
+        {
+          "t": "Search Engine Roundtable",
+          "u": "https://www.seroundtable.com/google-sc-ai-api-access-42726.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "cat": "Instagram · India",
+      "title": "Instagram's TV app launches in India on Apple TV, Fire TV and Google TV",
+      "short": "Indians can now watch Reels and Stories on a big screen through the new Instagram TV app.",
+      "summary": "Meta expanded its Instagram TV app to India and six other countries. It works on select Apple TV, Amazon Fire TV and Google TV devices, plays Reels automatically in interest-based channels, and supports up to five accounts per TV. Users can also cast Reels from their phone on the same Wi-Fi.",
+      "ml": "ഇൻസ്റ്റഗ്രാമിന്റെ TV ആപ്പ് ഇന്ത്യയിലും മറ്റ് ആറ് രാജ്യങ്ങളിലും മെറ്റ ലഭ്യമാക്കി. തിരഞ്ഞെടുത്ത Apple TV, Amazon Fire TV, Google TV ഉപകരണങ്ങളിൽ ഇത് പ്രവർത്തിക്കും; താൽപ്പര്യങ്ങൾ അനുസരിച്ചുള്ള ചാനലുകളിൽ റീൽസ് തനിയെ പ്ലേ ആകും, ഒരു TV-യിൽ അഞ്ച് അക്കൗണ്ടുകൾ വരെ ഉപയോഗിക്കാം. ഒരേ Wi-Fi-യിലുള്ള ഫോണിൽ നിന്ന് റീൽസ് കാസ്റ്റ് ചെയ്യാനും കഴിയും.",
+      "why": "Reels may now be watched on family TVs, so creators and brands should think about horizontal video and shared viewing.",
+      "links": [
+        {
+          "t": "Business Today",
+          "u": "https://www.businesstoday.in/technology/news/story/instagram-wants-your-tv-screen-next-reels-are-coming-to-india-on-apple-tv-fire-tv-and-more-572094-2026-12-09"
+        },
+        {
+          "t": "MacRumors",
+          "u": "https://www.macrumors.com/2026/12/09/instagram-app-for-apple-tv-more-countries/"
         }
       ]
     },
@@ -40,36 +74,17 @@
       ]
     },
     {
-      "date": "2026-12-02",
-      "cat": "Google Ads",
-      "title": "Google Ads can place a Call or WhatsApp banner over your landing page",
-      "short": "The new Featured actions beta is on by default for eligible campaigns, but you can switch it off.",
-      "summary": "When someone taps your Search ad in the Google Search app, a Google banner can appear on top of your page with a button such as Call, WhatsApp or Request demo. It is a beta for campaigns that optimise for calls, messages or similar leads, and Google says there is no extra fee beyond the click. You can turn it off under Admin, Account settings, Featured actions.",
-      "ml": "Google Search ആപ്പിൽ ഒരാൾ നിങ്ങളുടെ സെർച്ച് പരസ്യത്തിൽ ടാപ്പ് ചെയ്യുമ്പോൾ, നിങ്ങളുടെ പേജിന് മുകളിൽ Call, WhatsApp, Request demo പോലുള്ള ബട്ടണുള്ള ഒരു ഗൂഗിൾ ബാനർ വരാം. കോൾ, മെസേജ് പോലുള്ള ലീഡുകൾ ലക്ഷ്യമിടുന്ന ക്യാമ്പെയ്‌നുകൾക്കുള്ള ബീറ്റ ഫീച്ചറാണിത്; ക്ലിക്കിന് പുറമെ അധിക ഫീസില്ലെന്ന് ഗൂഗിൾ പറയുന്നു. Admin, Account settings, Featured actions എന്ന ഭാഗത്ത് ഇത് ഓഫ് ചെയ്യാം.",
-      "why": "Check this setting for lead generation clients so a banner they did not plan does not surprise them.",
+      "date": "2026-12-08",
+      "cat": "Google Search · AI",
+      "title": "Nano Banana 3 now powers image creation in Google Search, AI Mode and Lens",
+      "short": "Google's newest image model lets anyone create and edit images right inside Search for free.",
+      "summary": "Google's new image model, Nano Banana 3, now handles all image creation and editing requests in Search, AI Mode and Google Lens, rolling out globally with no subscription. You can ask Search to create an image or upload one and edit it. Google says it follows instructions better and supports transparent backgrounds.",
+      "ml": "ഗൂഗിളിന്റെ പുതിയ ഇമേജ് മോഡലായ Nano Banana 3 ഇനി Search, AI Mode, Google Lens എന്നിവയിലെ എല്ലാ ഇമേജ് നിർമ്മാണവും എഡിറ്റിംഗും കൈകാര്യം ചെയ്യും; സബ്സ്ക്രിപ്ഷൻ ഇല്ലാതെ ലോകമെമ്പാടും ലഭ്യമാക്കുന്നു. Search-നോട് ഒരു ചിത്രം ഉണ്ടാക്കാൻ ആവശ്യപ്പെടാം, അല്ലെങ്കിൽ ചിത്രം അപ്‌ലോഡ് ചെയ്ത് എഡിറ്റ് ചെയ്യാം. നിർദ്ദേശങ്ങൾ കൂടുതൽ കൃത്യമായി പാലിക്കുമെന്നും ട്രാൻസ്പരന്റ് ബാക്ക്ഗ്രൗണ്ട് പിന്തുണയ്ക്കുമെന്നും ഗൂഗിൾ പറയുന്നു.",
+      "why": "Freelancers and small businesses get a free tool for quick social posts, product mockups and ad creatives.",
       "links": [
         {
-          "t": "PPC Land",
-          "u": "https://ppc.land/googles-search-app-pins-its-own-contact-banner-over-advertisers-pages/"
-        },
-        {
-          "t": "PPC News Feed",
-          "u": "https://ppcnewsfeed.com/ppc-news/2026-12/google-ads-introduces-featured-actions/"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-30",
-      "cat": "Google Ads · Performance Max",
-      "title": "New Performance Max campaigns now pull images from your website by default",
-      "short": "From 4 December you must opt out in each new campaign if you do not want this.",
-      "summary": "New Performance Max campaigns now let Google AI pick images from your landing pages and use them in ads, even if Dynamic images is off for the account. Existing campaigns keep their settings. To opt out, untick the Landing page images box in the Images section, and remember that opting in means you confirm you have rights to those images.",
-      "ml": "പുതിയ Performance Max ക്യാമ്പെയ്‌നുകളിൽ, അക്കൗണ്ടിൽ Dynamic images ഓഫ് ആണെങ്കിലും, Google AI നിങ്ങളുടെ ലാൻഡിംഗ് പേജിൽ നിന്ന് ചിത്രങ്ങൾ എടുത്ത് പരസ്യങ്ങളിൽ ഉപയോഗിക്കും. നിലവിലുള്ള ക്യാമ്പെയ്‌നുകളുടെ സെറ്റിംഗ്സ് മാറില്ല. വേണ്ടെങ്കിൽ Images ഭാഗത്തെ Landing page images ടിക്ക് ഒഴിവാക്കുക; ഇത് ഓണാക്കി വെച്ചാൽ ആ ചിത്രങ്ങളുടെ അവകാശം നിങ്ങൾക്കുണ്ടെന്ന് സ്ഥിരീകരിക്കുന്നതായി കണക്കാക്കും.",
-      "why": "Stock or borrowed photos on a client's site could end up in ads, so check this before launch.",
-      "links": [
-        {
-          "t": "Search Engine Journal",
-          "u": "https://www.searchenginejournal.com/google-pmax-image-extraction-default/599475/"
+          "t": "Search Engine Roundtable",
+          "u": "https://www.seroundtable.com/nano-banana-3-google-search-42707.html"
         }
       ]
     },
@@ -83,61 +98,61 @@
       "why": "Businesses that message new customers should introduce themselves clearly and message only people who expect it.",
       "links": [
         {
+          "t": "Meta Newsroom (India)",
+          "u": "https://about.fb.com/news/2026/12/whatsapp-launches-scam-alert-strengthens-collaboration-with-sebi-to-drive-awareness-on-investment-scams-in-india/"
+        },
+        {
           "t": "Meta Newsroom",
           "u": "https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/"
         },
         {
           "t": "Business Today",
           "u": "https://www.businesstoday.in/technology/news/story/meta-and-sebi-join-forces-to-tackle-investment-scams-in-india-know-about-new-scam-alert-feature-on-whatsapp-571835-2026-12-08"
-        },
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "cat": "Google Ads · Shopping",
+      "title": "Google Shopping ads spotted with an 'AI' disclosure label",
+      "short": "Some Shopping ads in Google Search now carry a small AI label with an info icon.",
+      "summary": "Search Engine Roundtable reported Google Shopping ads in the Search carousel showing an AI disclosure label, a circled 'i' next to the word AI. It was spotted in a screenshot shared on LinkedIn. Google has shown AI labels on other ad types before.",
+      "ml": "ഗൂഗിൾ സെർച്ചിലെ ഷോപ്പിംഗ് പരസ്യ കറൗസലിൽ 'AI' എന്ന വാക്കിനൊപ്പം വൃത്തത്തിലുള്ള 'i' ഐക്കണുള്ള AI ഡിസ്‌ക്ലോഷർ ലേബൽ കണ്ടതായി Search Engine Roundtable റിപ്പോർട്ട് ചെയ്തു. LinkedIn-ൽ പങ്കുവെച്ച സ്ക്രീൻഷോട്ടിലാണ് ഇത് കണ്ടത്. മറ്റ് പരസ്യങ്ങളിലും ഗൂഗിൾ മുമ്പ് AI ലേബലുകൾ കാണിച്ചിട്ടുണ്ട്.",
+      "why": "E-commerce sellers should watch whether AI-labelled Shopping ads change clicks or shopper trust.",
+      "links": [
         {
-          "t": "PPC Land",
-          "u": "https://ppc.land/whatsapps-opt-in-scam-alert-pauses-chats-from-suspicious-strangers/"
+          "t": "Search Engine Roundtable",
+          "u": "https://www.seroundtable.com/google-shopping-ads-ai-label-42711.html"
         }
       ]
     },
     {
       "date": "2026-12-08",
-      "cat": "Google Ads",
-      "title": "Google Ads now lets some users hide recommendations until a chosen date",
-      "short": "A new dismiss menu offers 7, 30 or 60 days, 6 months or a custom date.",
-      "summary": "Advertisers have spotted a new menu for dismissing Google Ads recommendations. You can dismiss one suggestion, or all current and future ones for the account, and choose how long. Google has not announced it, so your account may not show it yet.",
-      "ml": "Google Ads-ലെ recommendations ഒഴിവാക്കാനുള്ള പുതിയ മെനു ചില പരസ്യദാതാക്കൾ കണ്ടെത്തി. ഒരു നിർദ്ദേശം മാത്രമോ, അക്കൗണ്ടിലെ ഇപ്പോഴത്തെയും ഭാവിയിലെയും എല്ലാ നിർദ്ദേശങ്ങളുമോ ഒഴിവാക്കാം; എത്ര കാലത്തേക്ക് എന്നും തിരഞ്ഞെടുക്കാം. ഗൂഗിൾ ഇത് ഔദ്യോഗികമായി പ്രഖ്യാപിച്ചിട്ടില്ല, അതിനാൽ നിങ്ങളുടെ അക്കൗണ്ടിൽ ഇപ്പോൾ കാണണമെന്നില്ല.",
-      "why": "It can cut repeated suggestions that do not suit a small budget.",
-      "links": [
-        {
-          "t": "PPC Land",
-          "u": "https://ppc.land/google-ads-lets-advertisers-snooze-recommendations-until-a-date-they-pick/"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-07",
       "cat": "Google Ads · AI",
-      "title": "Google Ads' Ask Advisor will soon help fix broken conversion tracking",
-      "short": "The AI assistant is set to find tracking problems and fix tags after you approve.",
-      "summary": "Google says Ask Advisor will soon detect and troubleshoot broken conversion tracking. It will scan your store, capture test checkout details and fix tags only after you approve. It is marked as coming soon, with no launch date.",
-      "ml": "തകരാറിലായ കൺവേർഷൻ ട്രാക്കിംഗ് കണ്ടെത്തി പരിഹരിക്കാൻ Ask Advisor ഉടൻ സഹായിക്കുമെന്ന് ഗൂഗിൾ പറയുന്നു. ഇത് നിങ്ങളുടെ സ്റ്റോർ സ്കാൻ ചെയ്ത് ടെസ്റ്റ് ചെക്ക്ഔട്ട് വിവരങ്ങൾ എടുക്കും; നിങ്ങൾ അനുമതി നൽകിയ ശേഷമേ ടാഗുകൾ ശരിയാക്കൂ. 'coming soon' എന്നാണ് പറയുന്നത്, ലോഞ്ച് തീയതി നൽകിയിട്ടില്ല.",
-      "why": "Students should still learn to test conversion tags, because wrong tracking wastes ad money.",
-      "links": [
-        {
-          "t": "PPC News Feed",
-          "u": "https://ppcnewsfeed.com/ppc-news/2026-12/ask-advisor-in-google-ads-to-spot-and-fix-broken-tags/"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-07",
-      "cat": "SEO · Google Search Console",
-      "title": "Google warns: blocking Googlebot with 403 errors can drop pages from Search",
-      "short": "If your server or firewall refuses Google's crawler, important pages can slowly disappear.",
-      "summary": "Google's John Mueller shared an example of the Search Console message sent to sites that block Googlebot with HTTP 403 (access forbidden) errors. It says affected pages can drop out of Search over time. You can check sample pages with the URL Inspection tool.",
-      "ml": "HTTP 403 (access forbidden) എറർ വഴി Googlebot-നെ തടയുന്ന സൈറ്റുകൾക്ക് Search Console അയക്കുന്ന സന്ദേശത്തിന്റെ ഒരു ഉദാഹരണം ഗൂഗിളിന്റെ John Mueller പങ്കുവെച്ചു. അത്തരം പേജുകൾ കാലക്രമേണ സെർച്ചിൽ നിന്ന് പുറത്താകാം. URL Inspection ടൂൾ ഉപയോഗിച്ച് പേജുകൾ പരിശോധിക്കാം.",
-      "why": "Check your firewall or security plugin before blaming a traffic drop on a Google update.",
+      "title": "Google says it is 'reinventing' search ads for AI Overviews and AI Mode",
+      "short": "Google's search chief says ads will be redesigned for AI answers, not just placed inside them.",
+      "summary": "Google's Nick Fox said in a Fortune interview that Google is reinventing the search ad experience. He said Google should not just put traditional ads into AI responses, but design new ad formats for AI search. Google is first improving AI Overviews and AI Mode for users, then building new ways to show ads.",
+      "ml": "ഗൂഗിൾ സെർച്ച് പരസ്യ അനുഭവം പുതുതായി രൂപകൽപ്പന ചെയ്യുകയാണെന്ന് Fortune അഭിമുഖത്തിൽ ഗൂഗിളിന്റെ നിക്ക് ഫോക്സ് പറഞ്ഞു. പഴയ രീതിയിലുള്ള പരസ്യങ്ങൾ AI മറുപടികളിൽ ചേർക്കുകയല്ല, AI സെർച്ചിനായി പുതിയ പരസ്യ ഫോർമാറ്റുകൾ ഉണ്ടാക്കുകയാണ് വേണ്ടതെന്ന് അദ്ദേഹം വ്യക്തമാക്കി. ആദ്യം AI Overviews, AI Mode എന്നിവ ഉപയോക്താക്കൾക്കായി മെച്ചപ്പെടുത്തി, പിന്നീട് പരസ്യം കാണിക്കാനുള്ള പുതിയ വഴികൾ ഒരുക്കും.",
+      "why": "Google Ads learners should watch for new ad formats built for AI search and keep their skills updated.",
       "links": [
         {
           "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/google-notification-blocking-googlebot-http-403-42705.html"
+          "u": "https://www.seroundtable.com/google-reinventing-search-ads-42720.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "cat": "Instagram",
+      "title": "Instagram explains there isn't just one algorithm, and how to control your feed",
+      "short": "Meta's new ReelTalk series explains how Feed, Stories, Explore and Reels each recommend content.",
+      "summary": "Meta launched ReelTalk, an Instagram video series where Instagram's VP of Product answers questions about algorithms. Instagram says Feed, Stories, Explore and Reels each work differently, using signals like what you watch, like, save and share. Users can shape results with tools like Your Algorithm, Not Interested and Recommendations Reset.",
+      "ml": "ഇൻസ്റ്റഗ്രാമിന്റെ VP of Product അൽഗോരിതങ്ങളെക്കുറിച്ചുള്ള ചോദ്യങ്ങൾക്ക് മറുപടി നൽകുന്ന ReelTalk എന്ന വീഡിയോ സീരീസ് മെറ്റ ആരംഭിച്ചു. Feed, Stories, Explore, Reels എന്നിവ ഓരോന്നും വ്യത്യസ്തമായാണ് പ്രവർത്തിക്കുന്നതെന്നും നിങ്ങൾ കാണുന്നതും ലൈക്ക് ചെയ്യുന്നതും സേവ് ചെയ്യുന്നതും ഷെയർ ചെയ്യുന്നതുമായ സിഗ്നലുകൾ ഉപയോഗിക്കുന്നുവെന്നും ഇൻസ്റ്റഗ്രാം പറയുന്നു. Your Algorithm, Not Interested, Recommendations Reset പോലുള്ള ടൂളുകൾ ഉപയോഗിച്ച് ഉപയോക്താക്കൾക്ക് ഫലങ്ങൾ മാറ്റാം.",
+      "why": "Creating content people save and share is still the clearest signal for growing reach on Instagram.",
+      "links": [
+        {
+          "t": "Meta Newsroom",
+          "u": "https://about.fb.com/news/2026/12/introducing-reeltalk-jimmy-rees-asks-what-shapes-your-instagram-algorithms/"
         }
       ]
     },
@@ -157,21 +172,6 @@
         {
           "t": "Monty Mobile",
           "u": "https://montymobile.com/blogs/whatsapp-business-api-pricing-in-india-inr-rates-gst-and-the-2026-currency-migration-deadline"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-07",
-      "cat": "Threads · Social Media",
-      "title": "Meta explains how to get more reach for your posts on Threads",
-      "short": "Original opinions, thoughtful replies and relevant topic tags can help posts travel.",
-      "summary": "Meta says Threads can show your posts and even your replies to people who do not follow you. How people respond early on affects how widely a post is recommended. It suggests sharing your own experience, being specific, using a relevant topic tag or community and commenting on trends while they are fresh.",
-      "ml": "നിങ്ങളുടെ പോസ്റ്റുകളും റിപ്ലൈകളും പോലും ഫോളോ ചെയ്യാത്തവർക്ക് Threads കാണിച്ചേക്കാമെന്ന് മെറ്റ പറയുന്നു. തുടക്കത്തിലെ പ്രതികരണങ്ങൾ പോസ്റ്റ് എത്രത്തോളം റെക്കമെൻഡ് ചെയ്യപ്പെടും എന്നതിനെ സ്വാധീനിക്കും. സ്വന്തം അനുഭവം പങ്കുവെക്കുക, കൃത്യമായ വിഷയം പറയുക, അനുയോജ്യമായ ടോപ്പിക് ടാഗോ കമ്മ്യൂണിറ്റിയോ ഉപയോഗിക്കുക, ട്രെൻഡുകളെക്കുറിച്ച് സമയത്ത് പ്രതികരിക്കുക എന്നിവയാണ് നിർദ്ദേശങ്ങൾ.",
-      "why": "It is a free, official checklist for students and small brands trying to grow without ads.",
-      "links": [
-        {
-          "t": "Meta Newsroom",
-          "u": "https://about.fb.com/news/2026/12/how-to-make-your-posts-go-further-on-threads/"
         }
       ]
     }
