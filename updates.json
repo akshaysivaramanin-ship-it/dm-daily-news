@@ -1,6 +1,66 @@
 {
-  "updated": "2026-12-10T06:30:15+05:30",
+  "updated": "2026-12-11T06:33:53+05:30",
   "items": [
+    {
+      "date": "2026-12-10",
+      "cat": "Google Search · SEO",
+      "title": "Google updates its Search Quality Rater Guidelines for the first time in 15 months",
+      "short": "The guidelines grew from 182 to 189 pages with new advice on outdated content and multi-part queries.",
+      "summary": "Google updated the guidelines that its human quality raters use to judge search results, calling it a minor update and the first in nearly 15 months. New parts cover outdated and mildly misleading content, how to understand queries, and searches with more than one part. Raters do not change rankings directly, but the guidelines show what Google considers a helpful, trustworthy page.",
+      "ml": "ഗൂഗിളിന്റെ ഹ്യൂമൻ ക്വാളിറ്റി റേറ്റർമാർ സെർച്ച് ഫലങ്ങൾ വിലയിരുത്താൻ ഉപയോഗിക്കുന്ന മാർഗനിർദ്ദേശങ്ങൾ ഗൂഗിൾ പുതുക്കി; ഏകദേശം 15 മാസത്തിനിടയിലെ ആദ്യ അപ്ഡേറ്റാണിത്, 'ചെറിയ അപ്ഡേറ്റ്' എന്നാണ് ഗൂഗിൾ വിശേഷിപ്പിച്ചത്. പഴകിയതും ചെറുതായി തെറ്റിദ്ധരിപ്പിക്കുന്നതുമായ ഉള്ളടക്കം, ചോദ്യങ്ങൾ എങ്ങനെ മനസ്സിലാക്കണം, ഒന്നിലധികം ഭാഗങ്ങളുള്ള സെർച്ചുകൾ എന്നിവയെക്കുറിച്ചുള്ള പുതിയ ഭാഗങ്ങളുണ്ട്. റേറ്റർമാർ നേരിട്ട് റാങ്കിംഗ് മാറ്റുന്നില്ലെങ്കിലും, സഹായകരവും വിശ്വസനീയവുമായ പേജ് എന്താണെന്ന് ഗൂഗിൾ കരുതുന്നത് ഇതിൽ നിന്ന് മനസ്സിലാക്കാം.",
+      "why": "Keep your and your clients' pages up to date, because Google now tells raters to watch for outdated content.",
+      "links": [
+        {
+          "t": "Search Engine Roundtable",
+          "u": "https://www.seroundtable.com/google-search-quality-raters-guidelines-updated-42734.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "cat": "Google Analytics",
+      "title": "Google Analytics now shows AI Overviews and AI Mode clicks from Search Console",
+      "short": "A new Generative AI report in GA4 shows impressions, clicks and CTR from Google's AI search features.",
+      "summary": "If your Search Console property is linked to Google Analytics, you can now open a Generative AI report under the Search Console menu. It shows impressions, clicks and click-through rate per page from AI Overviews and AI Mode, by country and device, with data from 18 May 2026. The report may still be rolling out, and it is kept separate from normal GA metrics like sessions.",
+      "ml": "നിങ്ങളുടെ Search Console പ്രോപ്പർട്ടി Google Analytics-മായി ലിങ്ക് ചെയ്തിട്ടുണ്ടെങ്കിൽ, Search Console മെനുവിൽ ഇനി Generative AI റിപ്പോർട്ട് കാണാം. AI Overviews, AI Mode എന്നിവയിൽ നിന്നുള്ള ഓരോ പേജിന്റെയും ഇംപ്രഷനുകൾ, ക്ലിക്കുകൾ, CTR എന്നിവ രാജ്യം, ഉപകരണം തിരിച്ച് ഇതിൽ കാണിക്കും; 2026 മേയ് 18 മുതലുള്ള ഡാറ്റ ലഭ്യമാണ്. റിപ്പോർട്ട് എല്ലാവർക്കും എത്താൻ സമയമെടുത്തേക്കാം; sessions പോലുള്ള സാധാരണ GA മെട്രിക്കുകളിൽ നിന്ന് വേറിട്ടാണ് ഇത് കാണിക്കുന്നത്.",
+      "why": "Students and freelancers can now show clients how much traffic comes from Google's AI answers, right inside GA4.",
+      "links": [
+        {
+          "t": "Search Engine Roundtable",
+          "u": "https://www.seroundtable.com/google-analytics-search-console-generative-ai-metrics-42740.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "cat": "Google Ads",
+      "title": "Google Ads fixes months-long bug that hid calls from ads and Business Profiles",
+      "short": "Calls through Google forwarding numbers were missing from reports and conversions; old data is not coming back.",
+      "summary": "Google fixed a global bug, first reported in July, that stopped Google forwarding numbers from working for calls from location ads and Google Business Profile clicks. Those calls were missing from call reports and were not counted as 'Calls from Ads' conversions. Google said it was a problem on its side, but the fix is not retroactive, so the lost data cannot be recovered.",
+      "ml": "ജൂലൈയിൽ ആദ്യം റിപ്പോർട്ട് ചെയ്ത ഒരു ആഗോള ബഗ് ഗൂഗിൾ പരിഹരിച്ചു; ലൊക്കേഷൻ പരസ്യങ്ങളിൽ നിന്നും Google Business Profile ക്ലിക്കുകളിൽ നിന്നുമുള്ള കോളുകൾക്ക് Google forwarding numbers പ്രവർത്തിക്കാത്തതായിരുന്നു പ്രശ്നം. ഈ കോളുകൾ കോൾ റിപ്പോർട്ടുകളിൽ വന്നില്ല, 'Calls from Ads' കൺവേർഷനുകളായി കണക്കാക്കിയതുമില്ല. പ്രശ്നം തങ്ങളുടെ ഭാഗത്തായിരുന്നുവെന്ന് ഗൂഗിൾ പറഞ്ഞു, പക്ഷേ പഴയ ഡാറ്റ തിരികെ ലഭിക്കില്ല.",
+      "why": "If a local business client saw fewer call conversions in recent months, this bug may explain it, not poor ad performance.",
+      "links": [
+        {
+          "t": "Search Engine Roundtable",
+          "u": "https://www.seroundtable.com/google-ads-forwarding-numbers-bug-42728.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "cat": "Google Search Console",
+      "title": "Bots may be inflating clicks in Search Console performance reports",
+      "short": "Data suggests bot traffic has been counted more in Search Console since about 31 October 2026.",
+      "summary": "Search Engine Roundtable reports unusual spikes in Search Console performance reports, and Morningscore data suggests bots have been counted more heavily since around 31 October. In one example, 28 pages showed 2,106 Search Console clicks but only 95 analytics visits. Google has not commented on this yet, though it said in 2021 that Search Console does not filter out all bot traffic.",
+      "ml": "Search Console പെർഫോമൻസ് റിപ്പോർട്ടുകളിൽ അസാധാരണമായ വർധനവ് കാണുന്നുവെന്ന് Search Engine Roundtable റിപ്പോർട്ട് ചെയ്തു; ഏകദേശം ഒക്ടോബർ 31 മുതൽ ബോട്ടുകളെ കൂടുതലായി എണ്ണുന്നുണ്ടെന്ന് Morningscore ഡാറ്റ സൂചിപ്പിക്കുന്നു. ഒരു ഉദാഹരണത്തിൽ, 28 പേജുകൾക്ക് Search Console-ൽ 2,106 ക്ലിക്കുകൾ കാണിച്ചപ്പോൾ അനലിറ്റിക്സിൽ 95 സന്ദർശനങ്ങൾ മാത്രമാണ് ഉണ്ടായിരുന്നത്. ഗൂഗിൾ ഇതുവരെ പ്രതികരിച്ചിട്ടില്ല; എല്ലാ ബോട്ട് ട്രാഫിക്കും Search Console ഫിൽട്ടർ ചെയ്യുന്നില്ലെന്ന് 2021-ൽ ഗൂഗിൾ പറഞ്ഞിരുന്നു.",
+      "why": "Before reporting a sudden click jump to a client, compare Search Console with GA4 to make sure it is real.",
+      "links": [
+        {
+          "t": "Search Engine Roundtable",
+          "u": "https://www.seroundtable.com/google-search-console-performance-reports-bots-42730.html"
+        }
+      ]
+    },
     {
       "date": "2026-12-09",
       "cat": "Google Search · SEO",
@@ -21,36 +81,51 @@
       ]
     },
     {
-      "date": "2026-12-09",
-      "cat": "Google Search Console",
-      "title": "Search Console API now gives AI Overviews and AI Mode performance data",
-      "short": "Developers and tools can now pull clicks and impressions from Google's AI features through the API.",
-      "summary": "Google added generative AI performance data to the Search Console API, showing clicks, impressions and CTR from AI Overviews, AI Mode and AI features in Discover, with data from 18 May 2026. Average position and query-level details are not included. The API also now supports platform properties for creator profiles on YouTube, Instagram, TikTok and X.",
-      "ml": "Search Console API വഴി ഇനി AI Overviews, AI Mode, Discover-ലെ AI ഫീച്ചറുകൾ എന്നിവയിൽ നിന്നുള്ള ക്ലിക്കുകൾ, ഇംപ്രഷനുകൾ, CTR എന്നിവ ലഭിക്കും; 2026 മേയ് 18 മുതലുള്ള ഡാറ്റ ലഭ്യമാണ്. ശരാശരി പൊസിഷനും ക്വറി തിരിച്ചുള്ള വിവരങ്ങളും ഇതിൽ ഇല്ല. YouTube, Instagram, TikTok, X എന്നിവയിലെ ക്രിയേറ്റർ പ്രൊഫൈലുകൾക്കുള്ള platform properties-ഉം ഇനി API-യിൽ പിന്തുണയ്ക്കുന്നു.",
-      "why": "SEO reports and Looker Studio dashboards can soon show how much traffic a site gets from Google's AI answers.",
+      "date": "2026-12-10",
+      "cat": "Google Ads · AI",
+      "title": "Google Ads Asset Studio can now turn photos with human faces into AI videos",
+      "short": "The AI video tool in Google Ads no longer rejects images that show people.",
+      "summary": "Asset Studio in Google Ads can now create AI videos from images that contain human faces, which it rejected before. Google's notice in the tool says videos can now be generated from such images. Experts say faces often work well in visual ad campaigns, so it is worth testing.",
+      "ml": "Google Ads-ലെ Asset Studio-യ്ക്ക് ഇനി മനുഷ്യമുഖങ്ങളുള്ള ചിത്രങ്ങളിൽ നിന്നും AI വീഡിയോകൾ ഉണ്ടാക്കാം; മുമ്പ് ഇത്തരം ചിത്രങ്ങൾ നിരസിച്ചിരുന്നു. ഇത്തരം ചിത്രങ്ങളിൽ നിന്ന് ഇനി വീഡിയോ ഉണ്ടാക്കാമെന്ന് ടൂളിനുള്ളിലെ അറിയിപ്പിൽ ഗൂഗിൾ പറയുന്നു. വിഷ്വൽ പരസ്യങ്ങളിൽ മുഖങ്ങൾ പൊതുവെ നന്നായി പ്രവർത്തിക്കുമെന്നതിനാൽ ഇത് പരീക്ഷിക്കേണ്ടതാണെന്ന് വിദഗ്ധർ പറയുന്നു.",
+      "why": "Small businesses without a video team can turn a simple photo of their staff or customers into a video ad.",
       "links": [
         {
           "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/google-sc-ai-api-access-42726.html"
+          "u": "https://www.seroundtable.com/google-ads-asset-studio-human-faces-42729.html"
         }
       ]
     },
     {
-      "date": "2026-12-08",
-      "cat": "Instagram · India",
-      "title": "Instagram's TV app launches in India on Apple TV, Fire TV and Google TV",
-      "short": "Indians can now watch Reels and Stories on a big screen through the new Instagram TV app.",
-      "summary": "Meta expanded its Instagram TV app to India and six other countries. It works on select Apple TV, Amazon Fire TV and Google TV devices, plays Reels automatically in interest-based channels, and supports up to five accounts per TV. Users can also cast Reels from their phone on the same Wi-Fi.",
-      "ml": "ഇൻസ്റ്റഗ്രാമിന്റെ TV ആപ്പ് ഇന്ത്യയിലും മറ്റ് ആറ് രാജ്യങ്ങളിലും മെറ്റ ലഭ്യമാക്കി. തിരഞ്ഞെടുത്ത Apple TV, Amazon Fire TV, Google TV ഉപകരണങ്ങളിൽ ഇത് പ്രവർത്തിക്കും; താൽപ്പര്യങ്ങൾ അനുസരിച്ചുള്ള ചാനലുകളിൽ റീൽസ് തനിയെ പ്ലേ ആകും, ഒരു TV-യിൽ അഞ്ച് അക്കൗണ്ടുകൾ വരെ ഉപയോഗിക്കാം. ഒരേ Wi-Fi-യിലുള്ള ഫോണിൽ നിന്ന് റീൽസ് കാസ്റ്റ് ചെയ്യാനും കഴിയും.",
-      "why": "Reels may now be watched on family TVs, so creators and brands should think about horizontal video and shared viewing.",
+      "date": "2026-12-09",
+      "cat": "Meta Ads · Privacy",
+      "title": "EU court rules Meta needs user consent for behavioural ads on Facebook and Instagram",
+      "short": "Meta lost its EU General Court challenge; consent is now the only legal route for such ads in Europe.",
+      "summary": "The EU General Court dismissed Meta's challenge to a 2023 data protection decision. This means Meta cannot use Facebook and Instagram user data for behavioural ads in Europe based on contract or legitimate interest, only with user consent. Meta can still appeal to the Court of Justice on points of law.",
+      "ml": "2023-ലെ ഒരു ഡാറ്റ സംരക്ഷണ തീരുമാനത്തിനെതിരായ മെറ്റയുടെ ഹർജി EU ജനറൽ കോടതി തള്ളി. ഇതോടെ യൂറോപ്പിൽ Facebook, Instagram ഉപയോക്താക്കളുടെ ഡാറ്റ ബിഹേവിയറൽ പരസ്യങ്ങൾക്കായി ഉപയോഗിക്കാൻ മെറ്റയ്ക്ക് ഉപയോക്താവിന്റെ സമ്മതം മാത്രമാണ് നിയമപരമായ വഴി. നിയമപരമായ വിഷയങ്ങളിൽ മാത്രം മെറ്റയ്ക്ക് Court of Justice-ൽ അപ്പീൽ നൽകാം.",
+      "why": "If you run Meta ads for clients targeting Europe, expect smaller targetable audiences; privacy rules are tightening worldwide.",
       "links": [
         {
-          "t": "Business Today",
-          "u": "https://www.businesstoday.in/technology/news/story/instagram-wants-your-tv-screen-next-reels-are-coming-to-india-on-apple-tv-fire-tv-and-more-572094-2026-12-09"
+          "t": "PPC Land",
+          "u": "https://ppc.land/meta-loses-eu-court-fight-on-ad-data-as-claude-climbs-googles-2026-lists/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "cat": "Google Ads · AI Mode",
+      "title": "Google tests showing website URLs on ads inside AI Mode",
+      "short": "Some sponsored results in AI Mode now show a URL under the headline in a test.",
+      "summary": "Google is testing website URLs in the sponsored ad snippets shown inside AI Mode. The same ad was seen both with and without a URL below the headline, which suggests a live test. Showing the URL may make shoppers more confident to click.",
+      "ml": "AI Mode-ൽ കാണിക്കുന്ന സ്പോൺസേർഡ് പരസ്യങ്ങളിൽ വെബ്സൈറ്റ് URL കാണിക്കുന്നത് ഗൂഗിൾ പരീക്ഷിക്കുന്നു. ഒരേ പരസ്യം തലക്കെട്ടിന് താഴെ URL-ഓടുകൂടിയും അല്ലാതെയും കണ്ടു, ഇത് ഒരു ലൈവ് ടെസ്റ്റാണെന്ന് സൂചിപ്പിക്കുന്നു. URL കാണിക്കുന്നത് ആളുകൾക്ക് ക്ലിക്ക് ചെയ്യാൻ കൂടുതൽ ആത്മവിശ്വാസം നൽകിയേക്കാം.",
+      "why": "A clear, trustworthy domain name may matter more as Google's ads move into AI answers.",
+      "links": [
+        {
+          "t": "Search Engine Roundtable",
+          "u": "https://www.seroundtable.com/google-ai-mode-ads-urls-42727.html"
         },
         {
-          "t": "MacRumors",
-          "u": "https://www.macrumors.com/2026/12/09/instagram-app-for-apple-tv-more-countries/"
+          "t": "SER Daily Recap, 10 Dec",
+          "u": "https://www.seroundtable.com/recap-12-10-2026-42732.html"
         }
       ]
     },
@@ -70,89 +145,6 @@
         {
           "t": "Search Engine Journal",
           "u": "https://www.searchenginejournal.com/google-december-2026-core-update/598760/"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-08",
-      "cat": "Google Search · AI",
-      "title": "Nano Banana 3 now powers image creation in Google Search, AI Mode and Lens",
-      "short": "Google's newest image model lets anyone create and edit images right inside Search for free.",
-      "summary": "Google's new image model, Nano Banana 3, now handles all image creation and editing requests in Search, AI Mode and Google Lens, rolling out globally with no subscription. You can ask Search to create an image or upload one and edit it. Google says it follows instructions better and supports transparent backgrounds.",
-      "ml": "ഗൂഗിളിന്റെ പുതിയ ഇമേജ് മോഡലായ Nano Banana 3 ഇനി Search, AI Mode, Google Lens എന്നിവയിലെ എല്ലാ ഇമേജ് നിർമ്മാണവും എഡിറ്റിംഗും കൈകാര്യം ചെയ്യും; സബ്സ്ക്രിപ്ഷൻ ഇല്ലാതെ ലോകമെമ്പാടും ലഭ്യമാക്കുന്നു. Search-നോട് ഒരു ചിത്രം ഉണ്ടാക്കാൻ ആവശ്യപ്പെടാം, അല്ലെങ്കിൽ ചിത്രം അപ്‌ലോഡ് ചെയ്ത് എഡിറ്റ് ചെയ്യാം. നിർദ്ദേശങ്ങൾ കൂടുതൽ കൃത്യമായി പാലിക്കുമെന്നും ട്രാൻസ്പരന്റ് ബാക്ക്ഗ്രൗണ്ട് പിന്തുണയ്ക്കുമെന്നും ഗൂഗിൾ പറയുന്നു.",
-      "why": "Freelancers and small businesses get a free tool for quick social posts, product mockups and ad creatives.",
-      "links": [
-        {
-          "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/nano-banana-3-google-search-42707.html"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-08",
-      "cat": "WhatsApp · India",
-      "title": "WhatsApp launches Scam Alert in India with inputs from SEBI",
-      "short": "An optional setting pauses suspicious chats from unknown senders, including investment scams.",
-      "summary": "Scam Alert warns you when a message from a stranger looks like a scam and pauses the chat so you can check first. It runs on your phone, so end-to-end encryption stays in place, and you can turn it on under Settings, Account, Scam Alert. Meta says it starts in countries where English is widely spoken, with more languages next year.",
-      "ml": "അപരിചിതരിൽ നിന്നുള്ള സന്ദേശം തട്ടിപ്പാണെന്ന് തോന്നിയാൽ Scam Alert മുന്നറിയിപ്പ് നൽകുകയും പരിശോധിക്കാൻ ചാറ്റ് താൽക്കാലികമായി നിർത്തുകയും ചെയ്യും. ഇത് നിങ്ങളുടെ ഫോണിൽ തന്നെ പ്രവർത്തിക്കുന്നതിനാൽ എൻഡ്-ടു-എൻഡ് എൻക്രിപ്ഷൻ തുടരും; Settings, Account, Scam Alert വഴി ഓണാക്കാം. ഇംഗ്ലീഷ് വ്യാപകമായി ഉപയോഗിക്കുന്ന രാജ്യങ്ങളിലാണ് ആദ്യം വരുന്നതെന്നും അടുത്ത വർഷം കൂടുതൽ ഭാഷകൾ ചേർക്കുമെന്നും മെറ്റ പറയുന്നു.",
-      "why": "Businesses that message new customers should introduce themselves clearly and message only people who expect it.",
-      "links": [
-        {
-          "t": "Meta Newsroom (India)",
-          "u": "https://about.fb.com/news/2026/12/whatsapp-launches-scam-alert-strengthens-collaboration-with-sebi-to-drive-awareness-on-investment-scams-in-india/"
-        },
-        {
-          "t": "Meta Newsroom",
-          "u": "https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/"
-        },
-        {
-          "t": "Business Today",
-          "u": "https://www.businesstoday.in/technology/news/story/meta-and-sebi-join-forces-to-tackle-investment-scams-in-india-know-about-new-scam-alert-feature-on-whatsapp-571835-2026-12-08"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-09",
-      "cat": "Google Ads · Shopping",
-      "title": "Google Shopping ads spotted with an 'AI' disclosure label",
-      "short": "Some Shopping ads in Google Search now carry a small AI label with an info icon.",
-      "summary": "Search Engine Roundtable reported Google Shopping ads in the Search carousel showing an AI disclosure label, a circled 'i' next to the word AI. It was spotted in a screenshot shared on LinkedIn. Google has shown AI labels on other ad types before.",
-      "ml": "ഗൂഗിൾ സെർച്ചിലെ ഷോപ്പിംഗ് പരസ്യ കറൗസലിൽ 'AI' എന്ന വാക്കിനൊപ്പം വൃത്തത്തിലുള്ള 'i' ഐക്കണുള്ള AI ഡിസ്‌ക്ലോഷർ ലേബൽ കണ്ടതായി Search Engine Roundtable റിപ്പോർട്ട് ചെയ്തു. LinkedIn-ൽ പങ്കുവെച്ച സ്ക്രീൻഷോട്ടിലാണ് ഇത് കണ്ടത്. മറ്റ് പരസ്യങ്ങളിലും ഗൂഗിൾ മുമ്പ് AI ലേബലുകൾ കാണിച്ചിട്ടുണ്ട്.",
-      "why": "E-commerce sellers should watch whether AI-labelled Shopping ads change clicks or shopper trust.",
-      "links": [
-        {
-          "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/google-shopping-ads-ai-label-42711.html"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-08",
-      "cat": "Google Ads · AI",
-      "title": "Google says it is 'reinventing' search ads for AI Overviews and AI Mode",
-      "short": "Google's search chief says ads will be redesigned for AI answers, not just placed inside them.",
-      "summary": "Google's Nick Fox said in a Fortune interview that Google is reinventing the search ad experience. He said Google should not just put traditional ads into AI responses, but design new ad formats for AI search. Google is first improving AI Overviews and AI Mode for users, then building new ways to show ads.",
-      "ml": "ഗൂഗിൾ സെർച്ച് പരസ്യ അനുഭവം പുതുതായി രൂപകൽപ്പന ചെയ്യുകയാണെന്ന് Fortune അഭിമുഖത്തിൽ ഗൂഗിളിന്റെ നിക്ക് ഫോക്സ് പറഞ്ഞു. പഴയ രീതിയിലുള്ള പരസ്യങ്ങൾ AI മറുപടികളിൽ ചേർക്കുകയല്ല, AI സെർച്ചിനായി പുതിയ പരസ്യ ഫോർമാറ്റുകൾ ഉണ്ടാക്കുകയാണ് വേണ്ടതെന്ന് അദ്ദേഹം വ്യക്തമാക്കി. ആദ്യം AI Overviews, AI Mode എന്നിവ ഉപയോക്താക്കൾക്കായി മെച്ചപ്പെടുത്തി, പിന്നീട് പരസ്യം കാണിക്കാനുള്ള പുതിയ വഴികൾ ഒരുക്കും.",
-      "why": "Google Ads learners should watch for new ad formats built for AI search and keep their skills updated.",
-      "links": [
-        {
-          "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/google-reinventing-search-ads-42720.html"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-09",
-      "cat": "Instagram",
-      "title": "Instagram explains there isn't just one algorithm, and how to control your feed",
-      "short": "Meta's new ReelTalk series explains how Feed, Stories, Explore and Reels each recommend content.",
-      "summary": "Meta launched ReelTalk, an Instagram video series where Instagram's VP of Product answers questions about algorithms. Instagram says Feed, Stories, Explore and Reels each work differently, using signals like what you watch, like, save and share. Users can shape results with tools like Your Algorithm, Not Interested and Recommendations Reset.",
-      "ml": "ഇൻസ്റ്റഗ്രാമിന്റെ VP of Product അൽഗോരിതങ്ങളെക്കുറിച്ചുള്ള ചോദ്യങ്ങൾക്ക് മറുപടി നൽകുന്ന ReelTalk എന്ന വീഡിയോ സീരീസ് മെറ്റ ആരംഭിച്ചു. Feed, Stories, Explore, Reels എന്നിവ ഓരോന്നും വ്യത്യസ്തമായാണ് പ്രവർത്തിക്കുന്നതെന്നും നിങ്ങൾ കാണുന്നതും ലൈക്ക് ചെയ്യുന്നതും സേവ് ചെയ്യുന്നതും ഷെയർ ചെയ്യുന്നതുമായ സിഗ്നലുകൾ ഉപയോഗിക്കുന്നുവെന്നും ഇൻസ്റ്റഗ്രാം പറയുന്നു. Your Algorithm, Not Interested, Recommendations Reset പോലുള്ള ടൂളുകൾ ഉപയോഗിച്ച് ഉപയോക്താക്കൾക്ക് ഫലങ്ങൾ മാറ്റാം.",
-      "why": "Creating content people save and share is still the clearest signal for growing reach on Instagram.",
-      "links": [
-        {
-          "t": "Meta Newsroom",
-          "u": "https://about.fb.com/news/2026/12/introducing-reeltalk-jimmy-rees-asks-what-shapes-your-instagram-algorithms/"
         }
       ]
     },
