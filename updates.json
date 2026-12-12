@@ -1,97 +1,109 @@
 {
-  "updated": "2026-12-11T06:33:53+05:30",
+  "updated": "2026-12-12T06:40:00+05:30",
   "items": [
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "cat": "Google Search · SEO",
-      "title": "Google updates its Search Quality Rater Guidelines for the first time in 15 months",
-      "short": "The guidelines grew from 182 to 189 pages with new advice on outdated content and multi-part queries.",
-      "summary": "Google updated the guidelines that its human quality raters use to judge search results, calling it a minor update and the first in nearly 15 months. New parts cover outdated and mildly misleading content, how to understand queries, and searches with more than one part. Raters do not change rankings directly, but the guidelines show what Google considers a helpful, trustworthy page.",
-      "ml": "ഗൂഗിളിന്റെ ഹ്യൂമൻ ക്വാളിറ്റി റേറ്റർമാർ സെർച്ച് ഫലങ്ങൾ വിലയിരുത്താൻ ഉപയോഗിക്കുന്ന മാർഗനിർദ്ദേശങ്ങൾ ഗൂഗിൾ പുതുക്കി; ഏകദേശം 15 മാസത്തിനിടയിലെ ആദ്യ അപ്ഡേറ്റാണിത്, 'ചെറിയ അപ്ഡേറ്റ്' എന്നാണ് ഗൂഗിൾ വിശേഷിപ്പിച്ചത്. പഴകിയതും ചെറുതായി തെറ്റിദ്ധരിപ്പിക്കുന്നതുമായ ഉള്ളടക്കം, ചോദ്യങ്ങൾ എങ്ങനെ മനസ്സിലാക്കണം, ഒന്നിലധികം ഭാഗങ്ങളുള്ള സെർച്ചുകൾ എന്നിവയെക്കുറിച്ചുള്ള പുതിയ ഭാഗങ്ങളുണ്ട്. റേറ്റർമാർ നേരിട്ട് റാങ്കിംഗ് മാറ്റുന്നില്ലെങ്കിലും, സഹായകരവും വിശ്വസനീയവുമായ പേജ് എന്താണെന്ന് ഗൂഗിൾ കരുതുന്നത് ഇതിൽ നിന്ന് മനസ്സിലാക്കാം.",
-      "why": "Keep your and your clients' pages up to date, because Google now tells raters to watch for outdated content.",
+      "title": "Search rankings shake before Google's announced December core update",
+      "short": "SEO trackers spiked on 11 Dec, but Google has not yet confirmed the core update has started.",
+      "summary": "Google has pre-announced a December 2026 core update but had not started it when this was reported. Ranking tracking tools and forums showed a sudden spike in changes, and some site owners reported sharp traffic drops. It may be testing, residual effects of the spam update, or an early start, so wait for Google's confirmation.",
+      "ml": "ഗൂഗിൾ ഡിസംബർ 2026 കോർ അപ്ഡേറ്റ് മുൻകൂട്ടി പ്രഖ്യാപിച്ചിരുന്നെങ്കിലും ഇത് റിപ്പോർട്ട് ചെയ്യുമ്പോൾ തുടങ്ങിയിരുന്നില്ല. എങ്കിലും റാങ്കിംഗ് ട്രാക്കിംഗ് ടൂളുകളിലും ഫോറങ്ങളിലും പെട്ടെന്നുള്ള മാറ്റങ്ങൾ കണ്ടു, ചില സൈറ്റ് ഉടമകൾ ട്രാഫിക് കുത്തനെ കുറഞ്ഞതായി പറഞ്ഞു. ഇത് ടെസ്റ്റിംഗോ സ്പാം അപ്ഡേറ്റിന്റെ ബാക്കി ഫലമോ നേരത്തെയുള്ള തുടക്കമോ ആകാം, അതിനാൽ ഗൂഗിളിന്റെ സ്ഥിരീകരണത്തിനായി കാത്തിരിക്കുക.",
+      "why": "If your client's or your own site traffic moves this week, check Google's status page before changing anything.",
       "links": [
         {
           "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/google-search-quality-raters-guidelines-updated-42734.html"
+          "u": "https://www.seroundtable.com/google-pre-core-update-volatility-42744.html"
+        },
+        {
+          "t": "PPC Land",
+          "u": "https://ppc.land/google-preannounces-a-december-core-update-as-ai-overview-links-slide-down/"
         }
       ]
     },
     {
       "date": "2026-12-10",
-      "cat": "Google Analytics",
-      "title": "Google Analytics now shows AI Overviews and AI Mode clicks from Search Console",
-      "short": "A new Generative AI report in GA4 shows impressions, clicks and CTR from Google's AI search features.",
-      "summary": "If your Search Console property is linked to Google Analytics, you can now open a Generative AI report under the Search Console menu. It shows impressions, clicks and click-through rate per page from AI Overviews and AI Mode, by country and device, with data from 18 May 2026. The report may still be rolling out, and it is kept separate from normal GA metrics like sessions.",
-      "ml": "നിങ്ങളുടെ Search Console പ്രോപ്പർട്ടി Google Analytics-മായി ലിങ്ക് ചെയ്തിട്ടുണ്ടെങ്കിൽ, Search Console മെനുവിൽ ഇനി Generative AI റിപ്പോർട്ട് കാണാം. AI Overviews, AI Mode എന്നിവയിൽ നിന്നുള്ള ഓരോ പേജിന്റെയും ഇംപ്രഷനുകൾ, ക്ലിക്കുകൾ, CTR എന്നിവ രാജ്യം, ഉപകരണം തിരിച്ച് ഇതിൽ കാണിക്കും; 2026 മേയ് 18 മുതലുള്ള ഡാറ്റ ലഭ്യമാണ്. റിപ്പോർട്ട് എല്ലാവർക്കും എത്താൻ സമയമെടുത്തേക്കാം; sessions പോലുള്ള സാധാരണ GA മെട്രിക്കുകളിൽ നിന്ന് വേറിട്ടാണ് ഇത് കാണിക്കുന്നത്.",
-      "why": "Students and freelancers can now show clients how much traffic comes from Google's AI answers, right inside GA4.",
+      "cat": "Google Analytics · Search Console",
+      "title": "Search Console AI Overviews and AI Mode data now reaches Analytics and the API",
+      "short": "GA4 got a Generative AI report, and the Search Console API can now return AI search clicks and impressions.",
+      "summary": "Google Analytics now lists a Generative AI report showing impressions, clicks and CTR from Google's AI search features, and it needs a linked Search Console property. On 9 December the Search Console API also added an optional generativeAi scope with data starting 18 May 2026. Average position and query-level data are not included.",
+      "ml": "ഗൂഗിൾ അനലിറ്റിക്സിൽ ഇപ്പോൾ ഗൂഗിളിന്റെ AI സെർച്ച് ഫീച്ചറുകളിൽ നിന്നുള്ള ഇംപ്രഷൻ, ക്ലിക്ക്, CTR എന്നിവ കാണിക്കുന്ന ജനറേറ്റീവ് AI റിപ്പോർട്ട് ഉണ്ട്; ഇതിന് Search Console പ്രോപ്പർട്ടി ലിങ്ക് ചെയ്യണം. ഡിസംബർ 9-ന് Search Console API-യിലും generativeAi സ്കോപ്പ് വന്നു, ഡാറ്റ 2026 മെയ് 18 മുതലുണ്ട്. ശരാശരി പൊസിഷനും ക്വറി തലത്തിലുള്ള ഡാറ്റയും ഇതിൽ ഇല്ല.",
+      "why": "You can finally measure how much of a site's traffic potential comes from AI Overviews and AI Mode, which is useful for client reports.",
       "links": [
         {
           "t": "Search Engine Roundtable",
           "u": "https://www.seroundtable.com/google-analytics-search-console-generative-ai-metrics-42740.html"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-10",
-      "cat": "Google Ads",
-      "title": "Google Ads fixes months-long bug that hid calls from ads and Business Profiles",
-      "short": "Calls through Google forwarding numbers were missing from reports and conversions; old data is not coming back.",
-      "summary": "Google fixed a global bug, first reported in July, that stopped Google forwarding numbers from working for calls from location ads and Google Business Profile clicks. Those calls were missing from call reports and were not counted as 'Calls from Ads' conversions. Google said it was a problem on its side, but the fix is not retroactive, so the lost data cannot be recovered.",
-      "ml": "ജൂലൈയിൽ ആദ്യം റിപ്പോർട്ട് ചെയ്ത ഒരു ആഗോള ബഗ് ഗൂഗിൾ പരിഹരിച്ചു; ലൊക്കേഷൻ പരസ്യങ്ങളിൽ നിന്നും Google Business Profile ക്ലിക്കുകളിൽ നിന്നുമുള്ള കോളുകൾക്ക് Google forwarding numbers പ്രവർത്തിക്കാത്തതായിരുന്നു പ്രശ്നം. ഈ കോളുകൾ കോൾ റിപ്പോർട്ടുകളിൽ വന്നില്ല, 'Calls from Ads' കൺവേർഷനുകളായി കണക്കാക്കിയതുമില്ല. പ്രശ്നം തങ്ങളുടെ ഭാഗത്തായിരുന്നുവെന്ന് ഗൂഗിൾ പറഞ്ഞു, പക്ഷേ പഴയ ഡാറ്റ തിരികെ ലഭിക്കില്ല.",
-      "why": "If a local business client saw fewer call conversions in recent months, this bug may explain it, not poor ad performance.",
-      "links": [
-        {
-          "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/google-ads-forwarding-numbers-bug-42728.html"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-10",
-      "cat": "Google Search Console",
-      "title": "Bots may be inflating clicks in Search Console performance reports",
-      "short": "Data suggests bot traffic has been counted more in Search Console since about 31 October 2026.",
-      "summary": "Search Engine Roundtable reports unusual spikes in Search Console performance reports, and Morningscore data suggests bots have been counted more heavily since around 31 October. In one example, 28 pages showed 2,106 Search Console clicks but only 95 analytics visits. Google has not commented on this yet, though it said in 2021 that Search Console does not filter out all bot traffic.",
-      "ml": "Search Console പെർഫോമൻസ് റിപ്പോർട്ടുകളിൽ അസാധാരണമായ വർധനവ് കാണുന്നുവെന്ന് Search Engine Roundtable റിപ്പോർട്ട് ചെയ്തു; ഏകദേശം ഒക്ടോബർ 31 മുതൽ ബോട്ടുകളെ കൂടുതലായി എണ്ണുന്നുണ്ടെന്ന് Morningscore ഡാറ്റ സൂചിപ്പിക്കുന്നു. ഒരു ഉദാഹരണത്തിൽ, 28 പേജുകൾക്ക് Search Console-ൽ 2,106 ക്ലിക്കുകൾ കാണിച്ചപ്പോൾ അനലിറ്റിക്സിൽ 95 സന്ദർശനങ്ങൾ മാത്രമാണ് ഉണ്ടായിരുന്നത്. ഗൂഗിൾ ഇതുവരെ പ്രതികരിച്ചിട്ടില്ല; എല്ലാ ബോട്ട് ട്രാഫിക്കും Search Console ഫിൽട്ടർ ചെയ്യുന്നില്ലെന്ന് 2021-ൽ ഗൂഗിൾ പറഞ്ഞിരുന്നു.",
-      "why": "Before reporting a sudden click jump to a client, compare Search Console with GA4 to make sure it is real.",
-      "links": [
-        {
-          "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/google-search-console-performance-reports-bots-42730.html"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-09",
-      "cat": "Google Search · SEO",
-      "title": "Google's December 2026 spam update has finished rolling out in about a day",
-      "short": "The global spam update that began on 8 December was completed on 9 December.",
-      "summary": "Google's December 2026 spam update started on 8 December and Google confirmed it was complete on 9 December, so it took only about one day. It applied to all regions and languages and targeted sites that break Google's spam policies. Google says affected sites should review its spam policies, and recovery can take many months.",
-      "ml": "ഡിസംബർ 8-ന് ആരംഭിച്ച ഗൂഗിളിന്റെ 2026 ഡിസംബർ സ്പാം അപ്ഡേറ്റ് ഡിസംബർ 9-ന് പൂർത്തിയായതായി ഗൂഗിൾ സ്ഥിരീകരിച്ചു; ഏകദേശം ഒരു ദിവസം മാത്രമാണ് എടുത്തത്. എല്ലാ രാജ്യങ്ങൾക്കും ഭാഷകൾക്കും ബാധകമായ ഈ അപ്ഡേറ്റ് ഗൂഗിളിന്റെ സ്പാം നയങ്ങൾ ലംഘിക്കുന്ന സൈറ്റുകളെയാണ് ലക്ഷ്യമിട്ടത്. ട്രാഫിക് കുറഞ്ഞ സൈറ്റുകൾ സ്പാം നയങ്ങൾ പരിശോധിക്കണം; തിരിച്ചുവരവിന് മാസങ്ങൾ എടുത്തേക്കാം.",
-      "why": "If your or a client's traffic dropped on 8–9 December, now is the time to check the site against Google's spam policies.",
-      "links": [
-        {
-          "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/google-december-2026-spam-update-done-42721.html"
         },
         {
-          "t": "SER Daily Recap, 9 Dec",
-          "u": "https://www.seroundtable.com/recap-12-09-2026-42725.html"
+          "t": "Relevant Audience",
+          "u": "https://www.relevantaudience.com/geo/search-console-api-generative-ai-data-google-analytics-report/"
         }
       ]
     },
     {
-      "date": "2026-12-10",
-      "cat": "Google Ads · AI",
-      "title": "Google Ads Asset Studio can now turn photos with human faces into AI videos",
-      "short": "The AI video tool in Google Ads no longer rejects images that show people.",
-      "summary": "Asset Studio in Google Ads can now create AI videos from images that contain human faces, which it rejected before. Google's notice in the tool says videos can now be generated from such images. Experts say faces often work well in visual ad campaigns, so it is worth testing.",
-      "ml": "Google Ads-ലെ Asset Studio-യ്ക്ക് ഇനി മനുഷ്യമുഖങ്ങളുള്ള ചിത്രങ്ങളിൽ നിന്നും AI വീഡിയോകൾ ഉണ്ടാക്കാം; മുമ്പ് ഇത്തരം ചിത്രങ്ങൾ നിരസിച്ചിരുന്നു. ഇത്തരം ചിത്രങ്ങളിൽ നിന്ന് ഇനി വീഡിയോ ഉണ്ടാക്കാമെന്ന് ടൂളിനുള്ളിലെ അറിയിപ്പിൽ ഗൂഗിൾ പറയുന്നു. വിഷ്വൽ പരസ്യങ്ങളിൽ മുഖങ്ങൾ പൊതുവെ നന്നായി പ്രവർത്തിക്കുമെന്നതിനാൽ ഇത് പരീക്ഷിക്കേണ്ടതാണെന്ന് വിദഗ്ധർ പറയുന്നു.",
-      "why": "Small businesses without a video team can turn a simple photo of their staff or customers into a video ad.",
+      "date": "2026-12-11",
+      "cat": "Google Ads · YouTube",
+      "title": "Google brings in-ad checkout to YouTube Shopping ads and Demand Gen",
+      "short": "Shoppers can now buy inside YouTube Shopping ads and Direct Offers Demand Gen campaigns.",
+      "summary": "Google has extended its Universal Commerce Protocol checkout into ads for the first time, so people can complete a purchase inside YouTube Shopping ads and Direct Offers Demand Gen campaigns. It will expand to Canada and Australia in the coming months, with the UK to follow. Affirm and Klarna pay-later options are also built into Google Pay for these purchases.",
+      "ml": "ഗൂഗിൾ അതിന്റെ യൂണിവേഴ്സൽ കൊമേഴ്സ് പ്രോട്ടോക്കോൾ ചെക്ക്ഔട്ട് ആദ്യമായി പരസ്യങ്ങളിലേക്ക് കൊണ്ടുവന്നു; യൂട്യൂബ് ഷോപ്പിംഗ് പരസ്യങ്ങളിലും ഡയറക്ട് ഓഫേഴ്സ് ഡിമാൻഡ് ജെൻ കാമ്പെയ്നുകളിലും ഇനി പരസ്യത്തിനുള്ളിൽ തന്നെ വാങ്ങൽ പൂർത്തിയാക്കാം. വരും മാസങ്ങളിൽ കാനഡയിലേക്കും ഓസ്ട്രേലിയയിലേക്കും, പിന്നാലെ യുകെയിലേക്കും ഇത് വരും. Affirm, Klarna പേ-ലേറ്റർ ഓപ്ഷനുകളും ഗൂഗിൾ പേയിൽ ചേർത്തിട്ടുണ്ട്.",
+      "why": "Ecommerce sellers should watch this trend, as ads are turning into the checkout page itself, though it is not announced for India yet.",
+      "links": [
+        {
+          "t": "Glenbrook Payments News",
+          "u": "https://glenbrook.com/payments_news/google-brings-ucp-checkout-to-youtube-shopping-ads/"
+        },
+        {
+          "t": "SER Daily Recap, 11 Dec",
+          "u": "https://www.seroundtable.com/recap-12-11-2026-42745.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "cat": "Google Ads",
+      "title": "Google says Smart Bidding keeps learning in the background",
+      "short": "An updated Performance Max help page says bidding keeps learning, with revised learning-period guidance.",
+      "summary": "Google updated a Performance Max help document to say Smart Bidding continuously learns in the background. The page also revises its sections on learning periods, judging performance, and budget and targeting changes. Google Ads API version 26.3 also came out as a minor release.",
+      "ml": "സ്മാർട്ട് ബിഡ്ഡിംഗ് പശ്ചാത്തലത്തിൽ തുടർച്ചയായി പഠിച്ചുകൊണ്ടിരിക്കുന്നു എന്ന് ഗൂഗിൾ പെർഫോമൻസ് മാക്സ് ഹെൽപ്പ് പേജിൽ ചേർത്തു. ലേണിംഗ് പീരിയഡ്, പ്രകടനം വിലയിരുത്തൽ, ബജറ്റ്-ടാർഗെറ്റിംഗ് മാറ്റങ്ങൾ എന്നീ ഭാഗങ്ങളും പുതുക്കി. ഗൂഗിൾ ആഡ്സ് API 26.3 എന്ന ചെറിയ പതിപ്പും പുറത്തിറങ്ങി.",
+      "why": "Small business owners should avoid changing budgets and targets too often, since each change can disturb how a campaign is evaluated.",
+      "links": [
+        {
+          "t": "SER Daily Recap, 11 Dec",
+          "u": "https://www.seroundtable.com/recap-12-11-2026-42745.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "cat": "Google Search · AI Mode",
+      "title": "Google tests 'Where to learn more' cards at the bottom of AI Mode",
+      "short": "A scrollable carousel under AI Mode answers links to publisher sites, social networks and articles.",
+      "summary": "Google is showing a carousel titled 'Where to learn more' at the bottom of AI Mode results. It links to publisher websites, social networks and other articles. It was first spotted by SEO Glenn Gabe, often below an ad related to the topic.",
+      "ml": "AI മോഡ് ഫലങ്ങളുടെ താഴെ 'Where to learn more' എന്ന പേരിൽ സ്ക്രോൾ ചെയ്യാവുന്ന കാർഡുകൾ ഗൂഗിൾ കാണിച്ചുതുടങ്ങി. ഇവ പബ്ലിഷർ സൈറ്റുകളിലേക്കും സോഷ്യൽ നെറ്റ്‌വർക്കുകളിലേക്കും ലേഖനങ്ങളിലേക്കും ലിങ്ക് ചെയ്യുന്നു. ഗ്ലെൻ ഗാബെയാണ് ഇത് ആദ്യം ശ്രദ്ധിച്ചത്, മിക്കപ്പോഴും വിഷയവുമായി ബന്ധപ്പെട്ട പരസ്യത്തിന് താഴെയാണ് ഇത് വരുന്നത്.",
+      "why": "It is another way websites can earn clicks from AI answers, so clear and useful pages matter even more.",
       "links": [
         {
           "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/google-ads-asset-studio-human-faces-42729.html"
+          "u": "https://seroundtable.com/google-ai-mode-where-learn-more-42736.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "cat": "Google Search Console",
+      "title": "Search Console now counts fewer queries as branded, since 5 December",
+      "short": "Google refined its branded-query classification, so branded clicks and impressions may look lower.",
+      "summary": "From 5 December 2026 Google changed how Search Console classifies branded queries, calling it a precision improvement. Some sites may see lower branded clicks and impressions. Google says the change is only in Search Console reporting and does not affect Search itself.",
+      "ml": "2026 ഡിസംബർ 5 മുതൽ Search Console ബ്രാൻഡഡ് ക്വറികൾ തരംതിരിക്കുന്ന രീതി ഗൂഗിൾ കൂടുതൽ കൃത്യമാക്കി. ചില സൈറ്റുകളിൽ ബ്രാൻഡഡ് ക്ലിക്കും ഇംപ്രഷനും കുറഞ്ഞതായി കാണാം. ഇത് Search Console റിപ്പോർട്ടിംഗിൽ മാത്രമുള്ള മാറ്റമാണെന്നും സെർച്ചിനെ ബാധിക്കില്ലെന്നും ഗൂഗിൾ പറയുന്നു.",
+      "why": "If a client's branded traffic suddenly looks lower in reports, this may be the reason and not a real drop.",
+      "links": [
+        {
+          "t": "PPC Land",
+          "u": "https://ppc.land/googles-search-console-counts-fewer-searches-as-branded-from-december-5/"
+        },
+        {
+          "t": "Search Engine Roundtable",
+          "u": "https://www.seroundtable.com/google-search-console-improvements-in-branded-query-classification-42704.html"
         }
       ]
     },
@@ -111,44 +123,6 @@
       ]
     },
     {
-      "date": "2026-12-10",
-      "cat": "Google Ads · AI Mode",
-      "title": "Google tests showing website URLs on ads inside AI Mode",
-      "short": "Some sponsored results in AI Mode now show a URL under the headline in a test.",
-      "summary": "Google is testing website URLs in the sponsored ad snippets shown inside AI Mode. The same ad was seen both with and without a URL below the headline, which suggests a live test. Showing the URL may make shoppers more confident to click.",
-      "ml": "AI Mode-ൽ കാണിക്കുന്ന സ്പോൺസേർഡ് പരസ്യങ്ങളിൽ വെബ്സൈറ്റ് URL കാണിക്കുന്നത് ഗൂഗിൾ പരീക്ഷിക്കുന്നു. ഒരേ പരസ്യം തലക്കെട്ടിന് താഴെ URL-ഓടുകൂടിയും അല്ലാതെയും കണ്ടു, ഇത് ഒരു ലൈവ് ടെസ്റ്റാണെന്ന് സൂചിപ്പിക്കുന്നു. URL കാണിക്കുന്നത് ആളുകൾക്ക് ക്ലിക്ക് ചെയ്യാൻ കൂടുതൽ ആത്മവിശ്വാസം നൽകിയേക്കാം.",
-      "why": "A clear, trustworthy domain name may matter more as Google's ads move into AI answers.",
-      "links": [
-        {
-          "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/google-ai-mode-ads-urls-42727.html"
-        },
-        {
-          "t": "SER Daily Recap, 10 Dec",
-          "u": "https://www.seroundtable.com/recap-12-10-2026-42732.html"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-24",
-      "cat": "Google Search · Coming in December",
-      "title": "December 2026 core update is still to come, separate from the spam update",
-      "short": "Google has announced a December core update, but it had not started as of 8 December.",
-      "summary": "Google announced the December core update in advance. It aims to improve how Search understands longer and more complex questions, and personalised results, in all languages and locations. It is different from the spam update now rolling out and had not started in the latest report we checked.",
-      "ml": "ഡിസംബറിലെ കോർ അപ്ഡേറ്റ് ഗൂഗിൾ മുൻകൂട്ടി പ്രഖ്യാപിച്ചിരുന്നു. ദൈർഘ്യമേറിയതും സങ്കീർണ്ണവുമായ ചോദ്യങ്ങൾ സെർച്ച് മനസ്സിലാക്കുന്ന രീതിയും വ്യക്തിഗത ഫലങ്ങളും മെച്ചപ്പെടുത്തുകയാണ് ലക്ഷ്യം; എല്ലാ ഭാഷകൾക്കും രാജ്യങ്ങൾക്കും ബാധകമാണ്. ഇപ്പോൾ നടക്കുന്ന സ്പാം അപ്ഡേറ്റിൽ നിന്ന് ഇത് വ്യത്യസ്തമാണ്; ഞങ്ങൾ പരിശോധിച്ച ഏറ്റവും പുതിയ റിപ്പോർട്ട് പ്രകാരം ഇത് തുടങ്ങിയിട്ടില്ല.",
-      "why": "Take a traffic snapshot now so you can tell the effects of the two updates apart.",
-      "links": [
-        {
-          "t": "PPC Land",
-          "u": "https://ppc.land/google-preannounces-a-december-core-update-as-ai-overview-links-slide-down/"
-        },
-        {
-          "t": "Search Engine Journal",
-          "u": "https://www.searchenginejournal.com/google-december-2026-core-update/598760/"
-        }
-      ]
-    },
-    {
       "date": "2026-11-26",
       "cat": "WhatsApp Business · India",
       "title": "WhatsApp API users in India face a 31 December INR billing deadline",
@@ -164,6 +138,40 @@
         {
           "t": "Monty Mobile",
           "u": "https://montymobile.com/blogs/whatsapp-business-api-pricing-in-india-inr-rates-gst-and-the-2026-currency-migration-deadline"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "cat": "Meta Ads · Scam ads",
+      "title": "EU says Meta failed to stop scam ads on Facebook and Instagram",
+      "short": "The European Commission's preliminary finding says Meta breached the Digital Services Act over scam ads.",
+      "summary": "The European Commission preliminarily found Meta in breach of the Digital Services Act over scam ads, including AI-made ads impersonating public figures. If confirmed, Meta could face a fine of up to 6% of global annual revenue. Meta rejects the findings, and the ruling is not final.",
+      "ml": "സ്കാം പരസ്യങ്ങളുടെ കാര്യത്തിൽ മെറ്റ ഡിജിറ്റൽ സർവീസസ് ആക്ട് ലംഘിച്ചു എന്ന് യൂറോപ്യൻ കമ്മീഷൻ പ്രാഥമികമായി കണ്ടെത്തി; പൊതുപ്രമുഖരെ അനുകരിക്കുന്ന AI പരസ്യങ്ങളും ഇതിൽ ഉൾപ്പെടുന്നു. സ്ഥിരീകരിച്ചാൽ ആഗോള വാർഷിക വരുമാനത്തിന്റെ 6% വരെ പിഴ വരാം. മെറ്റ കണ്ടെത്തലുകൾ നിഷേധിച്ചു, വിധി അന്തിമമല്ല.",
+      "why": "Expect stricter ad checks on Facebook and Instagram, so keep ad accounts, pages and claims clean to avoid rejections.",
+      "links": [
+        {
+          "t": "ABC News (AP)",
+          "u": "https://abcnews.com/Technology/wireStory/eu-regulator-calls-meta-overhaul-handles-scam-ads-138636104"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "cat": "Google Search · SEO",
+      "title": "Google's December 2026 spam update has finished rolling out in about a day",
+      "short": "The global spam update that began on 8 December was completed on 9 December.",
+      "summary": "Google's December 2026 spam update started on 8 December and Google confirmed it was complete on 9 December, so it took only about one day. It applied to all regions and languages and targeted sites that break Google's spam policies. Google says affected sites should review its spam policies, and recovery can take many months.",
+      "ml": "ഡിസംബർ 8-ന് ആരംഭിച്ച ഗൂഗിളിന്റെ 2026 ഡിസംബർ സ്പാം അപ്ഡേറ്റ് ഡിസംബർ 9-ന് പൂർത്തിയായതായി ഗൂഗിൾ സ്ഥിരീകരിച്ചു; ഏകദേശം ഒരു ദിവസം മാത്രമാണ് എടുത്തത്. എല്ലാ രാജ്യങ്ങൾക്കും ഭാഷകൾക്കും ബാധകമായ ഈ അപ്ഡേറ്റ് ഗൂഗിളിന്റെ സ്പാം നയങ്ങൾ ലംഘിക്കുന്ന സൈറ്റുകളെയാണ് ലക്ഷ്യമിട്ടത്. ട്രാഫിക് കുറഞ്ഞ സൈറ്റുകൾ സ്പാം നയങ്ങൾ പരിശോധിക്കണം; തിരിച്ചുവരവിന് മാസങ്ങൾ എടുത്തേക്കാം.",
+      "why": "If your or a client's traffic dropped on 8–9 December, now is the time to check the site against Google's spam policies.",
+      "links": [
+        {
+          "t": "Search Engine Roundtable",
+          "u": "https://www.seroundtable.com/google-december-2026-spam-update-done-42721.html"
+        },
+        {
+          "t": "SER Daily Recap, 9 Dec",
+          "u": "https://www.seroundtable.com/recap-12-09-2026-42725.html"
         }
       ]
     }
