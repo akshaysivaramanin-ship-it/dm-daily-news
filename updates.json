@@ -1,45 +1,41 @@
 {
-  "updated": "2026-12-13T06:34:23+05:30",
+  "updated": "2026-12-14T06:34:00+05:30",
   "items": [
     {
       "date": "2026-12-11",
       "cat": "Google Search · SEO",
-      "title": "Google's December core update has not started yet, despite ranking swings",
-      "short": "Google pre-announced the update but has given no start date, even though trackers showed a spike.",
-      "summary": "Google pre-announced a December 2026 core update on 24 November, but as of 11 December it had not started rolling out. A Google spokesperson said there is no date yet and it is \"not imminent\", although ranking trackers and forums saw sudden changes. Google says it will announce the rollout on the day it begins.",
-      "ml": "നവംബർ 24-ന് ഗൂഗിൾ ഡിസംബർ 2026 കോർ അപ്ഡേറ്റ് മുൻകൂട്ടി പ്രഖ്യാപിച്ചെങ്കിലും ഡിസംബർ 11 വരെ അത് തുടങ്ങിയിട്ടില്ല. ഇതുവരെ തീയതി നിശ്ചയിച്ചിട്ടില്ലെന്നും ഉടനെ ഉണ്ടാകില്ലെന്നും ഗൂഗിൾ വക്താവ് പറഞ്ഞു; എന്നിട്ടും റാങ്കിംഗ് ട്രാക്കറുകളിലും ഫോറങ്ങളിലും പെട്ടെന്നുള്ള മാറ്റങ്ങൾ കണ്ടു. അപ്ഡേറ്റ് തുടങ്ങുന്ന ദിവസം തന്നെ അറിയിക്കുമെന്ന് ഗൂഗിൾ പറയുന്നു.",
-      "why": "Do not blame a traffic change on the core update yet; use this time to check and improve your own or your client's pages.",
+      "title": "Rankings swing again while Google's December core update is still awaited",
+      "short": "Trackers spiked after the spam update, but Google had not announced the core update's start.",
+      "summary": "Several ranking trackers and SEO forums reported sharp changes around 11 December, with some site owners seeing sudden traffic drops. Google had pre-announced a December 2026 core update but had not posted that it started. The cause could be a test, leftover spam update effects or something else.",
+      "ml": "ഡിസംബർ 11-ഓടെ പല റാങ്കിംഗ് ട്രാക്കറുകളിലും SEO ഫോറങ്ങളിലും വലിയ മാറ്റങ്ങൾ കണ്ടു; ചില സൈറ്റ് ഉടമകൾക്ക് ട്രാഫിക് പെട്ടെന്ന് കുറഞ്ഞു. ഡിസംബർ 2026 കോർ അപ്ഡേറ്റ് ഗൂഗിൾ മുൻകൂട്ടി അറിയിച്ചിരുന്നെങ്കിലും അത് തുടങ്ങിയതായി അറിയിച്ചിട്ടില്ല. ഒരു ടെസ്റ്റോ, സ്പാം അപ്ഡേറ്റിന്റെ ബാക്കി ഫലമോ, മറ്റെന്തെങ്കിലുമോ ആകാം കാരണം.",
+      "why": "Note your current rankings and traffic now, and do not make rushed changes to your or a client's site.",
       "links": [
-        {
-          "t": "Seo Made Easy",
-          "u": "https://seomadeasy.com/december-2026-core-update-not-started/"
-        },
         {
           "t": "Search Engine Roundtable",
           "u": "https://www.seroundtable.com/google-pre-core-update-volatility-42744.html"
         },
         {
-          "t": "Kompozy",
-          "u": "https://kompozy.io/news/google-december-2026-core-update"
+          "t": "Wireboard",
+          "u": "https://wireboard.io/en/blog/google-december-2026-spam-update-live-core-update-waiting"
         }
       ]
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-09",
       "cat": "SEO · Google Search",
-      "title": "Google updates its Search Quality Rater Guidelines after almost 15 months",
-      "short": "The new version adds guidance on search intent, multi-part queries, outdated and misleading content.",
-      "summary": "Google updated the guidelines its human quality raters use, growing them from 182 to 189 pages, and called it a minor update. It clarifies how to read search intent, adds advice for queries with several parts, and covers outdated and mildly misleading content. Old content can still be rated high if it is clearly presented as historical.",
-      "ml": "ഗൂഗിളിന്റെ ക്വാളിറ്റി റേറ്റർമാർ ഉപയോഗിക്കുന്ന മാർഗ്ഗനിർദ്ദേശങ്ങൾ ഏകദേശം 15 മാസത്തിന് ശേഷം പുതുക്കി; 182 പേജിൽ നിന്ന് 189 പേജായി, ഇതൊരു ചെറിയ അപ്ഡേറ്റാണെന്ന് ഗൂഗിൾ പറയുന്നു. സെർച്ചിന്റെ ഉദ്ദേശ്യം എങ്ങനെ മനസ്സിലാക്കണം, പല ഭാഗങ്ങളുള്ള ചോദ്യങ്ങൾ, കാലഹരണപ്പെട്ടതും നേരിയ തോതിൽ തെറ്റിദ്ധരിപ്പിക്കുന്നതുമായ ഉള്ളടക്കം എന്നിവയെക്കുറിച്ച് കൂടുതൽ വ്യക്തത നൽകി. ചരിത്രപരമായതാണെന്ന് വ്യക്തമായി കാണിച്ചാൽ പഴയ ഉള്ളടക്കത്തിനും ഉയർന്ന റേറ്റിംഗ് ലഭിക്കാം.",
-      "why": "It is a free checklist for content quality, so review old blog posts and update anything that is no longer accurate.",
+      "title": "Google's December 2026 spam update finished in about a day",
+      "short": "The global spam update ran from 8 to 9 December and applies to all languages.",
+      "summary": "Google released its December 2026 spam update on 8 December and it finished rolling out on 9 December. Google says it applies globally and to all languages. If your traffic changed on those days, check this update first.",
+      "ml": "ഗൂഗിൾ ഡിസംബർ 8-ന് ഡിസംബർ 2026 സ്പാം അപ്ഡേറ്റ് പുറത്തിറക്കി; ഡിസംബർ 9-ന് അത് പൂർത്തിയായി. ഇത് ലോകമെമ്പാടും എല്ലാ ഭാഷകൾക്കും ബാധകമാണെന്ന് ഗൂഗിൾ പറയുന്നു. ആ ദിവസങ്ങളിൽ ട്രാഫിക്കിൽ മാറ്റം വന്നെങ്കിൽ ആദ്യം ഈ അപ്ഡേറ്റ് പരിശോധിക്കുക.",
+      "why": "Malayalam and other Indian-language sites are covered too, so compare Search Console data before and after 8 December.",
       "links": [
         {
-          "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/google-search-quality-raters-guidelines-updated-42734.html"
+          "t": "Search Engine Land",
+          "u": "https://searchengineland.com/google-december-2026-spam-update-done-rolling-out-504031"
         },
         {
-          "t": "Search Engine Land",
-          "u": "https://searchengineland.com/google-updates-search-quality-raters-guidelines-updated-for-multipart-queries-504142"
+          "t": "Search Engine Roundtable",
+          "u": "https://www.seroundtable.com/google-december-2026-spam-update-done-42721.html"
         }
       ]
     },
@@ -48,55 +44,17 @@
       "cat": "Google Ads",
       "title": "Google Ads shows how each AI Max feature performs in Search Insights",
       "short": "You can now expand the Google AI row to see results for each AI Max feature.",
-      "summary": "Google Ads added more detailed AI reporting to Search Insights. Advertisers can see how search term matching, text customization and final URL expansion perform, both alone and in pairs. These numbers do not prove the features added extra sales, so controlled experiments are still needed.",
-      "ml": "ഗൂഗിൾ ആഡ്സിലെ Search Insights-ൽ AI റിപ്പോർട്ടിംഗ് കൂടുതൽ വിശദമാക്കി. സെർച്ച് ടേം മാച്ചിംഗ്, ടെക്സ്റ്റ് കസ്റ്റമൈസേഷൻ, ഫൈനൽ URL എക്സ്പാൻഷൻ എന്നീ AI Max ഫീച്ചറുകൾ ഒറ്റയ്ക്കും ജോഡിയായും എങ്ങനെ പ്രവർത്തിക്കുന്നു എന്ന് ഇനി കാണാം. ഇവ അധിക വിൽപ്പന ഉണ്ടാക്കി എന്ന് ഈ കണക്കുകൾ തെളിയിക്കുന്നില്ല, അതിനാൽ കൺട്രോൾഡ് എക്സ്പെരിമെന്റുകൾ ഇപ്പോഴും വേണം.",
-      "why": "Freelancers can now show clients which AI Max setting is bringing results and which one to test or switch off.",
+      "summary": "Google Ads added reporting in Search Insights that shows how search term matching, text customization and final URL expansion perform, alone and in pairs. These numbers do not prove the features added extra sales. Separately, Dynamic Search Ads campaigns are due to move to AI Max between 1 and 28 February 2027.",
+      "ml": "സെർച്ച് ടേം മാച്ചിംഗ്, ടെക്സ്റ്റ് കസ്റ്റമൈസേഷൻ, ഫൈനൽ URL എക്സ്പാൻഷൻ എന്നിവ ഒറ്റയ്ക്കും ജോഡിയായും എങ്ങനെ പ്രവർത്തിക്കുന്നു എന്ന് കാണിക്കുന്ന റിപ്പോർട്ടിംഗ് ഗൂഗിൾ ആഡ്സിലെ Search Insights-ൽ ചേർത്തു. ഇവ അധിക വിൽപ്പന ഉണ്ടാക്കി എന്ന് ഈ കണക്കുകൾ തെളിയിക്കുന്നില്ല. കൂടാതെ, Dynamic Search Ads കാമ്പെയ്‌നുകൾ 2027 ഫെബ്രുവരി 1-നും 28-നും ഇടയിൽ AI Max-ലേക്ക് മാറും.",
+      "why": "If you or a client run Dynamic Search Ads, review the AI Max settings before February 2027.",
       "links": [
         {
           "t": "Search Engine Land",
           "u": "https://searchengineland.com/google-ads-adds-ai-feature-performance-breakdowns-to-search-insights-504222"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-10",
-      "cat": "Google Analytics · Search Console",
-      "title": "Search Console AI Overviews and AI Mode data now reaches Analytics and the API",
-      "short": "GA4 got a Generative AI report, and the Search Console API can now return AI search data.",
-      "summary": "Google Analytics now has a Generative AI report showing impressions, clicks and CTR from Google's AI search features, and it needs a linked Search Console property. The Search Console API also added an optional generativeAi scope, with data starting 18 May 2026. Average position and query-level data are not included.",
-      "ml": "ഗൂഗിൾ അനലിറ്റിക്സിൽ ഗൂഗിളിന്റെ AI സെർച്ച് ഫീച്ചറുകളിൽ നിന്നുള്ള ഇംപ്രഷൻ, ക്ലിക്ക്, CTR എന്നിവ കാണിക്കുന്ന ജനറേറ്റീവ് AI റിപ്പോർട്ട് വന്നു; ഇതിന് Search Console പ്രോപ്പർട്ടി ലിങ്ക് ചെയ്യണം. Search Console API-യിലും generativeAi സ്കോപ്പ് ചേർത്തു, ഡാറ്റ 2026 മെയ് 18 മുതലുണ്ട്. ശരാശരി പൊസിഷനും ക്വറി തലത്തിലുള്ള ഡാറ്റയും ഇതിൽ ഇല്ല.",
-      "why": "You can now measure how a site appears in AI Overviews and AI Mode, which is useful for client reports.",
-      "links": [
-        {
-          "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/google-analytics-search-console-generative-ai-metrics-42740.html"
         },
         {
-          "t": "Search Engine Land",
-          "u": "https://searchengineland.com/google-analytics-adds-search-generative-ai-report-504164"
-        },
-        {
-          "t": "Relevant Audience",
-          "u": "https://www.relevantaudience.com/geo/search-console-api-generative-ai-data-google-analytics-report/"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-02",
-      "cat": "Instagram · Facebook",
-      "title": "Meta limits reach of realistic AI posts that are not labelled",
-      "short": "Unlabelled realistic AI images and videos can be kept out of recommendations to non-followers.",
-      "summary": "Meta now restricts the reach of realistic AI-generated content on Instagram and Facebook when creators do not use the AI label. Such posts are not recommended to non-followers, and repeat offenders could face account-level limits. Creators can appeal if a post is flagged by mistake, as Meta says its detection is not foolproof.",
-      "ml": "യഥാർത്ഥമെന്ന് തോന്നിക്കുന്ന AI ഉള്ളടക്കത്തിൽ AI ലേബൽ ചേർത്തില്ലെങ്കിൽ Instagram-ലും Facebook-ലും അതിന്റെ റീച്ച് മെറ്റ ഇപ്പോൾ കുറയ്ക്കുന്നു. അത്തരം പോസ്റ്റുകൾ ഫോളോവേഴ്സ് അല്ലാത്തവർക്ക് റെക്കമെൻഡ് ചെയ്യില്ല; ആവർത്തിച്ചാൽ അക്കൗണ്ടിന് തന്നെ നിയന്ത്രണം വരാം. തെറ്റായി ഫ്ലാഗ് ചെയ്താൽ അപ്പീൽ നൽകാം, കാരണം ഡിറ്റക്ഷൻ പൂർണ്ണമായും കൃത്യമല്ലെന്ന് മെറ്റ പറയുന്നു.",
-      "why": "If you make reels or ad creatives with AI, label realistic ones or you may lose reach.",
-      "links": [
-        {
-          "t": "Social Media Today",
-          "u": "https://www.socialmediatoday.com/news/instagram-expands-enforcement-of-ai-content-labels/876230/"
-        },
-        {
-          "t": "Engadget",
-          "u": "https://www.engadget.com/2333080/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/"
+          "t": "Search Engine Land (rollout guide)",
+          "u": "https://searchengineland.com/google-ads-ai-max-watch-rollout-expands-504117"
         }
       ]
     },
@@ -120,74 +78,112 @@
       ]
     },
     {
-      "date": "2026-12-11",
-      "cat": "Google Search · AI Overviews",
-      "title": "External links in Google AI Overviews fall back to 15% after a spike",
-      "short": "Peec AI data shows the September jump in external links did not last.",
-      "summary": "Data from the tool Peec AI shows that external links in Google AI Overviews had jumped to about 71% of chats in September. By 11 December the share was back to 15%. This is one company's tracking data, not an announcement from Google.",
-      "ml": "ഗൂഗിൾ AI Overviews-ലെ പുറത്തേക്കുള്ള ലിങ്കുകൾ സെപ്റ്റംബറിൽ ഏകദേശം 71% ചാറ്റുകളിൽ വരെ ഉയർന്നിരുന്നു എന്ന് Peec AI ടൂളിന്റെ ഡാറ്റ കാണിക്കുന്നു. ഡിസംബർ 11 ആയപ്പോൾ അത് 15% ആയി തിരിച്ചെത്തി. ഇത് ഒരു കമ്പനിയുടെ ട്രാക്കിംഗ് ഡാറ്റയാണ്, ഗൂഗിളിന്റെ പ്രഖ്യാപനമല്ല.",
-      "why": "Do not promise clients steady traffic from AI Overviews, because link visibility there can change quickly.",
-      "links": [
-        {
-          "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/google-ai-overviews-external-links-drop-42743.html"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-10",
-      "cat": "Google Ads · YouTube",
-      "title": "Google lets US shoppers check out straight from YouTube ads",
-      "short": "Google Pay checkout inside YouTube ads on mobile and TV is rolling out in the US.",
-      "summary": "Google updated its Universal Commerce Protocol so people can buy items directly from YouTube ads. Checkout with Google Pay for YouTube ads on mobile and TV is becoming generally available in the US. It has not been announced for India.",
-      "ml": "യൂട്യൂബ് പരസ്യങ്ങളിൽ നിന്ന് തന്നെ സാധനങ്ങൾ വാങ്ങാൻ കഴിയുന്ന തരത്തിൽ ഗൂഗിൾ അതിന്റെ യൂണിവേഴ്സൽ കൊമേഴ്സ് പ്രോട്ടോക്കോൾ പുതുക്കി. മൊബൈലിലും ടിവിയിലും യൂട്യൂബ് പരസ്യങ്ങൾക്കുള്ള Google Pay ചെക്ക്ഔട്ട് അമേരിക്കയിൽ ലഭ്യമാകുന്നു. ഇന്ത്യയിൽ ഇത് പ്രഖ്യാപിച്ചിട്ടില്ല.",
-      "why": "Ecommerce sellers and students should watch this trend, as ads are starting to work as the checkout page too.",
-      "links": [
-        {
-          "t": "TechCrunch",
-          "u": "https://techcrunch.com/2026/12/10/google-updates-its-shopping-protocol-to-let-users-buy-directly-from-youtube-ads"
-        },
-        {
-          "t": "Search Engine Land",
-          "u": "https://searchengineland.com/google-brings-direct-checkout-to-youtube-ads-and-expands-ecommerce-integrations-504145"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-10",
-      "cat": "Google Ads · AI Creative",
-      "title": "Google Ads Asset Studio can now make AI videos from photos with people",
-      "short": "The AI video generator now accepts images containing human faces.",
-      "summary": "Google Ads Asset Studio now lets advertisers generate AI videos from images that contain human faces. Earlier, the tool rejected images with a person in them. The report does not say which regions or accounts have access, so check your own account.",
-      "ml": "മനുഷ്യമുഖങ്ങളുള്ള ചിത്രങ്ങളിൽ നിന്നും ഇനി Google Ads Asset Studio-യിൽ AI വീഡിയോ ഉണ്ടാക്കാം. മുമ്പ് ആളുകളുള്ള ചിത്രങ്ങൾ ഈ ടൂൾ സ്വീകരിച്ചിരുന്നില്ല. ഏത് രാജ്യങ്ങളിലും അക്കൗണ്ടുകളിലും ഇത് ലഭ്യമാണെന്ന് റിപ്പോർട്ടിൽ പറയുന്നില്ല, അതിനാൽ സ്വന്തം അക്കൗണ്ട് പരിശോധിക്കുക.",
-      "why": "Small businesses without a video budget can try turning product or team photos into video ads.",
-      "links": [
-        {
-          "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/google-ads-asset-studio-human-faces-42729.html"
-        },
-        {
-          "t": "Search Engine Land",
-          "u": "https://searchengineland.com/google-ads-asset-studio-now-supports-human-faces-in-ai-generated-videos-504156"
-        }
-      ]
-    },
-    {
       "date": "2026-12-09",
-      "cat": "Google Analytics",
-      "title": "GA4 adds an 'Unassigned imported' label for offline conversions",
-      "short": "Imported key events that cannot be tied to an online session now get their own classification.",
-      "summary": "Google's 7 December release note added a classification called \"unassigned imported\" in Google Analytics. It covers imported key events, such as data brought in from outside, that cannot be matched to an active online session. The linked help page is marked as beta.",
-      "ml": "ഓൺലൈൻ സെഷനുമായി ബന്ധിപ്പിക്കാൻ കഴിയാത്ത ഇംപോർട്ട് ചെയ്ത കീ ഇവന്റുകൾക്കായി ഗൂഗിൾ അനലിറ്റിക്സ് \"unassigned imported\" എന്ന പുതിയ വിഭാഗം ചേർത്തു. ഡിസംബർ 7-ലെ റിലീസ് നോട്ടിലാണ് ഇത് അറിയിച്ചത്. ഇതുമായി ബന്ധപ്പെട്ട ഹെൽപ്പ് പേജ് ബീറ്റ എന്ന് അടയാളപ്പെടുത്തിയിട്ടുണ്ട്.",
-      "why": "If you import CRM or offline leads into GA4, check your channel reports so you explain the new label correctly to clients.",
+      "cat": "Google Search Console",
+      "title": "Search Console API now reports AI search data and social profiles",
+      "short": "The API can now pull AI search data and data for YouTube, Instagram, TikTok and X profiles.",
+      "summary": "Google added generative AI performance data to the Search Console API. The API can also read platform properties, which show how your YouTube, Instagram, TikTok and X content performs in Google Search. History for these profiles starts from the date you verified them.",
+      "ml": "ഗൂഗിൾ Search Console API-യിൽ ജനറേറ്റീവ് AI പെർഫോമൻസ് ഡാറ്റ ചേർത്തു. നിങ്ങളുടെ YouTube, Instagram, TikTok, X ഉള്ളടക്കം ഗൂഗിൾ സെർച്ചിൽ എങ്ങനെ പ്രവർത്തിക്കുന്നു എന്ന് കാണിക്കുന്ന platform properties-ഉം ഇനി API വഴി വായിക്കാം. ഈ പ്രൊഫൈലുകളുടെ ഡാറ്റ നിങ്ങൾ വെരിഫൈ ചെയ്ത തീയതി മുതലാണ് ലഭിക്കുന്നത്.",
+      "why": "Verify your social profiles in Search Console early so your search data starts collecting.",
+      "links": [
+        {
+          "t": "Google Search Central Blog",
+          "u": "https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms"
+        },
+        {
+          "t": "PPC Land",
+          "u": "https://ppc.land/google-puts-its-ai-search-clicks-on-tap-back-to-may-18/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "cat": "Google Ads · AI Search",
+      "title": "Google is piloting Search ads for people who are still exploring",
+      "short": "A Google executive says ads are being tested on early, exploratory questions.",
+      "summary": "Google's Nick Fox said on 7 December that the company has started a pilot showing ads on early, exploratory Search questions. PPC Land reports that Google has not published any documentation, format, markets or pricing for it. So it is not something you can set up today.",
+      "ml": "തുടക്കത്തിലെ അന്വേഷണ സ്വഭാവമുള്ള സെർച്ച് ചോദ്യങ്ങളിൽ പരസ്യം കാണിക്കുന്ന ഒരു പൈലറ്റ് തുടങ്ങിയതായി ഗൂഗിളിലെ നിക്ക് ഫോക്സ് ഡിസംബർ 7-ന് പറഞ്ഞു. ഇതിന്റെ ഫോർമാറ്റ്, രാജ്യങ്ങൾ, വില എന്നിവയെക്കുറിച്ച് ഗൂഗിൾ ഒരു രേഖയും പ്രസിദ്ധീകരിച്ചിട്ടില്ലെന്ന് PPC Land റിപ്പോർട്ട് ചെയ്യുന്നു. അതിനാൽ ഇത് ഇപ്പോൾ നിങ്ങൾക്ക് സെറ്റ് ചെയ്യാൻ കഴിയില്ല.",
+      "why": "Search ads may start reaching people earlier in their buying journey, which would change how campaigns are planned.",
       "links": [
         {
           "t": "PPC Land",
-          "u": "https://ppc.land/google-analytics-gives-offline-conversions-a-channel-of-their-own/"
+          "u": "https://ppc.land/google-pilots-search-ads-for-people-who-are-just-looking-nick-fox-says/"
         },
         {
           "t": "Search Engine Land",
-          "u": "https://searchengineland.com/google-analytics-introduces-new-unassigned-imported-traffic-channel-504149"
+          "u": "https://searchengineland.com/google-begins-testing-discovery-ads-as-ai-reshapes-search-504052"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "cat": "YouTube",
+      "title": "YouTube lets creators upload up to 3 thumbnails per video",
+      "short": "YouTube picks which thumbnail each viewer sees on Home and Watch Next.",
+      "summary": "With dynamic thumbnails, creators can upload two or three thumbnails for one long video, and YouTube chooses which one each viewer sees. It does not work on Shorts, and it cannot run together with a normal A/B test on the same video. Look for it under the thumbnail section in YouTube Studio on a computer.",
+      "ml": "ഡൈനാമിക് തംബ്‌നെയിൽ വഴി ഒരു നീണ്ട വീഡിയോയ്ക്ക് രണ്ടോ മൂന്നോ തംബ്‌നെയിലുകൾ അപ്‌ലോഡ് ചെയ്യാം; ഓരോ പ്രേക്ഷകനും ഏത് കാണണമെന്ന് YouTube തീരുമാനിക്കും. ഇത് Shorts-ൽ പ്രവർത്തിക്കില്ല, അതേ വീഡിയോയിൽ സാധാരണ A/B ടെസ്റ്റിനൊപ്പം ഉപയോഗിക്കാനും കഴിയില്ല. കമ്പ്യൂട്ടറിൽ YouTube Studio-യുടെ തംബ്‌നെയിൽ ഭാഗത്ത് ഈ ഓപ്ഷൻ നോക്കുക.",
+      "why": "You can design separate thumbnails for new viewers and subscribers without swapping them by hand.",
+      "links": [
+        {
+          "t": "Social Media Today",
+          "u": "https://www.socialmediatoday.com/news/youtube-launches-dynamic-thumbnails/877023/"
+        },
+        {
+          "t": "Digital Trends",
+          "u": "https://www.digitaltrends.com/social-media/youtube-creators-may-finally-stop-agonizing-over-picking-just-one-thumbnail/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "cat": "Instagram · Facebook",
+      "title": "Meta limits reach of realistic AI posts that are not labelled",
+      "short": "Unlabelled realistic AI images and videos can be kept out of recommendations to non-followers.",
+      "summary": "Meta now restricts the reach of realistic AI-generated content on Instagram and Facebook when creators do not use the AI label. Such posts are not recommended to non-followers, and repeat offenders could face account-level limits. Creators can appeal if a post is flagged by mistake, as Meta says its detection is not foolproof.",
+      "ml": "യഥാർത്ഥമെന്ന് തോന്നിക്കുന്ന AI ഉള്ളടക്കത്തിൽ AI ലേബൽ ചേർത്തില്ലെങ്കിൽ Instagram-ലും Facebook-ലും അതിന്റെ റീച്ച് മെറ്റ ഇപ്പോൾ കുറയ്ക്കുന്നു. അത്തരം പോസ്റ്റുകൾ ഫോളോവേഴ്സ് അല്ലാത്തവർക്ക് റെക്കമെൻഡ് ചെയ്യില്ല; ആവർത്തിച്ചാൽ അക്കൗണ്ടിന് തന്നെ നിയന്ത്രണം വരാം. തെറ്റായി ഫ്ലാഗ് ചെയ്താൽ അപ്പീൽ നൽകാം, കാരണം ഡിറ്റക്ഷൻ പൂർണ്ണമായും കൃത്യമല്ലെന്ന് മെറ്റ പറയുന്നു.",
+      "why": "If you make reels or ad creatives with AI, label realistic ones or you may lose reach.",
+      "links": [
+        {
+          "t": "Social Media Today",
+          "u": "https://www.socialmediatoday.com/news/instagram-expands-enforcement-of-ai-content-labels/876230/"
+        },
+        {
+          "t": "Engadget",
+          "u": "https://www.engadget.com/2333080/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "cat": "YouTube · AI",
+      "title": "YouTube tests AI video editing by chat, with India included",
+      "short": "Selected creators can ask AI to organise clips, add titles and pick music.",
+      "summary": "YouTube is testing a tool that lets creators edit videos by typing instructions. It is called Edit Assist in the YouTube Create app and appears as \"Help me edit\" for Shorts, and it does not generate synthetic visuals. The test covers selected creators in India and several other countries.",
+      "ml": "ടൈപ്പ് ചെയ്ത് നിർദ്ദേശം നൽകി വീഡിയോ എഡിറ്റ് ചെയ്യാവുന്ന ഒരു ടൂൾ YouTube പരീക്ഷിക്കുന്നു. YouTube Create ആപ്പിൽ ഇതിന്റെ പേര് Edit Assist എന്നാണ്, Shorts-ൽ \"Help me edit\" ആയി കാണാം; ഇത് കൃത്രിമ ദൃശ്യങ്ങൾ ഉണ്ടാക്കില്ല. ഇന്ത്യയിലും മറ്റ് ചില രാജ്യങ്ങളിലുമുള്ള തിരഞ്ഞെടുത്ത ക്രിയേറ്റർമാർക്കാണ് ഇപ്പോൾ ലഭ്യം.",
+      "why": "Beginners could cut editing time for Shorts, so check whether the option appears on your account.",
+      "links": [
+        {
+          "t": "Social Media Today",
+          "u": "https://www.socialmediatoday.com/news/youtube-tests-conversational-ai-editing-tools/877032/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "cat": "SEO · Google Search",
+      "title": "Google updates its Search Quality Rater Guidelines after almost 15 months",
+      "short": "The new version adds guidance on search intent, multi-part queries, outdated and misleading content.",
+      "summary": "Google updated the guidelines its human quality raters use, growing them from 182 to 189 pages, and called it a minor update. It clarifies how to read search intent, adds advice for queries with several parts, and covers outdated and mildly misleading content. Old content can still be rated high if it is clearly presented as historical.",
+      "ml": "ഗൂഗിളിന്റെ ക്വാളിറ്റി റേറ്റർമാർ ഉപയോഗിക്കുന്ന മാർഗ്ഗനിർദ്ദേശങ്ങൾ ഏകദേശം 15 മാസത്തിന് ശേഷം പുതുക്കി; 182 പേജിൽ നിന്ന് 189 പേജായി, ഇതൊരു ചെറിയ അപ്ഡേറ്റാണെന്ന് ഗൂഗിൾ പറയുന്നു. സെർച്ചിന്റെ ഉദ്ദേശ്യം എങ്ങനെ മനസ്സിലാക്കണം, പല ഭാഗങ്ങളുള്ള ചോദ്യങ്ങൾ, കാലഹരണപ്പെട്ടതും നേരിയ തോതിൽ തെറ്റിദ്ധരിപ്പിക്കുന്നതുമായ ഉള്ളടക്കം എന്നിവയെക്കുറിച്ച് കൂടുതൽ വ്യക്തത നൽകി. ചരിത്രപരമായതാണെന്ന് വ്യക്തമായി കാണിച്ചാൽ പഴയ ഉള്ളടക്കത്തിനും ഉയർന്ന റേറ്റിംഗ് ലഭിക്കാം.",
+      "why": "It is a free checklist for content quality, so review old blog posts and update anything that is no longer accurate.",
+      "links": [
+        {
+          "t": "Search Engine Roundtable",
+          "u": "https://www.seroundtable.com/google-search-quality-raters-guidelines-updated-42734.html"
+        },
+        {
+          "t": "Search Engine Land",
+          "u": "https://searchengineland.com/google-updates-search-quality-raters-guidelines-updated-for-multipart-queries-504142"
         }
       ]
     }
