@@ -1,13 +1,36 @@
 {
-  "updated": "2026-12-14T06:34:00+05:30",
+  "updated": "2026-12-15T06:29:09+05:30",
   "items": [
+    {
+      "date": "2026-12-14",
+      "cat": "Meta Ads · WhatsApp · Instagram",
+      "title": "Meta outage hit Ads Manager, WhatsApp API, Instagram and Facebook",
+      "short": "Services were disrupted on 14 December (India time); Meta says it was not a cyber attack.",
+      "summary": "Meta's apps and business tools, including Ads Manager and the WhatsApp Business Platform, had a major disruption that has since been resolved. Meta said a technical issue in an internal system caused it and that it was not a cyber attack. During the problem, advertisers had trouble creating or editing ads and viewing reports, though Meta said ad delivery was running normally.",
+      "ml": "Ads Manager, വാട്സ്ആപ്പ് ബിസിനസ് പ്ലാറ്റ്ഫോം എന്നിവ ഉൾപ്പെടെ മെറ്റയുടെ ആപ്പുകൾക്കും ബിസിനസ് ടൂളുകൾക്കും വലിയ തടസ്സം നേരിട്ടു; അത് ഇപ്പോൾ പരിഹരിച്ചു. ഒരു ആഭ്യന്തര സിസ്റ്റത്തിലെ സാങ്കേതിക പ്രശ്നമാണ് കാരണമെന്നും ഇത് സൈബർ ആക്രമണമല്ലെന്നും മെറ്റ പറഞ്ഞു. ആ സമയത്ത് പരസ്യങ്ങൾ ഉണ്ടാക്കാനും എഡിറ്റ് ചെയ്യാനും റിപ്പോർട്ട് കാണാനും ബുദ്ധിമുട്ടുണ്ടായി; എന്നാൽ പരസ്യ ഡെലിവറി സാധാരണ നിലയിലായിരുന്നു എന്ന് മെറ്റ അറിയിച്ചു.",
+      "why": "Check your campaigns, edits and scheduled WhatsApp messages from 14 December, and tell clients why any reports looked odd.",
+      "links": [
+        {
+          "t": "India TV News",
+          "u": "https://www.indiatvnews.com/technology/news/meta-confirms-issues-with-ads-manager-ad-creation-and-reporting-services-face-high-disruptions-2026-12-14-1061799"
+        },
+        {
+          "t": "MLQ News",
+          "u": "https://mlq.ai/news/meta-says-global-outage-was-an-internal-system-fault-not-a-cyberattack/"
+        },
+        {
+          "t": "ABC News Australia",
+          "u": "https://www.abc.net.au/news/2026-12-14/global-meta-outage-affects-instagram-facebook-messenger/107498944"
+        }
+      ]
+    },
     {
       "date": "2026-12-11",
       "cat": "Google Search · SEO",
-      "title": "Rankings swing again while Google's December core update is still awaited",
-      "short": "Trackers spiked after the spam update, but Google had not announced the core update's start.",
-      "summary": "Several ranking trackers and SEO forums reported sharp changes around 11 December, with some site owners seeing sudden traffic drops. Google had pre-announced a December 2026 core update but had not posted that it started. The cause could be a test, leftover spam update effects or something else.",
-      "ml": "ഡിസംബർ 11-ഓടെ പല റാങ്കിംഗ് ട്രാക്കറുകളിലും SEO ഫോറങ്ങളിലും വലിയ മാറ്റങ്ങൾ കണ്ടു; ചില സൈറ്റ് ഉടമകൾക്ക് ട്രാഫിക് പെട്ടെന്ന് കുറഞ്ഞു. ഡിസംബർ 2026 കോർ അപ്ഡേറ്റ് ഗൂഗിൾ മുൻകൂട്ടി അറിയിച്ചിരുന്നെങ്കിലും അത് തുടങ്ങിയതായി അറിയിച്ചിട്ടില്ല. ഒരു ടെസ്റ്റോ, സ്പാം അപ്ഡേറ്റിന്റെ ബാക്കി ഫലമോ, മറ്റെന്തെങ്കിലുമോ ആകാം കാരണം.",
+      "title": "Google's December core update is still awaited after ranking swings",
+      "short": "Google pre-announced a core update, but we found no announcement that it has started.",
+      "summary": "Google has said a December 2026 core update is coming, and we found no announcement yet that it has started. Ranking trackers and SEO forums reported sharp changes around 11 December, after the spam update that began on 8 December. So a traffic change now may not be from the core update.",
+      "ml": "ഡിസംബർ 2026 കോർ അപ്ഡേറ്റ് വരുമെന്ന് ഗൂഗിൾ അറിയിച്ചിട്ടുണ്ട്; അത് തുടങ്ങിയതായുള്ള അറിയിപ്പ് ഇതുവരെ ഞങ്ങൾ കണ്ടിട്ടില്ല. ഡിസംബർ 8-ന് തുടങ്ങിയ സ്പാം അപ്ഡേറ്റിന് ശേഷം, ഡിസംബർ 11-ഓടെ റാങ്കിംഗ് ട്രാക്കറുകളിലും SEO ഫോറങ്ങളിലും വലിയ മാറ്റങ്ങൾ കണ്ടു. അതിനാൽ ഇപ്പോഴത്തെ ട്രാഫിക് മാറ്റം കോർ അപ്ഡേറ്റ് കൊണ്ടാകണമെന്നില്ല.",
       "why": "Note your current rankings and traffic now, and do not make rushed changes to your or a client's site.",
       "links": [
         {
@@ -21,21 +44,66 @@
       ]
     },
     {
-      "date": "2026-12-09",
-      "cat": "SEO · Google Search",
-      "title": "Google's December 2026 spam update finished in about a day",
-      "short": "The global spam update ran from 8 to 9 December and applies to all languages.",
-      "summary": "Google released its December 2026 spam update on 8 December and it finished rolling out on 9 December. Google says it applies globally and to all languages. If your traffic changed on those days, check this update first.",
-      "ml": "ഗൂഗിൾ ഡിസംബർ 8-ന് ഡിസംബർ 2026 സ്പാം അപ്ഡേറ്റ് പുറത്തിറക്കി; ഡിസംബർ 9-ന് അത് പൂർത്തിയായി. ഇത് ലോകമെമ്പാടും എല്ലാ ഭാഷകൾക്കും ബാധകമാണെന്ന് ഗൂഗിൾ പറയുന്നു. ആ ദിവസങ്ങളിൽ ട്രാഫിക്കിൽ മാറ്റം വന്നെങ്കിൽ ആദ്യം ഈ അപ്ഡേറ്റ് പരിശോധിക്കുക.",
-      "why": "Malayalam and other Indian-language sites are covered too, so compare Search Console data before and after 8 December.",
+      "date": "2026-12-14",
+      "cat": "Google Merchant Center · Shopping",
+      "title": "Merchant Center will auto-improve low-resolution product images",
+      "short": "Google says it will start enhancing eligible product images from 14 January 2027.",
+      "summary": "Google is telling some Merchant Center users that it will automatically improve eligible low-resolution product images without changing how the product looks, from 14 January 2027. Images that are still smaller than 500 x 500 pixels must be updated by you by 31 January 2027. You can check the automation settings in your account.",
+      "ml": "കുറഞ്ഞ റെസല്യൂഷനുള്ള യോഗ്യമായ ഉൽപ്പന്ന ചിത്രങ്ങൾ 2027 ജനുവരി 14 മുതൽ, ഉൽപ്പന്നത്തിന്റെ രൂപം മാറ്റാതെ, സ്വയം മെച്ചപ്പെടുത്തുമെന്ന് ഗൂഗിൾ ചില Merchant Center ഉപയോക്താക്കളെ അറിയിക്കുന്നു. 500 x 500 പിക്സലിൽ താഴെ തുടരുന്ന ചിത്രങ്ങൾ 2027 ജനുവരി 31-നകം നിങ്ങൾ തന്നെ പുതുക്കണം. അക്കൗണ്ടിലെ ഓട്ടോമേഷൻ സെറ്റിംഗ്സ് പരിശോധിക്കാവുന്നതാണ്.",
+      "why": "Online sellers should replace small product photos now instead of relying on automatic fixes.",
       "links": [
         {
-          "t": "Search Engine Land",
-          "u": "https://searchengineland.com/google-december-2026-spam-update-done-rolling-out-504031"
+          "t": "Search Engine Roundtable",
+          "u": "https://www.seroundtable.com/google-merchant-center-automatic-image-improvements-42761.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "cat": "Google Analytics · AI Search",
+      "title": "Google Analytics now reports clicks from AI Overviews and AI Mode",
+      "short": "A new report shows impressions, clicks and CTR for pages shown in Google's AI answers.",
+      "summary": "Google Analytics has added a Generative AI report for pages that appear in AI Overviews and AI Mode, with data from 18 May 2026. You need to link Analytics to Search Console, and the report collection has to be published from the Library. These numbers are shown separately and do not tell you what visitors did after clicking.",
+      "ml": "AI Overviews-ലും AI Mode-ലും വരുന്ന പേജുകൾക്കായി ഗൂഗിൾ അനലിറ്റിക്സിൽ ഒരു Generative AI റിപ്പോർട്ട് ചേർത്തു; 2026 മെയ് 18 മുതലുള്ള ഡാറ്റ ലഭിക്കും. ഇതിന് Analytics, Search Console-മായി ലിങ്ക് ചെയ്യണം; റിപ്പോർട്ട് കളക്ഷൻ Library-യിൽ നിന്ന് പബ്ലിഷ് ചെയ്യുകയും വേണം. ഈ കണക്കുകൾ വേറിട്ടാണ് കാണിക്കുന്നത്; ക്ലിക്ക് ചെയ്ത ശേഷം സന്ദർശകർ എന്ത് ചെയ്തു എന്ന് ഇവ പറയില്ല.",
+      "why": "You can now show clients whether their pages get seen and clicked in Google's AI answers.",
+      "links": [
+        {
+          "t": "PPC Land",
+          "u": "https://ppc.land/google-analytics-shows-ai-search-clicks-but-not-what-visitors-did-next/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "cat": "Advertising Rules · India",
+      "title": "ASCI wants TV advertising rules extended to digital ads in India",
+      "short": "A parliamentary panel is expected to discuss surrogate advertising on 16 December.",
+      "summary": "The Advertising Standards Council of India (ASCI) has recommended that the Advertising Code used for cable TV should also cover digital platforms and connected TV. ASCI reported that 98% of violations from April to September 2026 were on digital media. This is a recommendation, not a new law.",
+      "ml": "കേബിൾ ടിവിക്ക് ബാധകമായ അഡ്വർടൈസിംഗ് കോഡ് ഡിജിറ്റൽ പ്ലാറ്റ്ഫോമുകൾക്കും കണക്റ്റഡ് ടിവിക്കും കൂടി ബാധകമാക്കണമെന്ന് അഡ്വർടൈസിംഗ് സ്റ്റാൻഡേർഡ്സ് കൗൺസിൽ ഓഫ് ഇന്ത്യ (ASCI) ശുപാർശ ചെയ്തു. 2026 ഏപ്രിൽ മുതൽ സെപ്റ്റംബർ വരെയുള്ള ലംഘനങ്ങളിൽ 98% ഡിജിറ്റൽ മീഡിയയിലാണെന്ന് ASCI പറയുന്നു. ഇതൊരു ശുപാർശ മാത്രമാണ്, പുതിയ നിയമമല്ല.",
+      "why": "Freelancers and creators running Indian ads should watch this and keep claims honest and provable.",
+      "links": [
+        {
+          "t": "Exchange4media",
+          "u": "https://www.exchange4media.com/advertising-news/asci-wants-cable-tvs-ad-rulebook-to-follow-brands-onto-digital-161069.html"
         },
         {
+          "t": "Adgully",
+          "u": "https://www.adgully.com/post/24761/asci-flags-digital-ad-loopholes-calls-for-extension-of-cable-tv-code"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "cat": "SEO",
+      "title": "Google's Mueller: AI text on public data does not make pages useful",
+      "short": "Programmatic pages need real value, not just merged databases plus an AI summary.",
+      "summary": "Google's John Mueller said genuinely useful programmatic content, meaning pages made automatically at scale, can work as a strategy. But combining public databases and adding an AI-written interpretation on every page does not count. The page has to give the reader something truly useful.",
+      "ml": "വലിയ തോതിൽ ഓട്ടോമാറ്റിക്കായി ഉണ്ടാക്കുന്ന പേജുകൾ (programmatic content) ശരിക്കും ഉപകാരപ്രദമാണെങ്കിൽ ഫലിക്കാമെന്ന് ഗൂഗിളിലെ ജോൺ മുള്ളർ പറഞ്ഞു. എന്നാൽ പൊതു ഡാറ്റാബേസുകൾ കൂട്ടിച്ചേർത്ത് ഓരോ പേജിലും AI എഴുതിയ വിശദീകരണം ചേർക്കുന്നത് അതിൽ പെടില്ല. വായനക്കാരന് യഥാർത്ഥ പ്രയോജനം നൽകുന്നതായിരിക്കണം പേജ്.",
+      "why": "Students building blogs or client sites should avoid mass-producing thin AI pages.",
+      "links": [
+        {
           "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/google-december-2026-spam-update-done-42721.html"
+          "u": "https://www.seroundtable.com/google-programmatic-content-42749.html"
         }
       ]
     },
@@ -78,112 +146,32 @@
       ]
     },
     {
-      "date": "2026-12-09",
-      "cat": "Google Search Console",
-      "title": "Search Console API now reports AI search data and social profiles",
-      "short": "The API can now pull AI search data and data for YouTube, Instagram, TikTok and X profiles.",
-      "summary": "Google added generative AI performance data to the Search Console API. The API can also read platform properties, which show how your YouTube, Instagram, TikTok and X content performs in Google Search. History for these profiles starts from the date you verified them.",
-      "ml": "ഗൂഗിൾ Search Console API-യിൽ ജനറേറ്റീവ് AI പെർഫോമൻസ് ഡാറ്റ ചേർത്തു. നിങ്ങളുടെ YouTube, Instagram, TikTok, X ഉള്ളടക്കം ഗൂഗിൾ സെർച്ചിൽ എങ്ങനെ പ്രവർത്തിക്കുന്നു എന്ന് കാണിക്കുന്ന platform properties-ഉം ഇനി API വഴി വായിക്കാം. ഈ പ്രൊഫൈലുകളുടെ ഡാറ്റ നിങ്ങൾ വെരിഫൈ ചെയ്ത തീയതി മുതലാണ് ലഭിക്കുന്നത്.",
-      "why": "Verify your social profiles in Search Console early so your search data starts collecting.",
-      "links": [
-        {
-          "t": "Google Search Central Blog",
-          "u": "https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms"
-        },
-        {
-          "t": "PPC Land",
-          "u": "https://ppc.land/google-puts-its-ai-search-clicks-on-tap-back-to-may-18/"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-12",
-      "cat": "Google Ads · AI Search",
-      "title": "Google is piloting Search ads for people who are still exploring",
-      "short": "A Google executive says ads are being tested on early, exploratory questions.",
-      "summary": "Google's Nick Fox said on 7 December that the company has started a pilot showing ads on early, exploratory Search questions. PPC Land reports that Google has not published any documentation, format, markets or pricing for it. So it is not something you can set up today.",
-      "ml": "തുടക്കത്തിലെ അന്വേഷണ സ്വഭാവമുള്ള സെർച്ച് ചോദ്യങ്ങളിൽ പരസ്യം കാണിക്കുന്ന ഒരു പൈലറ്റ് തുടങ്ങിയതായി ഗൂഗിളിലെ നിക്ക് ഫോക്സ് ഡിസംബർ 7-ന് പറഞ്ഞു. ഇതിന്റെ ഫോർമാറ്റ്, രാജ്യങ്ങൾ, വില എന്നിവയെക്കുറിച്ച് ഗൂഗിൾ ഒരു രേഖയും പ്രസിദ്ധീകരിച്ചിട്ടില്ലെന്ന് PPC Land റിപ്പോർട്ട് ചെയ്യുന്നു. അതിനാൽ ഇത് ഇപ്പോൾ നിങ്ങൾക്ക് സെറ്റ് ചെയ്യാൻ കഴിയില്ല.",
-      "why": "Search ads may start reaching people earlier in their buying journey, which would change how campaigns are planned.",
-      "links": [
-        {
-          "t": "PPC Land",
-          "u": "https://ppc.land/google-pilots-search-ads-for-people-who-are-just-looking-nick-fox-says/"
-        },
-        {
-          "t": "Search Engine Land",
-          "u": "https://searchengineland.com/google-begins-testing-discovery-ads-as-ai-reshapes-search-504052"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-10",
-      "cat": "YouTube",
-      "title": "YouTube lets creators upload up to 3 thumbnails per video",
-      "short": "YouTube picks which thumbnail each viewer sees on Home and Watch Next.",
-      "summary": "With dynamic thumbnails, creators can upload two or three thumbnails for one long video, and YouTube chooses which one each viewer sees. It does not work on Shorts, and it cannot run together with a normal A/B test on the same video. Look for it under the thumbnail section in YouTube Studio on a computer.",
-      "ml": "ഡൈനാമിക് തംബ്‌നെയിൽ വഴി ഒരു നീണ്ട വീഡിയോയ്ക്ക് രണ്ടോ മൂന്നോ തംബ്‌നെയിലുകൾ അപ്‌ലോഡ് ചെയ്യാം; ഓരോ പ്രേക്ഷകനും ഏത് കാണണമെന്ന് YouTube തീരുമാനിക്കും. ഇത് Shorts-ൽ പ്രവർത്തിക്കില്ല, അതേ വീഡിയോയിൽ സാധാരണ A/B ടെസ്റ്റിനൊപ്പം ഉപയോഗിക്കാനും കഴിയില്ല. കമ്പ്യൂട്ടറിൽ YouTube Studio-യുടെ തംബ്‌നെയിൽ ഭാഗത്ത് ഈ ഓപ്ഷൻ നോക്കുക.",
-      "why": "You can design separate thumbnails for new viewers and subscribers without swapping them by hand.",
-      "links": [
-        {
-          "t": "Social Media Today",
-          "u": "https://www.socialmediatoday.com/news/youtube-launches-dynamic-thumbnails/877023/"
-        },
-        {
-          "t": "Digital Trends",
-          "u": "https://www.digitaltrends.com/social-media/youtube-creators-may-finally-stop-agonizing-over-picking-just-one-thumbnail/"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-02",
-      "cat": "Instagram · Facebook",
-      "title": "Meta limits reach of realistic AI posts that are not labelled",
-      "short": "Unlabelled realistic AI images and videos can be kept out of recommendations to non-followers.",
-      "summary": "Meta now restricts the reach of realistic AI-generated content on Instagram and Facebook when creators do not use the AI label. Such posts are not recommended to non-followers, and repeat offenders could face account-level limits. Creators can appeal if a post is flagged by mistake, as Meta says its detection is not foolproof.",
-      "ml": "യഥാർത്ഥമെന്ന് തോന്നിക്കുന്ന AI ഉള്ളടക്കത്തിൽ AI ലേബൽ ചേർത്തില്ലെങ്കിൽ Instagram-ലും Facebook-ലും അതിന്റെ റീച്ച് മെറ്റ ഇപ്പോൾ കുറയ്ക്കുന്നു. അത്തരം പോസ്റ്റുകൾ ഫോളോവേഴ്സ് അല്ലാത്തവർക്ക് റെക്കമെൻഡ് ചെയ്യില്ല; ആവർത്തിച്ചാൽ അക്കൗണ്ടിന് തന്നെ നിയന്ത്രണം വരാം. തെറ്റായി ഫ്ലാഗ് ചെയ്താൽ അപ്പീൽ നൽകാം, കാരണം ഡിറ്റക്ഷൻ പൂർണ്ണമായും കൃത്യമല്ലെന്ന് മെറ്റ പറയുന്നു.",
-      "why": "If you make reels or ad creatives with AI, label realistic ones or you may lose reach.",
-      "links": [
-        {
-          "t": "Social Media Today",
-          "u": "https://www.socialmediatoday.com/news/instagram-expands-enforcement-of-ai-content-labels/876230/"
-        },
-        {
-          "t": "Engadget",
-          "u": "https://www.engadget.com/2333080/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-10",
-      "cat": "YouTube · AI",
-      "title": "YouTube tests AI video editing by chat, with India included",
-      "short": "Selected creators can ask AI to organise clips, add titles and pick music.",
-      "summary": "YouTube is testing a tool that lets creators edit videos by typing instructions. It is called Edit Assist in the YouTube Create app and appears as \"Help me edit\" for Shorts, and it does not generate synthetic visuals. The test covers selected creators in India and several other countries.",
-      "ml": "ടൈപ്പ് ചെയ്ത് നിർദ്ദേശം നൽകി വീഡിയോ എഡിറ്റ് ചെയ്യാവുന്ന ഒരു ടൂൾ YouTube പരീക്ഷിക്കുന്നു. YouTube Create ആപ്പിൽ ഇതിന്റെ പേര് Edit Assist എന്നാണ്, Shorts-ൽ \"Help me edit\" ആയി കാണാം; ഇത് കൃത്രിമ ദൃശ്യങ്ങൾ ഉണ്ടാക്കില്ല. ഇന്ത്യയിലും മറ്റ് ചില രാജ്യങ്ങളിലുമുള്ള തിരഞ്ഞെടുത്ത ക്രിയേറ്റർമാർക്കാണ് ഇപ്പോൾ ലഭ്യം.",
-      "why": "Beginners could cut editing time for Shorts, so check whether the option appears on your account.",
-      "links": [
-        {
-          "t": "Social Media Today",
-          "u": "https://www.socialmediatoday.com/news/youtube-tests-conversational-ai-editing-tools/877032/"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-10",
-      "cat": "SEO · Google Search",
-      "title": "Google updates its Search Quality Rater Guidelines after almost 15 months",
-      "short": "The new version adds guidance on search intent, multi-part queries, outdated and misleading content.",
-      "summary": "Google updated the guidelines its human quality raters use, growing them from 182 to 189 pages, and called it a minor update. It clarifies how to read search intent, adds advice for queries with several parts, and covers outdated and mildly misleading content. Old content can still be rated high if it is clearly presented as historical.",
-      "ml": "ഗൂഗിളിന്റെ ക്വാളിറ്റി റേറ്റർമാർ ഉപയോഗിക്കുന്ന മാർഗ്ഗനിർദ്ദേശങ്ങൾ ഏകദേശം 15 മാസത്തിന് ശേഷം പുതുക്കി; 182 പേജിൽ നിന്ന് 189 പേജായി, ഇതൊരു ചെറിയ അപ്ഡേറ്റാണെന്ന് ഗൂഗിൾ പറയുന്നു. സെർച്ചിന്റെ ഉദ്ദേശ്യം എങ്ങനെ മനസ്സിലാക്കണം, പല ഭാഗങ്ങളുള്ള ചോദ്യങ്ങൾ, കാലഹരണപ്പെട്ടതും നേരിയ തോതിൽ തെറ്റിദ്ധരിപ്പിക്കുന്നതുമായ ഉള്ളടക്കം എന്നിവയെക്കുറിച്ച് കൂടുതൽ വ്യക്തത നൽകി. ചരിത്രപരമായതാണെന്ന് വ്യക്തമായി കാണിച്ചാൽ പഴയ ഉള്ളടക്കത്തിനും ഉയർന്ന റേറ്റിംഗ് ലഭിക്കാം.",
-      "why": "It is a free checklist for content quality, so review old blog posts and update anything that is no longer accurate.",
+      "date": "2026-12-14",
+      "cat": "Google Ads · Policy",
+      "title": "Google Ads will update healthcare and medicine ad policy in January 2027",
+      "short": "The changes clarify rules for OTC drugs, pharma advertisers and online pharmacies.",
+      "summary": "Google is clarifying its Healthcare and medicines advertising policy for over-the-counter drugs, pharmaceutical advertisers and online pharmacies, effective January 2027. The pages will spell out more clearly which content needs certification. Country-specific rules are also being reorganised.",
+      "ml": "ഓവർ-ദ-കൗണ്ടർ മരുന്നുകൾ, ഫാർമ പരസ്യദാതാക്കൾ, ഓൺലൈൻ ഫാർമസികൾ എന്നിവയ്ക്കുള്ള ഹെൽത്ത്കെയർ പരസ്യ നയം ഗൂഗിൾ കൂടുതൽ വ്യക്തമാക്കുന്നു; ഇത് 2027 ജനുവരി മുതൽ പ്രാബല്യത്തിൽ വരും. ഏത് ഉള്ളടക്കത്തിന് സർട്ടിഫിക്കേഷൻ വേണമെന്ന് പേജുകളിൽ കൂടുതൽ വ്യക്തമായി പറയും. രാജ്യങ്ങൾ തിരിച്ചുള്ള നിയമങ്ങളും പുനഃക്രമീകരിക്കുന്നുണ്ട്.",
+      "why": "If you run ads for pharmacies, clinics or medicine sellers, read the updated policy before January.",
       "links": [
         {
           "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/google-search-quality-raters-guidelines-updated-42734.html"
-        },
+          "u": "https://www.seroundtable.com/google-ads-updates-healthcare-policy-42760.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "cat": "Google Ads",
+      "title": "Some Google Ads users can now snooze recommendations for longer",
+      "short": "A new dismiss menu offers 7 days to 6 months or a custom date.",
+      "summary": "Some advertisers are seeing a new menu to dismiss Google Ads recommendations, either one or all of them, for 7 days up to 6 months or until a chosen date. Google has not announced it, and its help page still describes 30 or 60 days. It may not be in your account.",
+      "ml": "Google Ads റെക്കമെൻഡേഷനുകൾ, ഒന്ന് മാത്രമോ എല്ലാമോ, 7 ദിവസം മുതൽ 6 മാസം വരെയോ തിരഞ്ഞെടുക്കുന്ന തീയതി വരെയോ ഡിസ്മിസ് ചെയ്യാവുന്ന പുതിയ മെനു ചില പരസ്യദാതാക്കൾ കാണുന്നുണ്ട്. ഗൂഗിൾ ഇത് ഔദ്യോഗികമായി അറിയിച്ചിട്ടില്ല; ഹെൽപ്പ് പേജിൽ ഇപ്പോഴും 30 അല്ലെങ്കിൽ 60 ദിവസം എന്നാണ്. നിങ്ങളുടെ അക്കൗണ്ടിൽ ഇത് കാണണമെന്നില്ല.",
+      "why": "Beginners can hide unsuitable suggestions for longer instead of applying them just to clear the list.",
+      "links": [
         {
-          "t": "Search Engine Land",
-          "u": "https://searchengineland.com/google-updates-search-quality-raters-guidelines-updated-for-multipart-queries-504142"
+          "t": "PPC Land",
+          "u": "https://ppc.land/google-ads-lets-advertisers-snooze-recommendations-until-a-date-they-pick/"
         }
       ]
     }
