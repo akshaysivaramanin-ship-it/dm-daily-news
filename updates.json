@@ -1,6 +1,130 @@
 {
-  "updated": "2026-12-15T06:29:09+05:30",
+  "updated": "2026-12-16T06:28:32+05:30",
   "items": [
+    {
+      "date": "2026-12-15",
+      "cat": "Google Search · Search Console",
+      "title": "Google's Insights profiles for Search go live worldwide",
+      "short": "Creators with a Google Search profile can now see clicks, impressions and audience data in one report.",
+      "summary": "Google rolled out the Insights report for Search profiles globally on 15 December. It shows how your content performs across Search and Discover, including top posts, clicks, impressions and follower growth. A profile reportedly needs at least 10,000 followers on one social network.",
+      "ml": "സെർച്ച് പ്രൊഫൈലുകൾക്കുള്ള ഇൻസൈറ്റ്സ് റിപ്പോർട്ട് ഡിസംബർ 15-ന് ഗൂഗിൾ ലോകമെമ്പാടും ലഭ്യമാക്കി. സെർച്ചിലും ഡിസ്കവറിലും നിങ്ങളുടെ കണ്ടന്റ് എങ്ങനെ പ്രവർത്തിക്കുന്നു എന്ന് ക്ലിക്കുകൾ, ഇംപ്രഷനുകൾ, ഫോളോവർ വളർച്ച എന്നിവയോടെ ഇതിൽ കാണാം. പ്രൊഫൈലിന് ഒരു സോഷ്യൽ നെറ്റ്‌വർക്കിൽ കുറഞ്ഞത് 10,000 ഫോളോവർമാർ വേണമെന്നാണ് റിപ്പോർട്ട്.",
+      "why": "Content creators and freelancers get free data on how their content performs in Google, though it needs a large following.",
+      "links": [
+        {
+          "t": "Search Engine Roundtable",
+          "u": "https://www.seroundtable.com/insights-for-google-search-profiles-42772.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "cat": "Meta Ads",
+      "title": "Meta will switch on automatic events for existing Pixels unless you opt out",
+      "short": "Advertisers are getting notices: automatic events turn on after 30 days unless you opt out.",
+      "summary": "Advertisers report notices that Meta will turn on automatic events for existing Pixels after 30 days' notice, unless they opt out. Automatic Purchase events carry no value or currency, so check your tracking setup.",
+      "ml": "നിലവിലുള്ള പിക്സലുകളിൽ 30 ദിവസത്തെ നോട്ടീസിന് ശേഷം ഓട്ടോമാറ്റിക് ഇവന്റുകൾ ഓണാക്കുമെന്ന് മെറ്റ പരസ്യദാതാക്കളെ അറിയിക്കുന്നു, ഒഴിവാകാൻ ഓപ്റ്റ്-ഔട്ട് ചെയ്യാം. ഓട്ടോമാറ്റിക് പർച്ചേസ് ഇവന്റുകളിൽ മൂല്യമോ കറൻസിയോ ഉണ്ടാകില്ല, അതിനാൽ ട്രാക്കിംഗ് സെറ്റപ്പ് പരിശോധിക്കുക.",
+      "why": "If you run Meta ads for clients, unchecked automatic events can mess up conversion data and optimization.",
+      "links": [
+        {
+          "t": "Ads Uploader Meta updates log",
+          "u": "https://adsuploader.com/blog/meta-ads-updates"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "cat": "Google Search · SEO",
+      "title": "Google's December core update is still awaited after ranking swings",
+      "short": "Google has pre-announced the update but says it has not started and is not imminent.",
+      "summary": "Google pre-announced a December 2026 core update on 24 November but has given no start date. A Google spokesperson said it will be announced the day it starts and is not imminent. Some third-party trackers wrongly show it as already live.",
+      "ml": "2026 ഡിസംബറിലെ കോർ അപ്ഡേറ്റ് ഗൂഗിൾ നവംബർ 24-ന് മുൻകൂട്ടി പ്രഖ്യാപിച്ചെങ്കിലും ആരംഭ തീയതി പറഞ്ഞിട്ടില്ല. തുടങ്ങുന്ന ദിവസം അറിയിക്കുമെന്നും ഉടനില്ലെന്നും ഗൂഗിൾ വക്താവ് പറഞ്ഞു. ചില തേഡ്-പാർട്ടി ട്രാക്കറുകൾ ഇത് തുടങ്ങിയതായി തെറ്റായി കാണിക്കുന്നു.",
+      "why": "Avoid panic-editing client sites; wait for Google's official start notice before judging ranking changes.",
+      "links": [
+        {
+          "t": "Search Engine Roundtable",
+          "u": "https://www.seroundtable.com/google-pre-core-update-volatility-42744.html"
+        },
+        {
+          "t": "Seo Made Easy",
+          "u": "https://seomadeasy.com/december-2026-core-update-not-started/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "cat": "Google Ads",
+      "title": "Exact and phrase match keywords can now show ads in AI Overviews and AI Mode",
+      "short": "Live since 4 December for clearly commercial searches, including in India.",
+      "summary": "Google confirmed that exact and phrase match keywords can now place ads in AI Overviews and AI Mode when a query has direct commercial intent. It runs in 12 English-language markets including India. AI Mode clicks are pooled into normal reports, so you cannot see them separately.",
+      "ml": "വ്യക്തമായ വാങ്ങൽ ഉദ്ദേശ്യമുള്ള സെർച്ചുകളിൽ എക്സാക്ട്, ഫ്രേസ് മാച്ച് കീവേഡുകൾക്കും ഇനി AI ഓവർവ്യൂസിലും AI മോഡിലും പരസ്യം കാണിക്കാം. ഇന്ത്യ ഉൾപ്പെടെ 12 ഇംഗ്ലീഷ് മാർക്കറ്റുകളിൽ ഇത് ലഭ്യമാണ്. AI മോഡിലെ ക്ലിക്കുകൾ സാധാരണ റിപ്പോർട്ടിൽ ചേർക്കപ്പെടുന്നതിനാൽ വേറെ കാണാനാകില്ല.",
+      "why": "Your normal keyword campaigns may now appear in AI answers, but you cannot measure that traffic separately.",
+      "links": [
+        {
+          "t": "PPC Land",
+          "u": "https://ppc.land/google-lets-exact-and-phrase-match-ads-into-its-ai-answers/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "cat": "SEO · AI Search",
+      "title": "Similarweb: about 65% of US searches now end without a click",
+      "short": "Search use is stable, but fewer searches send visitors to websites.",
+      "summary": "A Similarweb report says global search engine audiences stayed stable over three years and pages per visit rose about 5%. About 65% of US searches in 2026 ended without a click to an outside website. Similarweb warns that steady search use does not mean steady traffic for brands.",
+      "ml": "ആഗോള സെർച്ച് ഉപയോക്താക്കളുടെ എണ്ണം മൂന്ന് വർഷമായി സ്ഥിരമാണെന്നും ഓരോ സന്ദർശനത്തിലെ പേജ് വ്യൂ ഏകദേശം 5% കൂടിയെന്നും സിമിലർവെബ് റിപ്പോർട്ട് പറയുന്നു. 2026-ൽ യുഎസിലെ ഏകദേശം 65% സെർച്ചുകളും പുറത്തെ വെബ്സൈറ്റിലേക്ക് ക്ലിക്ക് ഇല്ലാതെ അവസാനിച്ചു. സെർച്ച് ഉപയോഗം സ്ഥിരമായാലും ബ്രാൻഡുകളുടെ ട്രാഫിക് സ്ഥിരമാകണമെന്നില്ല.",
+      "why": "Rankings alone no longer guarantee visitors, so small businesses should also build brand, local and social presence.",
+      "links": [
+        {
+          "t": "Search Engine Roundtable",
+          "u": "https://www.seroundtable.com/search-usage-report-42757.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "cat": "Meta Ads · Instagram",
+      "title": "Meta's Muse for Small Business helps manage ads and creative refreshes",
+      "short": "Muse connects Instagram, Facebook Pages and ad accounts and asks approval before spending.",
+      "summary": "Meta said Muse can connect an Instagram professional account, Facebook Pages and Meta ad accounts through Business Manager. It shows which ads are delivering, which creative to refresh and where to focus budget. It asks for approval before publishing, sending or spending.",
+      "ml": "ഇൻസ്റ്റാഗ്രാം പ്രൊഫഷണൽ അക്കൗണ്ട്, ഫേസ്ബുക്ക് പേജുകൾ, മെറ്റ പരസ്യ അക്കൗണ്ടുകൾ എന്നിവ ബിസിനസ് മാനേജർ വഴി Muse-ൽ ബന്ധിപ്പിക്കാം. ഏത് പരസ്യങ്ങൾ നന്നായി പ്രവർത്തിക്കുന്നു, ഏത് ക്രിയേറ്റീവ് മാറ്റണം, ബജറ്റ് എവിടെ ശ്രദ്ധിക്കണം എന്ന് ഇത് കാണിക്കുന്നു. പബ്ലിഷ് ചെയ്യുന്നതിനോ ചെലവാക്കുന്നതിനോ മുമ്പ് അനുമതി ചോദിക്കും.",
+      "why": "Small business owners get an AI helper for ad decisions, while freelancers should learn to guide it.",
+      "links": [
+        {
+          "t": "Ads Uploader Meta updates log",
+          "u": "https://adsuploader.com/blog/meta-ads-updates"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "cat": "Google Ads · Policy",
+      "title": "Google Ads will update healthcare and medicine ad policy in January 2027",
+      "short": "Rules for OTC medicines, pharma advertisers and online pharmacies are being clarified.",
+      "summary": "Google is clarifying its healthcare and medicine ad policies, covering over-the-counter medications, pharmaceutical advertisers and online pharmacies. The updates take effect in January 2027.",
+      "ml": "ഓവർ-ദി-കൗണ്ടർ മരുന്നുകൾ, ഫാർമസ്യൂട്ടിക്കൽ പരസ്യദാതാക്കൾ, ഓൺലൈൻ ഫാർമസികൾ എന്നിവയുടെ നിയമങ്ങൾ ഗൂഗിൾ വ്യക്തമാക്കുകയാണ്. ഈ മാറ്റങ്ങൾ 2027 ജനുവരിയിൽ നിലവിൽ വരും.",
+      "why": "Anyone running health or pharmacy ads for clients should review policy before January to avoid disapprovals.",
+      "links": [
+        {
+          "t": "Search Engine Roundtable",
+          "u": "https://www.seroundtable.com/google-ads-updates-healthcare-policy-42760.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "cat": "Google Merchant Center · Shopping",
+      "title": "Merchant Center will auto-improve low-resolution product images",
+      "short": "Eligible images will be improved automatically for some merchants from 14 January 2027.",
+      "summary": "Google Merchant Center will turn on automatic image improvements for eligible low-resolution product images for some merchants starting 14 January 2027.",
+      "ml": "കുറഞ്ഞ റെസല്യൂഷനുള്ള പ്രോഡക്റ്റ് ചിത്രങ്ങൾ 2027 ജനുവരി 14 മുതൽ ചില മർച്ചന്റുകൾക്ക് ഗൂഗിൾ മെർച്ചന്റ് സെന്റർ സ്വയം മെച്ചപ്പെടുത്തും.",
+      "why": "Online store owners should still upload sharp images, since automatic fixes are limited and optional for some.",
+      "links": [
+        {
+          "t": "Search Engine Roundtable",
+          "u": "https://www.seroundtable.com/google-merchant-center-automatic-image-improvements-42761.html"
+        }
+      ]
+    },
     {
       "date": "2026-12-14",
       "cat": "Meta Ads · WhatsApp · Instagram",
@@ -21,157 +145,6 @@
         {
           "t": "ABC News Australia",
           "u": "https://www.abc.net.au/news/2026-12-14/global-meta-outage-affects-instagram-facebook-messenger/107498944"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-11",
-      "cat": "Google Search · SEO",
-      "title": "Google's December core update is still awaited after ranking swings",
-      "short": "Google pre-announced a core update, but we found no announcement that it has started.",
-      "summary": "Google has said a December 2026 core update is coming, and we found no announcement yet that it has started. Ranking trackers and SEO forums reported sharp changes around 11 December, after the spam update that began on 8 December. So a traffic change now may not be from the core update.",
-      "ml": "ഡിസംബർ 2026 കോർ അപ്ഡേറ്റ് വരുമെന്ന് ഗൂഗിൾ അറിയിച്ചിട്ടുണ്ട്; അത് തുടങ്ങിയതായുള്ള അറിയിപ്പ് ഇതുവരെ ഞങ്ങൾ കണ്ടിട്ടില്ല. ഡിസംബർ 8-ന് തുടങ്ങിയ സ്പാം അപ്ഡേറ്റിന് ശേഷം, ഡിസംബർ 11-ഓടെ റാങ്കിംഗ് ട്രാക്കറുകളിലും SEO ഫോറങ്ങളിലും വലിയ മാറ്റങ്ങൾ കണ്ടു. അതിനാൽ ഇപ്പോഴത്തെ ട്രാഫിക് മാറ്റം കോർ അപ്ഡേറ്റ് കൊണ്ടാകണമെന്നില്ല.",
-      "why": "Note your current rankings and traffic now, and do not make rushed changes to your or a client's site.",
-      "links": [
-        {
-          "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/google-pre-core-update-volatility-42744.html"
-        },
-        {
-          "t": "Wireboard",
-          "u": "https://wireboard.io/en/blog/google-december-2026-spam-update-live-core-update-waiting"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-14",
-      "cat": "Google Merchant Center · Shopping",
-      "title": "Merchant Center will auto-improve low-resolution product images",
-      "short": "Google says it will start enhancing eligible product images from 14 January 2027.",
-      "summary": "Google is telling some Merchant Center users that it will automatically improve eligible low-resolution product images without changing how the product looks, from 14 January 2027. Images that are still smaller than 500 x 500 pixels must be updated by you by 31 January 2027. You can check the automation settings in your account.",
-      "ml": "കുറഞ്ഞ റെസല്യൂഷനുള്ള യോഗ്യമായ ഉൽപ്പന്ന ചിത്രങ്ങൾ 2027 ജനുവരി 14 മുതൽ, ഉൽപ്പന്നത്തിന്റെ രൂപം മാറ്റാതെ, സ്വയം മെച്ചപ്പെടുത്തുമെന്ന് ഗൂഗിൾ ചില Merchant Center ഉപയോക്താക്കളെ അറിയിക്കുന്നു. 500 x 500 പിക്സലിൽ താഴെ തുടരുന്ന ചിത്രങ്ങൾ 2027 ജനുവരി 31-നകം നിങ്ങൾ തന്നെ പുതുക്കണം. അക്കൗണ്ടിലെ ഓട്ടോമേഷൻ സെറ്റിംഗ്സ് പരിശോധിക്കാവുന്നതാണ്.",
-      "why": "Online sellers should replace small product photos now instead of relying on automatic fixes.",
-      "links": [
-        {
-          "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/google-merchant-center-automatic-image-improvements-42761.html"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-10",
-      "cat": "Google Analytics · AI Search",
-      "title": "Google Analytics now reports clicks from AI Overviews and AI Mode",
-      "short": "A new report shows impressions, clicks and CTR for pages shown in Google's AI answers.",
-      "summary": "Google Analytics has added a Generative AI report for pages that appear in AI Overviews and AI Mode, with data from 18 May 2026. You need to link Analytics to Search Console, and the report collection has to be published from the Library. These numbers are shown separately and do not tell you what visitors did after clicking.",
-      "ml": "AI Overviews-ലും AI Mode-ലും വരുന്ന പേജുകൾക്കായി ഗൂഗിൾ അനലിറ്റിക്സിൽ ഒരു Generative AI റിപ്പോർട്ട് ചേർത്തു; 2026 മെയ് 18 മുതലുള്ള ഡാറ്റ ലഭിക്കും. ഇതിന് Analytics, Search Console-മായി ലിങ്ക് ചെയ്യണം; റിപ്പോർട്ട് കളക്ഷൻ Library-യിൽ നിന്ന് പബ്ലിഷ് ചെയ്യുകയും വേണം. ഈ കണക്കുകൾ വേറിട്ടാണ് കാണിക്കുന്നത്; ക്ലിക്ക് ചെയ്ത ശേഷം സന്ദർശകർ എന്ത് ചെയ്തു എന്ന് ഇവ പറയില്ല.",
-      "why": "You can now show clients whether their pages get seen and clicked in Google's AI answers.",
-      "links": [
-        {
-          "t": "PPC Land",
-          "u": "https://ppc.land/google-analytics-shows-ai-search-clicks-but-not-what-visitors-did-next/"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-07",
-      "cat": "Advertising Rules · India",
-      "title": "ASCI wants TV advertising rules extended to digital ads in India",
-      "short": "A parliamentary panel is expected to discuss surrogate advertising on 16 December.",
-      "summary": "The Advertising Standards Council of India (ASCI) has recommended that the Advertising Code used for cable TV should also cover digital platforms and connected TV. ASCI reported that 98% of violations from April to September 2026 were on digital media. This is a recommendation, not a new law.",
-      "ml": "കേബിൾ ടിവിക്ക് ബാധകമായ അഡ്വർടൈസിംഗ് കോഡ് ഡിജിറ്റൽ പ്ലാറ്റ്ഫോമുകൾക്കും കണക്റ്റഡ് ടിവിക്കും കൂടി ബാധകമാക്കണമെന്ന് അഡ്വർടൈസിംഗ് സ്റ്റാൻഡേർഡ്സ് കൗൺസിൽ ഓഫ് ഇന്ത്യ (ASCI) ശുപാർശ ചെയ്തു. 2026 ഏപ്രിൽ മുതൽ സെപ്റ്റംബർ വരെയുള്ള ലംഘനങ്ങളിൽ 98% ഡിജിറ്റൽ മീഡിയയിലാണെന്ന് ASCI പറയുന്നു. ഇതൊരു ശുപാർശ മാത്രമാണ്, പുതിയ നിയമമല്ല.",
-      "why": "Freelancers and creators running Indian ads should watch this and keep claims honest and provable.",
-      "links": [
-        {
-          "t": "Exchange4media",
-          "u": "https://www.exchange4media.com/advertising-news/asci-wants-cable-tvs-ad-rulebook-to-follow-brands-onto-digital-161069.html"
-        },
-        {
-          "t": "Adgully",
-          "u": "https://www.adgully.com/post/24761/asci-flags-digital-ad-loopholes-calls-for-extension-of-cable-tv-code"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-14",
-      "cat": "SEO",
-      "title": "Google's Mueller: AI text on public data does not make pages useful",
-      "short": "Programmatic pages need real value, not just merged databases plus an AI summary.",
-      "summary": "Google's John Mueller said genuinely useful programmatic content, meaning pages made automatically at scale, can work as a strategy. But combining public databases and adding an AI-written interpretation on every page does not count. The page has to give the reader something truly useful.",
-      "ml": "വലിയ തോതിൽ ഓട്ടോമാറ്റിക്കായി ഉണ്ടാക്കുന്ന പേജുകൾ (programmatic content) ശരിക്കും ഉപകാരപ്രദമാണെങ്കിൽ ഫലിക്കാമെന്ന് ഗൂഗിളിലെ ജോൺ മുള്ളർ പറഞ്ഞു. എന്നാൽ പൊതു ഡാറ്റാബേസുകൾ കൂട്ടിച്ചേർത്ത് ഓരോ പേജിലും AI എഴുതിയ വിശദീകരണം ചേർക്കുന്നത് അതിൽ പെടില്ല. വായനക്കാരന് യഥാർത്ഥ പ്രയോജനം നൽകുന്നതായിരിക്കണം പേജ്.",
-      "why": "Students building blogs or client sites should avoid mass-producing thin AI pages.",
-      "links": [
-        {
-          "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/google-programmatic-content-42749.html"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-11",
-      "cat": "Google Ads",
-      "title": "Google Ads shows how each AI Max feature performs in Search Insights",
-      "short": "You can now expand the Google AI row to see results for each AI Max feature.",
-      "summary": "Google Ads added reporting in Search Insights that shows how search term matching, text customization and final URL expansion perform, alone and in pairs. These numbers do not prove the features added extra sales. Separately, Dynamic Search Ads campaigns are due to move to AI Max between 1 and 28 February 2027.",
-      "ml": "സെർച്ച് ടേം മാച്ചിംഗ്, ടെക്സ്റ്റ് കസ്റ്റമൈസേഷൻ, ഫൈനൽ URL എക്സ്പാൻഷൻ എന്നിവ ഒറ്റയ്ക്കും ജോഡിയായും എങ്ങനെ പ്രവർത്തിക്കുന്നു എന്ന് കാണിക്കുന്ന റിപ്പോർട്ടിംഗ് ഗൂഗിൾ ആഡ്സിലെ Search Insights-ൽ ചേർത്തു. ഇവ അധിക വിൽപ്പന ഉണ്ടാക്കി എന്ന് ഈ കണക്കുകൾ തെളിയിക്കുന്നില്ല. കൂടാതെ, Dynamic Search Ads കാമ്പെയ്‌നുകൾ 2027 ഫെബ്രുവരി 1-നും 28-നും ഇടയിൽ AI Max-ലേക്ക് മാറും.",
-      "why": "If you or a client run Dynamic Search Ads, review the AI Max settings before February 2027.",
-      "links": [
-        {
-          "t": "Search Engine Land",
-          "u": "https://searchengineland.com/google-ads-adds-ai-feature-performance-breakdowns-to-search-insights-504222"
-        },
-        {
-          "t": "Search Engine Land (rollout guide)",
-          "u": "https://searchengineland.com/google-ads-ai-max-watch-rollout-expands-504117"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-26",
-      "cat": "WhatsApp Business · India",
-      "title": "WhatsApp API users in India face a 31 December INR billing deadline",
-      "short": "Eligible accounts not moved to rupee billing will stop delivering messages from 1 January 2027.",
-      "summary": "Eligible WhatsApp Business Platform (API) accounts billed in other currencies must move to rupee billing by 31 December 2026. From 1 January 2027, Meta will stop delivering messages from eligible accounts that have not moved. Ask your service provider about the migration early.",
-      "ml": "മറ്റ് കറൻസികളിൽ ബിൽ ചെയ്യുന്ന യോഗ്യതയുള്ള വാട്സ്ആപ്പ് ബിസിനസ് പ്ലാറ്റ്ഫോം (API) അക്കൗണ്ടുകൾ 2026 ഡിസംബർ 31-നകം രൂപയിലുള്ള ബില്ലിംഗിലേക്ക് മാറണം. മാറാത്ത അക്കൗണ്ടുകളിൽ നിന്നുള്ള സന്ദേശങ്ങൾ 2027 ജനുവരി 1 മുതൽ മെറ്റ ഡെലിവർ ചെയ്യില്ല. അതിനാൽ ഈ മാറ്റത്തെക്കുറിച്ച് സർവീസ് പ്രൊവൈഡറോട് നേരത്തെ ചോദിക്കുക.",
-      "why": "If you or a client sends OTPs, order alerts or offers through the API, check the billing currency now.",
-      "links": [
-        {
-          "t": "Zoho Community",
-          "u": "https://help.zoho.com/portal/en/community/topic/important-update-whatsapp-business-account-migration-to-inr"
-        },
-        {
-          "t": "Monty Mobile",
-          "u": "https://montymobile.com/blogs/whatsapp-business-api-pricing-in-india-inr-rates-gst-and-the-2026-currency-migration-deadline"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-14",
-      "cat": "Google Ads · Policy",
-      "title": "Google Ads will update healthcare and medicine ad policy in January 2027",
-      "short": "The changes clarify rules for OTC drugs, pharma advertisers and online pharmacies.",
-      "summary": "Google is clarifying its Healthcare and medicines advertising policy for over-the-counter drugs, pharmaceutical advertisers and online pharmacies, effective January 2027. The pages will spell out more clearly which content needs certification. Country-specific rules are also being reorganised.",
-      "ml": "ഓവർ-ദ-കൗണ്ടർ മരുന്നുകൾ, ഫാർമ പരസ്യദാതാക്കൾ, ഓൺലൈൻ ഫാർമസികൾ എന്നിവയ്ക്കുള്ള ഹെൽത്ത്കെയർ പരസ്യ നയം ഗൂഗിൾ കൂടുതൽ വ്യക്തമാക്കുന്നു; ഇത് 2027 ജനുവരി മുതൽ പ്രാബല്യത്തിൽ വരും. ഏത് ഉള്ളടക്കത്തിന് സർട്ടിഫിക്കേഷൻ വേണമെന്ന് പേജുകളിൽ കൂടുതൽ വ്യക്തമായി പറയും. രാജ്യങ്ങൾ തിരിച്ചുള്ള നിയമങ്ങളും പുനഃക്രമീകരിക്കുന്നുണ്ട്.",
-      "why": "If you run ads for pharmacies, clinics or medicine sellers, read the updated policy before January.",
-      "links": [
-        {
-          "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/google-ads-updates-healthcare-policy-42760.html"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-08",
-      "cat": "Google Ads",
-      "title": "Some Google Ads users can now snooze recommendations for longer",
-      "short": "A new dismiss menu offers 7 days to 6 months or a custom date.",
-      "summary": "Some advertisers are seeing a new menu to dismiss Google Ads recommendations, either one or all of them, for 7 days up to 6 months or until a chosen date. Google has not announced it, and its help page still describes 30 or 60 days. It may not be in your account.",
-      "ml": "Google Ads റെക്കമെൻഡേഷനുകൾ, ഒന്ന് മാത്രമോ എല്ലാമോ, 7 ദിവസം മുതൽ 6 മാസം വരെയോ തിരഞ്ഞെടുക്കുന്ന തീയതി വരെയോ ഡിസ്മിസ് ചെയ്യാവുന്ന പുതിയ മെനു ചില പരസ്യദാതാക്കൾ കാണുന്നുണ്ട്. ഗൂഗിൾ ഇത് ഔദ്യോഗികമായി അറിയിച്ചിട്ടില്ല; ഹെൽപ്പ് പേജിൽ ഇപ്പോഴും 30 അല്ലെങ്കിൽ 60 ദിവസം എന്നാണ്. നിങ്ങളുടെ അക്കൗണ്ടിൽ ഇത് കാണണമെന്നില്ല.",
-      "why": "Beginners can hide unsuitable suggestions for longer instead of applying them just to clear the list.",
-      "links": [
-        {
-          "t": "PPC Land",
-          "u": "https://ppc.land/google-ads-lets-advertisers-snooze-recommendations-until-a-date-they-pick/"
         }
       ]
     }
