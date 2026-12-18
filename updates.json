@@ -1,52 +1,71 @@
 {
-  "updated": "2026-12-17T06:40:00+05:30",
+  "updated": "2026-12-18T06:35:00+05:30",
   "items": [
     {
       "date": "2026-12-16",
       "cat": "Google Search · SEO",
-      "title": "Google preannounces January 2027 core update; December update still rolling out",
-      "short": "Two core updates are now in play: December is still rolling and January 2027 is already announced.",
-      "summary": "Google said a January 2027 core update will be released next month, focusing on freshness and longer, complex questions. The December 2026 core update began on 2 December and was still rolling out on 16 December. Google says core updates reward helpful pages rather than punish sites.",
-      "ml": "2027 ജനുവരിയിൽ ഒരു പുതിയ കോർ അപ്ഡേറ്റ് വരുമെന്ന് ഗൂഗിൾ മുൻകൂട്ടി അറിയിച്ചു; ഫ്രഷ്നെസ്സിനും നീണ്ട, സങ്കീർണ്ണമായ ചോദ്യങ്ങൾക്കുമാണ് ഊന്നൽ. ഡിസംബർ 2026 കോർ അപ്ഡേറ്റ് ഡിസംബർ 2-ന് തുടങ്ങി, ഡിസംബർ 16-ലും റോൾ ഔട്ട് തുടരുകയാണ്. കോർ അപ്ഡേറ്റുകൾ സൈറ്റുകളെ ശിക്ഷിക്കാനല്ല, സഹായകരമായ പേജുകൾക്ക് പ്രതിഫലം നൽകാനാണെന്ന് ഗൂഗിൾ പറയുന്നു.",
-      "why": "Rankings may keep moving until January, so avoid big site changes mid-rollout and keep your content fresh and genuinely useful.",
-      "links": [
-        {
-          "t": "Search Engine Roundtable – January 2027 update",
-          "u": "https://www.seroundtable.com/google-preannounces-january-2027-core-update-42786.html"
-        },
-        {
-          "t": "Search Engine Roundtable – December update status",
-          "u": "https://www.seroundtable.com/google-december-2026-core-update-42666.html"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-16",
-      "cat": "Google Search · SEO",
       "title": "Google Search now asks signed-out users to sign in after 30 results",
-      "short": "Viewing results beyond page 3 now needs a Google sign-in, which disrupts rank-tracking tools.",
-      "summary": "Signed-out users who open page 4 or later see a prompt to sign in to verify they are human. Pages 1 to 3 still load normally. Rank trackers such as Accuranker and Semrush said data beyond position 30 is affected or paused.",
-      "ml": "സൈൻ ഇൻ ചെയ്യാത്തവർ പേജ് 4-ലോ അതിനപ്പുറമോ തുറന്നാൽ മനുഷ്യനാണെന്ന് ഉറപ്പാക്കാൻ സൈൻ ഇൻ ചെയ്യാൻ ഗൂഗിൾ ആവശ്യപ്പെടുന്നു. പേജ് 1 മുതൽ 3 വരെ പതിവുപോലെ തുറക്കും. Accuranker, Semrush പോലുള്ള റാങ്ക് ട്രാക്കറുകളിൽ 30-ന് മുകളിലുള്ള പൊസിഷൻ ഡാറ്റയെ ഇത് ബാധിച്ചു.",
+      "short": "Results beyond page 3 now need a Google sign-in on desktop, hitting rank-tracking tools.",
+      "summary": "Google now asks signed-out desktop users to sign in to prove they are human before seeing results beyond the top 30. SEO rank trackers such as AccuRanker, Keyword.com and Semrush reported limits or delays for positions 31 to 100. Mobile search is not affected.",
+      "ml": "ഗൂഗിൾ ഇപ്പോൾ ഡെസ്ക്ടോപ്പിൽ ആദ്യ 30 റിസൾട്ടുകൾക്ക് അപ്പുറം കാണാൻ സൈൻ-ഇൻ ചെയ്യണമെന്ന് ആവശ്യപ്പെടുന്നു. അതിനാൽ AccuRanker, Keyword.com, Semrush പോലുള്ള റാങ്ക് ട്രാക്കിംഗ് ടൂളുകൾക്ക് 31 മുതൽ 100 വരെയുള്ള റാങ്കുകളിൽ പരിമിതികളും താമസവും ഉണ്ടായി. മൊബൈൽ സെർച്ചിനെ ഇത് ബാധിക്കുന്നില്ല.",
       "why": "If you report rankings to clients, expect gaps beyond position 30 and focus on top-30 keywords.",
       "links": [
         {
           "t": "Search Engine Roundtable",
           "u": "https://www.seroundtable.com/google-search-login-30-results-42783.html"
+        },
+        {
+          "t": "Daily Search Forum Recap",
+          "u": "https://www.seroundtable.com/recap-12-17-2026-42787.html"
         }
       ]
     },
     {
       "date": "2026-12-16",
-      "cat": "Google Analytics · Search Console",
-      "title": "Google Analytics now shows a Generative AI report from Search Console",
-      "short": "See clicks, impressions and CTR from AI Mode and AI Overviews inside Google Analytics.",
-      "summary": "A Generative AI report is now live in Google Analytics for most users, under the Search Console section. It shows impressions, clicks and CTR per page for AI Mode and AI Overviews, split by country and device. You must link Search Console to Analytics to see it.",
-      "ml": "ഗൂഗിൾ അനലിറ്റിക്സിലെ സെർച്ച് കൺസോൾ വിഭാഗത്തിൽ ഇപ്പോൾ ജനറേറ്റീവ് AI റിപ്പോർട്ട് ലഭ്യമാണ്. AI മോഡിലും AI ഓവർവ്യൂസിലും ഓരോ പേജിനും ഇംപ്രഷനുകൾ, ക്ലിക്കുകൾ, CTR എന്നിവ രാജ്യം, ഡിവൈസ് അനുസരിച്ച് കാണാം. ഇതിനായി സെർച്ച് കൺസോൾ അനലിറ്റിക്സുമായി ലിങ്ക് ചെയ്യണം.",
-      "why": "It finally shows whether your pages get traffic from AI answers, so link Search Console to Analytics today.",
+      "cat": "Google Search · SEO",
+      "title": "Google preannounces January 2027 core update; December update still rolling out",
+      "short": "Two core updates are now in play: December is still rolling and January 2027 is already announced.",
+      "summary": "Google said a January 2027 core update will focus on freshness and longer, complex questions. The December 2026 core update began on 2 December and should take about two weeks. Core updates reward helpful pages rather than punish sites.",
+      "ml": "2027 ജനുവരിയിൽ ഒരു പുതിയ കോർ അപ്ഡേറ്റ് വരുമെന്ന് ഗൂഗിൾ മുൻകൂട്ടി അറിയിച്ചു; ഫ്രഷ്നെസ്സിനും നീണ്ട, സങ്കീർണ്ണമായ ചോദ്യങ്ങൾക്കുമാണ് ഊന്നൽ. ഡിസംബർ 2026 കോർ അപ്ഡേറ്റ് ഡിസംബർ 2-ന് തുടങ്ങി, ഏകദേശം രണ്ടാഴ്ച എടുക്കും. സഹായകരമായ പേജുകൾക്ക് പ്രതിഫലം നൽകുക എന്നതാണ് കോർ അപ്ഡേറ്റുകളുടെ ലക്ഷ്യം.",
+      "why": "Keep content fresh and avoid big site changes while updates roll out, so you can read ranking changes clearly.",
       "links": [
         {
           "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/google-analytics-search-console-generative-ai-report-live-42777.html"
+          "u": "https://www.seroundtable.com/google-preannounces-january-2027-core-update-42786.html"
+        },
+        {
+          "t": "December update rollout",
+          "u": "https://www.seroundtable.com/google-december-2026-core-update-42666.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "cat": "Meta Ads",
+      "title": "Meta says Cyber 5 purchases cost advertisers 13% less than in October",
+      "short": "Meta data: median cost per purchase fell 13% over Cyber 5, though CPMs rose 36%.",
+      "summary": "Meta reported that the median advertiser paid 13% less per purchase during Cyber 5 than in October, while conversion rates rose 49% and CPM rose 36%. This is Meta's own data with no absolute figures. Meta advises judging campaigns on cost per purchase and ROAS, not CPM alone.",
+      "ml": "Cyber 5 സമയത്ത് ഒക്ടോബറിനെ അപേക്ഷിച്ച് ഒരു പർച്ചേസിനുള്ള ശരാശരി ചെലവ് 13% കുറഞ്ഞതായി മെറ്റ പറയുന്നു; കൺവേർഷൻ നിരക്ക് 49% കൂടി, CPM 36% കൂടി. ഇത് മെറ്റയുടെ സ്വന്തം ഡാറ്റയാണ്. CPM മാത്രം നോക്കാതെ കോസ്റ്റ് പെർ പർച്ചേസും ROAS-ഉം നോക്കണമെന്ന് മെറ്റ ഉപദേശിക്കുന്നു.",
+      "why": "Judge your festive-season ad campaigns on cost per purchase and ROAS, not just cheap CPMs.",
+      "links": [
+        {
+          "t": "PPC Land",
+          "u": "https://ppc.land/meta-says-cyber-5-purchases-cost-advertisers-13-less-than-in-october/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "cat": "Google Search · AI",
+      "title": "Google to pay $1B FTC settlement and let schools opt out of AI search",
+      "short": "K-12 schools can switch off AI Overviews and AI Mode while keeping normal Search.",
+      "summary": "Google agreed to a $1 billion settlement with the FTC and will let K-12 administrators choose a Search version without AI Overviews, AI Mode or Lens. Parents can do the same via Family Link. Gemini will be off by default for schools.",
+      "ml": "FTC-യുമായി 100 കോടി ഡോളറിന്റെ ഒത്തുതീർപ്പിന് ഗൂഗിൾ സമ്മതിച്ചു. സ്കൂൾ അഡ്മിനിസ്ട്രേറ്റർമാർക്ക് AI Overviews, AI Mode, Lens ഇല്ലാത്ത സെർച്ച് തിരഞ്ഞെടുക്കാം; രക്ഷിതാക്കൾക്ക് Family Link വഴി ഇതേ മാറ്റം വരുത്താം. സ്കൂളുകളിൽ Gemini ഡിഫോൾട്ടായി ഓഫ് ആയിരിക്കും.",
+      "why": "Shows AI search features are facing regulation, which may change how students and families find information.",
+      "links": [
+        {
+          "t": "Search Engine Roundtable",
+          "u": "https://www.seroundtable.com/google-ai-search-schools-42785.html"
         }
       ]
     },
@@ -54,10 +73,10 @@
       "date": "2026-12-16",
       "cat": "Google Ads",
       "title": "Google Ads rolls out four AI Max workflow improvements",
-      "short": "New filters, tracking tips and landing-page links make AI Max campaigns easier to manage.",
-      "summary": "You can now filter campaigns that use AI Max or text customization without relying on labels. A banner recommends the Final URL suffix instead of a tracking template, and Final URL links in reports open live landing pages. Text guidelines also take effect faster.",
-      "ml": "AI Max അല്ലെങ്കിൽ ടെക്സ്റ്റ് കസ്റ്റമൈസേഷൻ ഉപയോഗിക്കുന്ന കാമ്പെയ്നുകൾ ലേബൽ ഇല്ലാതെ ഫിൽട്ടർ ചെയ്യാം. ട്രാക്കിംഗ് ടെംപ്ലേറ്റിനു പകരം ഫൈനൽ URL സഫിക്സ് ഉപയോഗിക്കാൻ ഗൂഗിൾ നിർദ്ദേശിക്കുന്നു. റിപ്പോർട്ടുകളിലെ ഫൈനൽ URL ലിങ്കുകൾ ലൈവ് ലാൻഡിംഗ് പേജ് തുറക്കും, ടെക്സ്റ്റ് ഗൈഡ്‌ലൈനുകൾ വേഗത്തിൽ പ്രാബല്യത്തിൽ വരും.",
-      "why": "Easier checks on where AI Max sends traffic help freelancers protect client budgets and tracking.",
+      "short": "AI Max campaigns get four new workflow updates to make them easier to manage.",
+      "summary": "Google Ads is rolling out four workflow improvements for AI Max campaigns, the AI-driven search feature that widens targeting. See the linked reports for the full list of changes.",
+      "ml": "AI Max ക്യാമ്പെയ്നുകൾ കൈകാര്യം ചെയ്യുന്നത് എളുപ്പമാക്കാൻ ഗൂഗിൾ ആഡ്സ് നാല് വർക്ക്ഫ്ലോ മെച്ചപ്പെടുത്തലുകൾ അവതരിപ്പിക്കുന്നു. പൂർണ്ണ വിവരങ്ങൾ താഴെയുള്ള ലിങ്കുകളിൽ കാണാം.",
+      "why": "If you run Search campaigns for clients, check whether AI Max controls now fit your workflow.",
       "links": [
         {
           "t": "Search Engine Land",
@@ -71,50 +90,61 @@
     },
     {
       "date": "2026-12-16",
-      "cat": "Google Ads",
-      "title": "Google Ads docs: callouts, site names or URLs may now serve as RSA headlines",
-      "short": "One callout, site name or domain URL can appear as a headline in responsive search ads.",
-      "summary": "Google updated its responsive search ads help page: up to one callout, site name or domain URL can serve as a headline. If Google's AI predicts better results, it may move it to the start of the description. You can pin your own headlines to stop this, though it may affect performance.",
-      "ml": "റെസ്പോൺസീവ് സെർച്ച് ആഡുകളിൽ ഒരു കോൾഔട്ട്, സൈറ്റ് നെയിം അല്ലെങ്കിൽ ഡൊമെയ്ൻ URL ഹെഡ്‌ലൈനായി വരാമെന്ന് ഗൂഗിൾ ഹെൽപ്പ് പേജ് പുതുക്കി. AI മികച്ച ഫലം പ്രവചിച്ചാൽ ഇത് ഡിസ്ക്രിപ്ഷന്റെ തുടക്കത്തിലേക്ക് മാറ്റാം. ഇത് തടയാൻ സ്വന്തം ഹെഡ്‌ലൈനുകൾ പിൻ ചെയ്യാം, പക്ഷേ പ്രകടനത്തെ ബാധിച്ചേക്കാം.",
-      "why": "Your ads may look different from what you wrote, so review live ads and pin headlines only where needed.",
+      "cat": "Google Analytics · Search Console",
+      "title": "Google Analytics now shows a Generative AI report from Search Console",
+      "short": "A new Generative AI report in Google Analytics uses Search Console data.",
+      "summary": "Google Analytics now includes a Generative AI report powered by Search Console data. It helps site owners see how AI search features relate to their traffic.",
+      "ml": "Search Console ഡാറ്റ ഉപയോഗിച്ചുള്ള ഒരു Generative AI റിപ്പോർട്ട് ഗൂഗിൾ അനലിറ്റിക്സിൽ ലഭ്യമായി. AI സെർച്ച് ഫീച്ചറുകൾ നിങ്ങളുടെ ട്രാഫിക്കുമായി എങ്ങനെ ബന്ധപ്പെടുന്നു എന്ന് മനസ്സിലാക്കാൻ ഇത് സഹായിക്കും.",
+      "why": "A free way to start tracking AI search visibility for your own or a client's website.",
       "links": [
         {
           "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/google-ads-callouts-site-names-urls-42775.html"
+          "u": "https://www.seroundtable.com/google-analytics-search-console-generative-ai-report-live-42777.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "cat": "Local SEO",
+      "title": "New verified Google Business Profiles can take up to 30 days to show consistently",
+      "short": "Google says new or re-verified listings may take up to 30 days to appear reliably.",
+      "summary": "Google says a new or recently verified Business Profile can take up to 30 days to show consistently in Search and Maps, and support cannot manually change rankings. Local ranking depends on relevance, distance and prominence. Removed listings may also stay visible for a while.",
+      "ml": "പുതിയതോ പുതുതായി വെരിഫൈ ചെയ്തതോ ആയ ബിസിനസ് പ്രൊഫൈൽ സെർച്ചിലും മാപ്സിലും സ്ഥിരമായി കാണാൻ 30 ദിവസം വരെ എടുക്കാമെന്ന് ഗൂഗിൾ പറയുന്നു. റാങ്കിംഗ് മാറ്റാൻ സപ്പോർട്ടിന് കഴിയില്ല; പ്രസക്തി, ദൂരം, പ്രാമുഖ്യം എന്നിവയാണ് ആധാരം.",
+      "why": "Local shops and clients should not panic if a new listing is slow to appear; keep details, photos and reviews updated.",
+      "links": [
+        {
+          "t": "Search Engine Roundtable",
+          "u": "https://www.seroundtable.com/google-maps-listings-30-days-42780.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "cat": "Google Search · Discover",
+      "title": "Google tells publishers losing Discover traffic to adapt to new formats",
+      "short": "Google says Discover is evolving with more AI combined cards and publishers should adapt.",
+      "summary": "A Google Trust and Safety manager told publishers at a Benelux event that Discover keeps evolving and shows more combined cards because users engage with them. His advice was to focus on high-quality content on topics users care about.",
+      "ml": "Discover സ്ഥിരമായി മാറിക്കൊണ്ടിരിക്കുകയാണെന്നും ഉപയോക്താക്കൾ ഇഷ്ടപ്പെടുന്നതിനാൽ കൂടുതൽ കമ്പൈൻഡ് കാർഡുകൾ കാണിക്കുന്നുവെന്നും ഗൂഗിൾ പ്രതിനിധി പബ്ലിഷർമാരോട് പറഞ്ഞു. ഉപയോക്താക്കൾക്ക് താൽപര്യമുള്ള വിഷയങ്ങളിൽ മികച്ച ഉള്ളടക്കം ഉണ്ടാക്കാനാണ് ഉപദേശം.",
+      "why": "Blog and news-site owners should not rely only on Discover traffic and should diversify sources.",
+      "links": [
+        {
+          "t": "Search Engine Roundtable",
+          "u": "https://www.seroundtable.com/google-to-publishers-adapt-42782.html"
         }
       ]
     },
     {
       "date": "2026-12-16",
-      "cat": "Google Ads · AI Search",
-      "title": "Google brings ads to AI Overviews and AI Mode in Brazil and Mexico",
-      "short": "Google is expanding ads inside its AI search answers to two more countries.",
-      "summary": "Google's VP of Global Ads Dan Taylor announced ads in AI Overviews and AI Mode for Brazil and Mexico. In October Google had said Brazil, Mexico and the UK were planned for Q4 2026. He said Google is being deliberate to get it right.",
-      "ml": "ബ്രസീലിലും മെക്സിക്കോയിലും AI ഓവർവ്യൂസിലും AI മോഡിലും പരസ്യങ്ങൾ കൊണ്ടുവരുന്നതായി ഗൂഗിളിന്റെ ഗ്ലോബൽ ആഡ്സ് വൈസ് പ്രസിഡന്റ് ഡാൻ ടെയ്ലർ അറിയിച്ചു. ഒക്ടോബറിൽ ബ്രസീൽ, മെക്സിക്കോ, യുകെ എന്നിവ Q4 2026-ൽ ഉണ്ടാകുമെന്ന് ഗൂഗിൾ പറഞ്ഞിരുന്നു. എല്ലാം ശരിയായി ചെയ്യാനാണ് ശ്രദ്ധയെന്ന് അദ്ദേഹം പറഞ്ഞു.",
-      "why": "AI answer ads keep spreading to more countries, so learn how they work before they reach your clients' markets.",
+      "cat": "Google Search · AI Overviews",
+      "title": "Google's Rajan Patel confirms many AI Overviews quality improvements this year",
+      "short": "Data shows self-promoting listicles in AI Overview citations fell from 37% to 2% (B2B queries).",
+      "summary": "Lily Ray's DataForSEO analysis found listicles that include Google's own product fell from 37% of AI Overview-cited URLs for B2B queries in June to 2% by December. Vendor product pages rose from 12% to 45%. Google's Rajan Patel said there were many changes this year to improve this.",
+      "ml": "B2B ചോദ്യങ്ങളിൽ AI Overview ഉദ്ധരിക്കുന്ന URL-കളിൽ സ്വയം പ്രമോട്ട് ചെയ്യുന്ന ലിസ്റ്റിക്കിളുകൾ ജൂണിലെ 37%-ൽ നിന്ന് ഡിസംബറിൽ 2% ആയി കുറഞ്ഞെന്ന് വിശകലനം കാണിക്കുന്നു; വെണ്ടർ പ്രൊഡക്റ്റ് പേജുകൾ 12%-ൽ നിന്ന് 45% ആയി. ഈ വർഷം ഇതിനായി ധാരാളം മാറ്റങ്ങൾ വരുത്തിയെന്ന് ഗൂഗിളിന്റെ രജൻ പട്ടേൽ പറഞ്ഞു.",
+      "why": "Strong, clear product and service pages may now earn more AI Overview citations than generic listicles.",
       "links": [
         {
           "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/google-ads-ai-mode-overviews-brazil-mexico-42781.html"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-15",
-      "cat": "Google Search · Search Console",
-      "title": "Google's Insights profiles for Search go live worldwide",
-      "short": "Creators with a Google Search profile can now see clicks, impressions and audience data in one report.",
-      "summary": "Google rolled out the Insights report for Search profiles globally on 15 December. It shows how your content performs across Search and Discover, including top posts, clicks, impressions and follower growth. A profile reportedly needs at least 10,000 followers on one social network.",
-      "ml": "സെർച്ച് പ്രൊഫൈലുകൾക്കുള്ള ഇൻസൈറ്റ്സ് റിപ്പോർട്ട് ഡിസംബർ 15-ന് ഗൂഗിൾ ലോകമെമ്പാടും ലഭ്യമാക്കി. സെർച്ചിലും ഡിസ്കവറിലും നിങ്ങളുടെ കണ്ടന്റ് എങ്ങനെ പ്രവർത്തിക്കുന്നു എന്ന് ക്ലിക്കുകൾ, ഇംപ്രഷനുകൾ, ഫോളോവർ വളർച്ച എന്നിവയോടെ ഇതിൽ കാണാം. പ്രൊഫൈലിന് ഒരു സോഷ്യൽ നെറ്റ്‌വർക്കിൽ കുറഞ്ഞത് 10,000 ഫോളോവർമാർ വേണമെന്നാണ് റിപ്പോർട്ട്.",
-      "why": "Content creators and personal brands get a free way to measure Google reach, if they meet the follower threshold.",
-      "links": [
-        {
-          "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/insights-for-google-search-profiles-42772.html"
-        },
-        {
-          "t": "Search Engine Land",
-          "u": "https://searchengineland.com/google-rolling-out-insights-in-search-profiles-globally-504402"
+          "u": "https://www.seroundtable.com/google-confirms-improving-quality-of-ai-overviews-42776.html"
         }
       ]
     },
@@ -122,48 +152,14 @@
       "date": "2026-12-14",
       "cat": "Meta Ads",
       "title": "Meta will switch on automatic events for existing Pixels unless you opt out",
-      "short": "Advertisers report notices that automatic events turn on after 30 days unless they opt out.",
-      "summary": "Advertisers reported notices that automatic events will switch on for existing Meta Pixels after 30 days unless they opt out. Each new event also goes live after 7 days unless it is reviewed.",
-      "ml": "നിലവിലുള്ള മെറ്റ പിക്സലുകളിൽ 30 ദിവസത്തിനു ശേഷം ഓട്ടോമാറ്റിക് ഇവന്റുകൾ ഓൺ ആകുമെന്ന് പരസ്യദാതാക്കൾക്ക് നോട്ടീസ് ലഭിച്ചതായി റിപ്പോർട്ടുണ്ട്, ഒഴിവാകാൻ ഓപ്റ്റ്-ഔട്ട് ചെയ്യണം. ഓരോ പുതിയ ഇവന്റും റിവ്യൂ ചെയ്തില്ലെങ്കിൽ 7 ദിവസത്തിനു ശേഷം ലൈവ് ആകും.",
-      "why": "Check your Pixel settings now so unwanted events do not mess up conversion tracking.",
+      "short": "Meta plans to enable automatic events on existing Pixels by default; advertisers can opt out.",
+      "summary": "A Meta ads tracker reports that Meta will turn on automatic events for existing Pixels unless advertisers opt out. Check your Events Manager settings to see what applies to your account.",
+      "ml": "നിലവിലുള്ള പിക്സലുകളിൽ ഓട്ടോമാറ്റിക് ഇവന്റുകൾ ഓൺ ചെയ്യുമെന്നും ആവശ്യമില്ലാത്തവർക്ക് ഒഴിവാകാമെന്നും ഒരു മെറ്റ ആഡ്സ് അപ്ഡേറ്റ് ട്രാക്കർ റിപ്പോർട്ട് ചെയ്യുന്നു. നിങ്ങളുടെ അക്കൗണ്ടിൽ എന്ത് ബാധകമാണെന്ന് Events Manager-ൽ പരിശോധിക്കുക.",
+      "why": "Check your Pixel settings now so tracking changes do not surprise you or your clients.",
       "links": [
         {
-          "t": "Meta Ads updates tracker",
+          "t": "AdsUploader Meta Ads updates",
           "u": "https://adsuploader.com/blog/meta-ads-updates"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-10",
-      "cat": "Meta Ads · Instagram",
-      "title": "Meta's Muse for Small Business helps manage ads and creative refreshes",
-      "short": "Muse can review delivering ads and suggest creative and budget changes, asking approval before spending.",
-      "summary": "Meta's Muse for Small Business can review which ads are delivering and suggest creative refreshes and budget focus. It asks for approval before spending money. It also launched in Australia on 10 December.",
-      "ml": "ഏതൊക്കെ പരസ്യങ്ങൾ ഡെലിവർ ആകുന്നുവെന്ന് പരിശോധിച്ച് ക്രിയേറ്റീവ് റിഫ്രഷും ബജറ്റ് ശ്രദ്ധയും നിർദ്ദേശിക്കാൻ മെറ്റയുടെ Muse for Small Business സഹായിക്കും. പണം ചെലവാക്കും മുമ്പ് അനുമതി ചോദിക്കും. ഡിസംബർ 10-ന് ഓസ്ട്രേലിയയിലും ഇത് ആരംഭിച്ചു.",
-      "why": "AI helpers for ads are arriving for small businesses, so freelancers should learn to review their suggestions.",
-      "links": [
-        {
-          "t": "Meta Ads updates tracker",
-          "u": "https://adsuploader.com/blog/meta-ads-updates"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-14",
-      "cat": "Google Ads · Policy",
-      "title": "Google Ads will update healthcare and medicine ad policy in January 2027",
-      "short": "Healthcare and medicines advertisers should review the policy before the January change.",
-      "summary": "Google announced it will update its healthcare and medicines advertising policy in January 2027. Advertisers in this area should read the policy page and check their ads and landing pages before it takes effect.",
-      "ml": "ഹെൽത്ത്കെയർ, മരുന്ന് പരസ്യ നയം 2027 ജനുവരിയിൽ പുതുക്കുമെന്ന് ഗൂഗിൾ അറിയിച്ചു. ഈ മേഖലയിലെ പരസ്യദാതാക്കൾ നയം വായിച്ച് പരസ്യങ്ങളും ലാൻഡിംഗ് പേജുകളും പരിശോധിക്കണം.",
-      "why": "Clinics and pharmacy clients risk disapproved ads if they ignore the policy change.",
-      "links": [
-        {
-          "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/google-ads-updates-healthcare-policy-42760.html"
-        },
-        {
-          "t": "Search Engine Land",
-          "u": "https://searchengineland.com/google-ads-to-update-healthcare-and-medicines-advertising-policy-in-january-2027-504395"
         }
       ]
     }
