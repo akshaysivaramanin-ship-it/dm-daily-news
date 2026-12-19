@@ -1,6 +1,59 @@
 {
-  "updated": "2026-12-18T06:35:00+05:30",
+  "updated": "2026-12-19T06:40:00+05:30",
   "items": [
+    {
+      "date": "2026-12-18",
+      "cat": "Google Search · SEO",
+      "title": "Google December 2026 core update finished rolling out after 16 days",
+      "short": "The core update ended on 18 December at 5:09 am ET; it began on 2 December and was announced late.",
+      "summary": "Google's status page says the December 2026 core update finished on 18 December after about 16 days. It started on 2 December but Google only confirmed it on 16 December, and a spam update ran on 8-9 December at the same time. Google says core updates reward higher-quality pages rather than punish sites.",
+      "ml": "ഗൂഗിളിന്റെ സ്റ്റാറ്റസ് പേജ് പ്രകാരം 2026 ഡിസംബർ കോർ അപ്ഡേറ്റ് ഏകദേശം 16 ദിവസത്തിനു ശേഷം ഡിസംബർ 18-ന് പൂർത്തിയായി. ഡിസംബർ 2-ന് തുടങ്ങിയെങ്കിലും ഡിസംബർ 16-നാണ് ഗൂഗിൾ ഇത് സ്ഥിരീകരിച്ചത്; ഡിസംബർ 8-9 തീയതികളിൽ ഒരു സ്പാം അപ്ഡേറ്റും ഒപ്പം നടന്നു. കോർ അപ്ഡേറ്റുകൾ മികച്ച പേജുകൾക്ക് പ്രതിഫലം നൽകുന്നതാണ്, സൈറ്റുകളെ ശിക്ഷിക്കുന്നതല്ല എന്ന് ഗൂഗിൾ പറയുന്നു.",
+      "why": "You can now compare your traffic before and after the update and judge any ranking change for yourself or your clients.",
+      "links": [
+        {
+          "t": "Search Engine Roundtable",
+          "u": "https://www.seroundtable.com/google-december-2026-core-update-done-42784.html"
+        },
+        {
+          "t": "Search Engine Land",
+          "u": "https://searchengineland.com/google-december-2026-core-update-rollout-is-now-complete-504537"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "cat": "Google Search · SEO",
+      "title": "Google preannounces January 2027 core update; December update still rolling out",
+      "short": "Google has already announced a January 2027 core update, focused on freshness and complex questions.",
+      "summary": "Google said a January 2027 core update will focus on freshness and longer, complex questions. It was announced while the December 2026 update was still rolling out; that one has now finished. Core updates reward helpful pages rather than punish sites.",
+      "ml": "2027 ജനുവരിയിൽ ഒരു പുതിയ കോർ അപ്ഡേറ്റ് വരുമെന്ന് ഗൂഗിൾ മുൻകൂട്ടി അറിയിച്ചു; ഫ്രഷ്നെസ്സിനും നീണ്ട, സങ്കീർണ്ണമായ ചോദ്യങ്ങൾക്കുമാണ് ഊന്നൽ. ഡിസംബർ അപ്ഡേറ്റ് ഇപ്പോൾ പൂർത്തിയായി. സഹായകരമായ പേജുകൾക്ക് പ്രതിഫലം നൽകുക എന്നതാണ് കോർ അപ്ഡേറ്റുകളുടെ ലക്ഷ്യം.",
+      "why": "Update old content and keep pages fresh before January so you are ready for the next ranking shake-up.",
+      "links": [
+        {
+          "t": "Search Engine Roundtable",
+          "u": "https://www.seroundtable.com/google-preannounces-january-2027-core-update-42786.html"
+        },
+        {
+          "t": "Search Engine Roundtable video recap",
+          "u": "https://www.seroundtable.com/video-12-18-2026-42789.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "cat": "Google Search · AI Mode",
+      "title": "Google AI Mode now offers the Gemini Helium model to AI Pro and Ultra subscribers",
+      "short": "Paying Google AI Pro and Ultra users can pick Gemini Helium, Google's newest model, in AI Mode.",
+      "summary": "Google AI Mode in Search now offers Gemini Helium, Google's latest Gemini model, to Google AI Pro and Ultra subscribers. Google says it is faster and cheaper than the earlier Gemini Hydrogen model and is also coming to the Gemini API and the Gemini app.",
+      "ml": "ഗൂഗിൾ AI Mode-ൽ ഗൂഗിളിന്റെ ഏറ്റവും പുതിയ Gemini മോഡലായ Gemini Helium ഇപ്പോൾ Google AI Pro, Ultra വരിക്കാർക്ക് ലഭ്യമാണ്. മുൻ മോഡലായ Gemini Hydrogen-നേക്കാൾ വേഗവും ചെലവ് കുറവുമാണെന്ന് ഗൂഗിൾ പറയുന്നു; Gemini API-യിലും Gemini ആപ്പിലും ഇത് എത്തും.",
+      "why": "AI search keeps getting smarter, so learn how your content appears in AI answers.",
+      "links": [
+        {
+          "t": "Search Engine Roundtable",
+          "u": "https://www.seroundtable.com/google-ai-mode-gemini-helium-42798.html"
+        }
+      ]
+    },
     {
       "date": "2026-12-16",
       "cat": "Google Search · SEO",
@@ -21,21 +74,21 @@
       ]
     },
     {
-      "date": "2026-12-16",
-      "cat": "Google Search · SEO",
-      "title": "Google preannounces January 2027 core update; December update still rolling out",
-      "short": "Two core updates are now in play: December is still rolling and January 2027 is already announced.",
-      "summary": "Google said a January 2027 core update will focus on freshness and longer, complex questions. The December 2026 core update began on 2 December and should take about two weeks. Core updates reward helpful pages rather than punish sites.",
-      "ml": "2027 ജനുവരിയിൽ ഒരു പുതിയ കോർ അപ്ഡേറ്റ് വരുമെന്ന് ഗൂഗിൾ മുൻകൂട്ടി അറിയിച്ചു; ഫ്രഷ്നെസ്സിനും നീണ്ട, സങ്കീർണ്ണമായ ചോദ്യങ്ങൾക്കുമാണ് ഊന്നൽ. ഡിസംബർ 2026 കോർ അപ്ഡേറ്റ് ഡിസംബർ 2-ന് തുടങ്ങി, ഏകദേശം രണ്ടാഴ്ച എടുക്കും. സഹായകരമായ പേജുകൾക്ക് പ്രതിഫലം നൽകുക എന്നതാണ് കോർ അപ്ഡേറ്റുകളുടെ ലക്ഷ്യം.",
-      "why": "Keep content fresh and avoid big site changes while updates roll out, so you can read ranking changes clearly.",
+      "date": "2026-12-18",
+      "cat": "Google Ads",
+      "title": "Google expands Smart Bidding Exploration to Shopping campaigns",
+      "short": "Smart Bidding Exploration is now available for Google Shopping campaigns.",
+      "summary": "Search Engine Land reports that Google has expanded Smart Bidding Exploration to Shopping campaigns. The feature was already part of Google Ads bidding and now reaches product ad campaigns too. Check the linked report for the full details.",
+      "ml": "Smart Bidding Exploration ഫീച്ചർ ഇപ്പോൾ ഗൂഗിൾ ഷോപ്പിംഗ് ക്യാമ്പെയ്നുകളിലേക്കും വ്യാപിപ്പിച്ചതായി Search Engine Land റിപ്പോർട്ട് ചെയ്യുന്നു. ഉൽപ്പന്ന പരസ്യ ക്യാമ്പെയ്നുകൾക്കും ഇനി ഇത് ലഭിക്കും. പൂർണ്ണ വിവരങ്ങൾക്ക് താഴെയുള്ള ലിങ്ക് നോക്കുക.",
+      "why": "If you run ecommerce or product ads for clients, check whether this bidding option is available in your Shopping campaigns.",
       "links": [
         {
-          "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/google-preannounces-january-2027-core-update-42786.html"
+          "t": "Search Engine Land",
+          "u": "https://searchengineland.com/google-expands-smart-bidding-exploration-to-shopping-campaigns-504597"
         },
         {
-          "t": "December update rollout",
-          "u": "https://www.seroundtable.com/google-december-2026-core-update-42666.html"
+          "t": "Daily Search Forum Recap",
+          "u": "https://www.seroundtable.com/recap-12-18-2026-42793.html"
         }
       ]
     },
@@ -55,36 +108,47 @@
       ]
     },
     {
-      "date": "2026-12-17",
-      "cat": "Google Search · AI",
-      "title": "Google to pay $1B FTC settlement and let schools opt out of AI search",
-      "short": "K-12 schools can switch off AI Overviews and AI Mode while keeping normal Search.",
-      "summary": "Google agreed to a $1 billion settlement with the FTC and will let K-12 administrators choose a Search version without AI Overviews, AI Mode or Lens. Parents can do the same via Family Link. Gemini will be off by default for schools.",
-      "ml": "FTC-യുമായി 100 കോടി ഡോളറിന്റെ ഒത്തുതീർപ്പിന് ഗൂഗിൾ സമ്മതിച്ചു. സ്കൂൾ അഡ്മിനിസ്ട്രേറ്റർമാർക്ക് AI Overviews, AI Mode, Lens ഇല്ലാത്ത സെർച്ച് തിരഞ്ഞെടുക്കാം; രക്ഷിതാക്കൾക്ക് Family Link വഴി ഇതേ മാറ്റം വരുത്താം. സ്കൂളുകളിൽ Gemini ഡിഫോൾട്ടായി ഓഫ് ആയിരിക്കും.",
-      "why": "Shows AI search features are facing regulation, which may change how students and families find information.",
+      "date": "2026-12-18",
+      "cat": "Google Search · Shopping",
+      "title": "Google tests a 'How to style' section in product results",
+      "short": "Some searchers see AI-made styling images inside Google's product detail overlay.",
+      "summary": "Google appears to be testing a new 'How to style' section when you click a product result. It reportedly shows four to five AI-generated styling images with related items you can click. Not everyone sees it, and it could not be reproduced by the reporter.",
+      "ml": "ഒരു ഉൽപ്പന്ന റിസൾട്ടിൽ ക്ലിക്ക് ചെയ്യുമ്പോൾ 'How to style' എന്ന പുതിയ വിഭാഗം ഗൂഗിൾ പരീക്ഷിക്കുന്നതായി തോന്നുന്നു. നാലോ അഞ്ചോ AI നിർമ്മിത സ്റ്റൈലിംഗ് ചിത്രങ്ങളും ബന്ധപ്പെട്ട ഉൽപ്പന്നങ്ങളും ഇതിൽ കാണിക്കുന്നു. എല്ലാവർക്കും ഇത് കാണുന്നില്ല; റിപ്പോർട്ടർക്ക് ഇത് ആവർത്തിച്ച് കാണാനും കഴിഞ്ഞില്ല.",
+      "why": "Online sellers should keep product feeds and images high quality, as Google is changing how products are shown.",
       "links": [
         {
           "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/google-ai-search-schools-42785.html"
+          "u": "https://www.seroundtable.com/google-search-products-how-to-style-section-42791.html"
         }
       ]
     },
     {
-      "date": "2026-12-16",
-      "cat": "Google Ads",
-      "title": "Google Ads rolls out four AI Max workflow improvements",
-      "short": "AI Max campaigns get four new workflow updates to make them easier to manage.",
-      "summary": "Google Ads is rolling out four workflow improvements for AI Max campaigns, the AI-driven search feature that widens targeting. See the linked reports for the full list of changes.",
-      "ml": "AI Max ക്യാമ്പെയ്നുകൾ കൈകാര്യം ചെയ്യുന്നത് എളുപ്പമാക്കാൻ ഗൂഗിൾ ആഡ്സ് നാല് വർക്ക്ഫ്ലോ മെച്ചപ്പെടുത്തലുകൾ അവതരിപ്പിക്കുന്നു. പൂർണ്ണ വിവരങ്ങൾ താഴെയുള്ള ലിങ്കുകളിൽ കാണാം.",
-      "why": "If you run Search campaigns for clients, check whether AI Max controls now fit your workflow.",
+      "date": "2026-12-18",
+      "cat": "Google Search · Industry",
+      "title": "Martin Splitt leaves Google's Search Relations team after 8 years",
+      "short": "The well-known Google Search Relations advocate said he no longer felt at home as the team changed.",
+      "summary": "Martin Splitt, a familiar voice teaching SEO and JavaScript to site owners, has left Google after more than 8 years. He said changes in leadership and in the Search organization meant he no longer felt at home. His own blog post is dated 17 December.",
+      "ml": "SEO-യും JavaScript-ഉം സംബന്ധിച്ച് സൈറ്റ് ഉടമകളെ പഠിപ്പിച്ചിരുന്ന മാർട്ടിൻ സ്പ്ലിറ്റ് 8 വർഷത്തിലധികത്തെ സേവനത്തിനു ശേഷം ഗൂഗിൾ വിട്ടു. നേതൃത്വത്തിലും സെർച്ച് വിഭാഗത്തിലും വന്ന മാറ്റങ്ങൾ കാരണം ഇനി അവിടെ സ്വന്തം ഇടമായി തോന്നുന്നില്ല എന്ന് അദ്ദേഹം പറഞ്ഞു.",
+      "why": "Official Google SEO guidance may change in tone, so follow Google's documentation and trusted SEO sources.",
       "links": [
         {
-          "t": "Search Engine Land",
-          "u": "https://searchengineland.com/google-ads-rolls-out-four-ai-max-workflow-improvements-504468"
-        },
+          "t": "Search Engine Roundtable",
+          "u": "https://www.seroundtable.com/martin-splitt-leaves-google-42794.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "cat": "Google Search · Legal",
+      "title": "Google drops its lawsuit against scraper SerpApi after court setbacks",
+      "short": "Google voluntarily dismissed the case on 17 December, without prejudice, so it could sue again.",
+      "summary": "Google filed the suit in December 2025, saying SerpApi got around its SearchGuard protection to scrape results. After two court dismissals, Google dropped the case on 17 December. It was dismissed without prejudice, so Google keeps its legal options open.",
+      "ml": "SerpApi ഗൂഗിളിന്റെ SearchGuard സംരക്ഷണം മറികടന്ന് റിസൾട്ടുകൾ സ്ക്രാപ്പ് ചെയ്യുന്നുവെന്ന് ആരോപിച്ച് 2025 ഡിസംബറിൽ ഗൂഗിൾ കേസ് നൽകിയിരുന്നു. രണ്ടു തവണ കോടതി തള്ളിയതിനു ശേഷം ഡിസംബർ 17-ന് ഗൂഗിൾ കേസ് പിൻവലിച്ചു. 'without prejudice' ആയതിനാൽ ഗൂഗിളിന് വീണ്ടും കേസ് നൽകാം.",
+      "why": "Rank-tracking and data tools depend on search data, so tool availability and pricing may change.",
+      "links": [
         {
           "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/google-ads-rolls-out-four-ai-max-updates-42773.html"
+          "u": "https://www.seroundtable.com/google-drops-lawsuit-against-serpapi-42792.html"
         }
       ]
     },
@@ -100,66 +164,6 @@
         {
           "t": "Search Engine Roundtable",
           "u": "https://www.seroundtable.com/google-analytics-search-console-generative-ai-report-live-42777.html"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-17",
-      "cat": "Local SEO",
-      "title": "New verified Google Business Profiles can take up to 30 days to show consistently",
-      "short": "Google says new or re-verified listings may take up to 30 days to appear reliably.",
-      "summary": "Google says a new or recently verified Business Profile can take up to 30 days to show consistently in Search and Maps, and support cannot manually change rankings. Local ranking depends on relevance, distance and prominence. Removed listings may also stay visible for a while.",
-      "ml": "പുതിയതോ പുതുതായി വെരിഫൈ ചെയ്തതോ ആയ ബിസിനസ് പ്രൊഫൈൽ സെർച്ചിലും മാപ്സിലും സ്ഥിരമായി കാണാൻ 30 ദിവസം വരെ എടുക്കാമെന്ന് ഗൂഗിൾ പറയുന്നു. റാങ്കിംഗ് മാറ്റാൻ സപ്പോർട്ടിന് കഴിയില്ല; പ്രസക്തി, ദൂരം, പ്രാമുഖ്യം എന്നിവയാണ് ആധാരം.",
-      "why": "Local shops and clients should not panic if a new listing is slow to appear; keep details, photos and reviews updated.",
-      "links": [
-        {
-          "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/google-maps-listings-30-days-42780.html"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-17",
-      "cat": "Google Search · Discover",
-      "title": "Google tells publishers losing Discover traffic to adapt to new formats",
-      "short": "Google says Discover is evolving with more AI combined cards and publishers should adapt.",
-      "summary": "A Google Trust and Safety manager told publishers at a Benelux event that Discover keeps evolving and shows more combined cards because users engage with them. His advice was to focus on high-quality content on topics users care about.",
-      "ml": "Discover സ്ഥിരമായി മാറിക്കൊണ്ടിരിക്കുകയാണെന്നും ഉപയോക്താക്കൾ ഇഷ്ടപ്പെടുന്നതിനാൽ കൂടുതൽ കമ്പൈൻഡ് കാർഡുകൾ കാണിക്കുന്നുവെന്നും ഗൂഗിൾ പ്രതിനിധി പബ്ലിഷർമാരോട് പറഞ്ഞു. ഉപയോക്താക്കൾക്ക് താൽപര്യമുള്ള വിഷയങ്ങളിൽ മികച്ച ഉള്ളടക്കം ഉണ്ടാക്കാനാണ് ഉപദേശം.",
-      "why": "Blog and news-site owners should not rely only on Discover traffic and should diversify sources.",
-      "links": [
-        {
-          "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/google-to-publishers-adapt-42782.html"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-16",
-      "cat": "Google Search · AI Overviews",
-      "title": "Google's Rajan Patel confirms many AI Overviews quality improvements this year",
-      "short": "Data shows self-promoting listicles in AI Overview citations fell from 37% to 2% (B2B queries).",
-      "summary": "Lily Ray's DataForSEO analysis found listicles that include Google's own product fell from 37% of AI Overview-cited URLs for B2B queries in June to 2% by December. Vendor product pages rose from 12% to 45%. Google's Rajan Patel said there were many changes this year to improve this.",
-      "ml": "B2B ചോദ്യങ്ങളിൽ AI Overview ഉദ്ധരിക്കുന്ന URL-കളിൽ സ്വയം പ്രമോട്ട് ചെയ്യുന്ന ലിസ്റ്റിക്കിളുകൾ ജൂണിലെ 37%-ൽ നിന്ന് ഡിസംബറിൽ 2% ആയി കുറഞ്ഞെന്ന് വിശകലനം കാണിക്കുന്നു; വെണ്ടർ പ്രൊഡക്റ്റ് പേജുകൾ 12%-ൽ നിന്ന് 45% ആയി. ഈ വർഷം ഇതിനായി ധാരാളം മാറ്റങ്ങൾ വരുത്തിയെന്ന് ഗൂഗിളിന്റെ രജൻ പട്ടേൽ പറഞ്ഞു.",
-      "why": "Strong, clear product and service pages may now earn more AI Overview citations than generic listicles.",
-      "links": [
-        {
-          "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/google-confirms-improving-quality-of-ai-overviews-42776.html"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-14",
-      "cat": "Meta Ads",
-      "title": "Meta will switch on automatic events for existing Pixels unless you opt out",
-      "short": "Meta plans to enable automatic events on existing Pixels by default; advertisers can opt out.",
-      "summary": "A Meta ads tracker reports that Meta will turn on automatic events for existing Pixels unless advertisers opt out. Check your Events Manager settings to see what applies to your account.",
-      "ml": "നിലവിലുള്ള പിക്സലുകളിൽ ഓട്ടോമാറ്റിക് ഇവന്റുകൾ ഓൺ ചെയ്യുമെന്നും ആവശ്യമില്ലാത്തവർക്ക് ഒഴിവാകാമെന്നും ഒരു മെറ്റ ആഡ്സ് അപ്ഡേറ്റ് ട്രാക്കർ റിപ്പോർട്ട് ചെയ്യുന്നു. നിങ്ങളുടെ അക്കൗണ്ടിൽ എന്ത് ബാധകമാണെന്ന് Events Manager-ൽ പരിശോധിക്കുക.",
-      "why": "Check your Pixel settings now so tracking changes do not surprise you or your clients.",
-      "links": [
-        {
-          "t": "AdsUploader Meta Ads updates",
-          "u": "https://adsuploader.com/blog/meta-ads-updates"
         }
       ]
     }
