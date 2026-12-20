@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T06:40:00+05:30",
+  "updated": "2026-12-20T06:40:00+05:30",
   "items": [
     {
       "date": "2026-12-18",
@@ -41,40 +41,6 @@
     },
     {
       "date": "2026-12-18",
-      "cat": "Google Search · AI Mode",
-      "title": "Google AI Mode now offers the Gemini Helium model to AI Pro and Ultra subscribers",
-      "short": "Paying Google AI Pro and Ultra users can pick Gemini Helium, Google's newest model, in AI Mode.",
-      "summary": "Google AI Mode in Search now offers Gemini Helium, Google's latest Gemini model, to Google AI Pro and Ultra subscribers. Google says it is faster and cheaper than the earlier Gemini Hydrogen model and is also coming to the Gemini API and the Gemini app.",
-      "ml": "ഗൂഗിൾ AI Mode-ൽ ഗൂഗിളിന്റെ ഏറ്റവും പുതിയ Gemini മോഡലായ Gemini Helium ഇപ്പോൾ Google AI Pro, Ultra വരിക്കാർക്ക് ലഭ്യമാണ്. മുൻ മോഡലായ Gemini Hydrogen-നേക്കാൾ വേഗവും ചെലവ് കുറവുമാണെന്ന് ഗൂഗിൾ പറയുന്നു; Gemini API-യിലും Gemini ആപ്പിലും ഇത് എത്തും.",
-      "why": "AI search keeps getting smarter, so learn how your content appears in AI answers.",
-      "links": [
-        {
-          "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/google-ai-mode-gemini-helium-42798.html"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-16",
-      "cat": "Google Search · SEO",
-      "title": "Google Search now asks signed-out users to sign in after 30 results",
-      "short": "Results beyond page 3 now need a Google sign-in on desktop, hitting rank-tracking tools.",
-      "summary": "Google now asks signed-out desktop users to sign in to prove they are human before seeing results beyond the top 30. SEO rank trackers such as AccuRanker, Keyword.com and Semrush reported limits or delays for positions 31 to 100. Mobile search is not affected.",
-      "ml": "ഗൂഗിൾ ഇപ്പോൾ ഡെസ്ക്ടോപ്പിൽ ആദ്യ 30 റിസൾട്ടുകൾക്ക് അപ്പുറം കാണാൻ സൈൻ-ഇൻ ചെയ്യണമെന്ന് ആവശ്യപ്പെടുന്നു. അതിനാൽ AccuRanker, Keyword.com, Semrush പോലുള്ള റാങ്ക് ട്രാക്കിംഗ് ടൂളുകൾക്ക് 31 മുതൽ 100 വരെയുള്ള റാങ്കുകളിൽ പരിമിതികളും താമസവും ഉണ്ടായി. മൊബൈൽ സെർച്ചിനെ ഇത് ബാധിക്കുന്നില്ല.",
-      "why": "If you report rankings to clients, expect gaps beyond position 30 and focus on top-30 keywords.",
-      "links": [
-        {
-          "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/google-search-login-30-results-42783.html"
-        },
-        {
-          "t": "Daily Search Forum Recap",
-          "u": "https://www.seroundtable.com/recap-12-17-2026-42787.html"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-18",
       "cat": "Google Ads",
       "title": "Google expands Smart Bidding Exploration to Shopping campaigns",
       "short": "Smart Bidding Exploration is now available for Google Shopping campaigns.",
@@ -89,6 +55,51 @@
         {
           "t": "Daily Search Forum Recap",
           "u": "https://www.seroundtable.com/recap-12-18-2026-42793.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "cat": "Meta Ads",
+      "title": "Meta announces Muse Video 2 and Muse Image 2 for Facebook and Instagram ad tools",
+      "short": "Meta's new AI models will create 30-second ad videos with sound and ad images inside its tools.",
+      "summary": "On 16 December Meta announced Muse Video 2, which makes clips up to 30 seconds with synchronised sound, and Muse Image 2. Meta says they will be built into Advantage+ creative (images) and Ads Creative Studio (video), but has given no launch date yet.",
+      "ml": "ഡിസംബർ 16-ന് മെറ്റ Muse Video 2, Muse Image 2 എന്നീ AI മോഡലുകൾ പ്രഖ്യാപിച്ചു. Muse Video 2 ശബ്ദത്തോടുകൂടിയ 30 സെക്കൻഡ് വരെയുള്ള വീഡിയോകൾ നിർമ്മിക്കും. ഇവ Advantage+ creative-ലും Ads Creative Studio-യിലും ഉൾപ്പെടുത്തുമെന്ന് മെറ്റ പറയുന്നു, പക്ഷേ തീയതി പ്രഖ്യാപിച്ചിട്ടില്ല.",
+      "why": "Freelancers and small businesses may soon make video and image ads faster and cheaper without a design team.",
+      "links": [
+        {
+          "t": "PPC Land",
+          "u": "https://ppc.land/thirty-seconds-sound-included-metas-new-video-model-heads-for-ad-tools/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "cat": "Google Ads",
+      "title": "Google to launch a standalone Commerce Audiences ad policy on 18 January 2027",
+      "short": "Existing Commerce Audiences rules become a separate policy for Google Ads and DV360 from 18 Jan 2027.",
+      "summary": "Google will turn its current Commerce Audiences requirements into a standalone policy on 18 January 2027. Ads using these audiences must send users to the commerce partner's domains, and eligibility for new advertisers is clarified. It is not available in the EEA, Switzerland or the UK.",
+      "ml": "2027 ജനുവരി 18-ന് ഗൂഗിൾ Commerce Audiences-ന്റെ നിലവിലുള്ള നിബന്ധനകൾ ഒരു പ്രത്യേക പോളിസിയാക്കും. ഈ ഓഡിയൻസുകൾ ഉപയോഗിക്കുന്ന പരസ്യങ്ങൾ ഉപയോക്താക്കളെ കൊമേഴ്സ് പാർട്ണറുടെ ഡൊമെയ്‌നിലേക്ക് അയയ്ക്കണം. EEA, സ്വിറ്റ്സർലൻഡ്, യുകെ എന്നിവിടങ്ങളിൽ ഇത് ലഭ്യമല്ല.",
+      "why": "If you run Google Ads for online sellers, read the new policy before 18 January to avoid disapproved ads.",
+      "links": [
+        {
+          "t": "Search Engine Land",
+          "u": "https://searchengineland.com/google-to-introduce-standalone-commerce-audiences-advertising-policy-504698"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "cat": "Google Search · AI Mode",
+      "title": "Google AI Mode now offers the Gemini Helium model to AI Pro and Ultra subscribers",
+      "short": "Paying Google AI Pro and Ultra users can pick Gemini Helium, Google's newest model, in AI Mode.",
+      "summary": "Google AI Mode in Search now offers Gemini Helium, Google's latest Gemini model, to Google AI Pro and Ultra subscribers. Google says it is faster and cheaper than the earlier Gemini Hydrogen model and is also coming to the Gemini API and the Gemini app.",
+      "ml": "ഗൂഗിൾ AI Mode-ൽ ഗൂഗിളിന്റെ ഏറ്റവും പുതിയ Gemini മോഡലായ Gemini Helium ഇപ്പോൾ Google AI Pro, Ultra വരിക്കാർക്ക് ലഭ്യമാണ്. മുൻ മോഡലായ Gemini Hydrogen-നേക്കാൾ വേഗവും ചെലവ് കുറവുമാണെന്ന് ഗൂഗിൾ പറയുന്നു; Gemini API-യിലും Gemini ആപ്പിലും ഇത് എത്തും.",
+      "why": "AI search keeps getting smarter, so learn how your content appears in AI answers.",
+      "links": [
+        {
+          "t": "Search Engine Roundtable",
+          "u": "https://www.seroundtable.com/google-ai-mode-gemini-helium-42798.html"
         }
       ]
     },
@@ -109,61 +120,35 @@
     },
     {
       "date": "2026-12-18",
-      "cat": "Google Search · Shopping",
-      "title": "Google tests a 'How to style' section in product results",
-      "short": "Some searchers see AI-made styling images inside Google's product detail overlay.",
-      "summary": "Google appears to be testing a new 'How to style' section when you click a product result. It reportedly shows four to five AI-generated styling images with related items you can click. Not everyone sees it, and it could not be reproduced by the reporter.",
-      "ml": "ഒരു ഉൽപ്പന്ന റിസൾട്ടിൽ ക്ലിക്ക് ചെയ്യുമ്പോൾ 'How to style' എന്ന പുതിയ വിഭാഗം ഗൂഗിൾ പരീക്ഷിക്കുന്നതായി തോന്നുന്നു. നാലോ അഞ്ചോ AI നിർമ്മിത സ്റ്റൈലിംഗ് ചിത്രങ്ങളും ബന്ധപ്പെട്ട ഉൽപ്പന്നങ്ങളും ഇതിൽ കാണിക്കുന്നു. എല്ലാവർക്കും ഇത് കാണുന്നില്ല; റിപ്പോർട്ടർക്ക് ഇത് ആവർത്തിച്ച് കാണാനും കഴിഞ്ഞില്ല.",
-      "why": "Online sellers should keep product feeds and images high quality, as Google is changing how products are shown.",
+      "cat": "Google Business Profile · Local SEO",
+      "title": "Restaurants can now show their logo next to 'Order online' links in Google",
+      "short": "Direct order links in local results and Business Profiles can now show a logo instead of a globe icon.",
+      "summary": "Google now shows a restaurant's logo beside direct 'Order online' links in local results and Business Profiles. It appears automatically when the order link uses the profile's website domain and the site has a square favicon.",
+      "ml": "ഗൂഗിൾ ലോക്കൽ റിസൾട്ടുകളിലും ബിസിനസ് പ്രൊഫൈലുകളിലും 'Order online' ലിങ്കിന് അടുത്ത് ഇനി റസ്റ്റോറന്റിന്റെ ലോഗോ കാണിക്കും. ഓർഡർ ലിങ്ക് പ്രൊഫൈലിന്റെ വെബ്സൈറ്റ് ഡൊമെയ്‌നിൽ ആയിരിക്കുകയും സൈറ്റിന് സ്ക്വയർ ഫേവിക്കോൺ ഉണ്ടായിരിക്കുകയും ചെയ്താൽ ഇത് സ്വയം വരും.",
+      "why": "A quick local SEO win for restaurant clients: set a square favicon and use your own domain for ordering links.",
       "links": [
         {
           "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/google-search-products-how-to-style-section-42791.html"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-18",
-      "cat": "Google Search · Industry",
-      "title": "Martin Splitt leaves Google's Search Relations team after 8 years",
-      "short": "The well-known Google Search Relations advocate said he no longer felt at home as the team changed.",
-      "summary": "Martin Splitt, a familiar voice teaching SEO and JavaScript to site owners, has left Google after more than 8 years. He said changes in leadership and in the Search organization meant he no longer felt at home. His own blog post is dated 17 December.",
-      "ml": "SEO-യും JavaScript-ഉം സംബന്ധിച്ച് സൈറ്റ് ഉടമകളെ പഠിപ്പിച്ചിരുന്ന മാർട്ടിൻ സ്പ്ലിറ്റ് 8 വർഷത്തിലധികത്തെ സേവനത്തിനു ശേഷം ഗൂഗിൾ വിട്ടു. നേതൃത്വത്തിലും സെർച്ച് വിഭാഗത്തിലും വന്ന മാറ്റങ്ങൾ കാരണം ഇനി അവിടെ സ്വന്തം ഇടമായി തോന്നുന്നില്ല എന്ന് അദ്ദേഹം പറഞ്ഞു.",
-      "why": "Official Google SEO guidance may change in tone, so follow Google's documentation and trusted SEO sources.",
-      "links": [
-        {
-          "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/martin-splitt-leaves-google-42794.html"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-17",
-      "cat": "Google Search · Legal",
-      "title": "Google drops its lawsuit against scraper SerpApi after court setbacks",
-      "short": "Google voluntarily dismissed the case on 17 December, without prejudice, so it could sue again.",
-      "summary": "Google filed the suit in December 2025, saying SerpApi got around its SearchGuard protection to scrape results. After two court dismissals, Google dropped the case on 17 December. It was dismissed without prejudice, so Google keeps its legal options open.",
-      "ml": "SerpApi ഗൂഗിളിന്റെ SearchGuard സംരക്ഷണം മറികടന്ന് റിസൾട്ടുകൾ സ്ക്രാപ്പ് ചെയ്യുന്നുവെന്ന് ആരോപിച്ച് 2025 ഡിസംബറിൽ ഗൂഗിൾ കേസ് നൽകിയിരുന്നു. രണ്ടു തവണ കോടതി തള്ളിയതിനു ശേഷം ഡിസംബർ 17-ന് ഗൂഗിൾ കേസ് പിൻവലിച്ചു. 'without prejudice' ആയതിനാൽ ഗൂഗിളിന് വീണ്ടും കേസ് നൽകാം.",
-      "why": "Rank-tracking and data tools depend on search data, so tool availability and pricing may change.",
-      "links": [
-        {
-          "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/google-drops-lawsuit-against-serpapi-42792.html"
+          "u": "https://www.seroundtable.com/google-local-order-online-logo-links-42788.html"
         }
       ]
     },
     {
       "date": "2026-12-16",
-      "cat": "Google Analytics · Search Console",
-      "title": "Google Analytics now shows a Generative AI report from Search Console",
-      "short": "A new Generative AI report in Google Analytics uses Search Console data.",
-      "summary": "Google Analytics now includes a Generative AI report powered by Search Console data. It helps site owners see how AI search features relate to their traffic.",
-      "ml": "Search Console ഡാറ്റ ഉപയോഗിച്ചുള്ള ഒരു Generative AI റിപ്പോർട്ട് ഗൂഗിൾ അനലിറ്റിക്സിൽ ലഭ്യമായി. AI സെർച്ച് ഫീച്ചറുകൾ നിങ്ങളുടെ ട്രാഫിക്കുമായി എങ്ങനെ ബന്ധപ്പെടുന്നു എന്ന് മനസ്സിലാക്കാൻ ഇത് സഹായിക്കും.",
-      "why": "A free way to start tracking AI search visibility for your own or a client's website.",
+      "cat": "Google Search · SEO",
+      "title": "Google Search now asks signed-out users to sign in after 30 results",
+      "short": "Results beyond page 3 now need a Google sign-in on desktop, hitting rank-tracking tools.",
+      "summary": "Google now asks signed-out desktop users to sign in to prove they are human before seeing results beyond the top 30. SEO rank trackers such as AccuRanker, Keyword.com and Semrush reported limits or delays for positions 31 to 100. Mobile search is not affected.",
+      "ml": "ഗൂഗിൾ ഇപ്പോൾ ഡെസ്ക്ടോപ്പിൽ ആദ്യ 30 റിസൾട്ടുകൾക്ക് അപ്പുറം കാണാൻ സൈൻ-ഇൻ ചെയ്യണമെന്ന് ആവശ്യപ്പെടുന്നു. അതിനാൽ AccuRanker, Keyword.com, Semrush പോലുള്ള റാങ്ക് ട്രാക്കിംഗ് ടൂളുകൾക്ക് 31 മുതൽ 100 വരെയുള്ള റാങ്കുകളിൽ പരിമിതികളും താമസവും ഉണ്ടായി. മൊബൈൽ സെർച്ചിനെ ഇത് ബാധിക്കുന്നില്ല.",
+      "why": "If you report rankings to clients, expect gaps beyond position 30 and focus on top-30 keywords.",
       "links": [
         {
           "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/google-analytics-search-console-generative-ai-report-live-42777.html"
+          "u": "https://www.seroundtable.com/google-search-login-30-results-42783.html"
+        },
+        {
+          "t": "Daily Search Forum Recap",
+          "u": "https://www.seroundtable.com/recap-12-17-2026-42787.html"
         }
       ]
     }
