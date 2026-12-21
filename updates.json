@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-20T06:40:00+05:30",
+  "updated": "2026-12-21T06:35:00+05:30",
   "items": [
+    {
+      "date": "2026-12-20",
+      "cat": "Google Search · SEO",
+      "title": "Google Cloud post admits far fewer people click through to source sites with AI search",
+      "short": "A Google Cloud blog says AI answers mean far fewer clicks to the source website.",
+      "summary": "A Google Cloud blog post on making sites AI-crawler ready says \"far fewer people click through to see the source\" when AI search features and answer engines are used. It warns that pages bots cannot parse can be left out of AI answers without any ranking penalty. Google had earlier said clicks were stable with AI Overviews.",
+      "ml": "AI സെർച്ച് ഫീച്ചറുകളും AI ഉത്തര എഞ്ചിനുകളും ഉപയോഗിക്കുമ്പോൾ ഉറവിട വെബ്സൈറ്റ് കാണാൻ ക്ലിക്ക് ചെയ്യുന്നവർ വളരെ കുറവാണെന്ന് ഗൂഗിൾ ക്ലൗഡിന്റെ ബ്ലോഗ് പോസ്റ്റ് പറയുന്നു. ബോട്ടുകൾക്ക് വായിക്കാൻ കഴിയാത്ത പേജുകൾ റാങ്കിംഗ് പെനാൽറ്റി ഇല്ലാതെ തന്നെ AI ഉത്തരങ്ങളിൽ നിന്ന് ഒഴിവാക്കപ്പെടാം എന്നും മുന്നറിയിപ്പുണ്ട്. AI ഓവർവ്യൂസിൽ ക്ലിക്കുകൾ സ്ഥിരമാണെന്ന് ഗൂഗിൾ നേരത്തെ പറഞ്ഞിരുന്നു.",
+      "why": "Make your pages easy for bots to read and aim to be cited in AI answers, not only to rank, because clicks are shrinking.",
+      "links": [
+        {
+          "t": "Search Engine Roundtable",
+          "u": "https://www.seroundtable.com/google-far-fewer-people-click-through-to-see-the-source-42804.html"
+        }
+      ]
+    },
     {
       "date": "2026-12-18",
       "cat": "Google Search · SEO",
@@ -59,6 +74,21 @@
       ]
     },
     {
+      "date": "2026-12-16",
+      "cat": "Google Ads",
+      "title": "Google Ads rolls out four AI Max workflow improvements",
+      "short": "New campaign filters, tracking guidance and landing-page links make AI Max campaigns easier to manage.",
+      "summary": "Google Ads added filters to find campaigns using AI Max or text customization, and a banner advising a Final URL suffix instead of a tracking template. Final URL links in the Search terms and Asset reports now open the live landing page. Text guidelines also take effect faster.",
+      "ml": "AI Max അല്ലെങ്കിൽ ടെക്സ്റ്റ് കസ്റ്റമൈസേഷൻ ഉപയോഗിക്കുന്ന ക്യാമ്പെയ്നുകൾ കണ്ടെത്താൻ ഗൂഗിൾ ആഡ്സിൽ ഫിൽട്ടറുകൾ വന്നു. ട്രാക്കിംഗ് ടെംപ്ലേറ്റിന് പകരം Final URL suffix ഉപയോഗിക്കാൻ ഒരു ബാനർ ഉപദേശിക്കുന്നു. Search terms, Asset റിപ്പോർട്ടുകളിലെ Final URL ലിങ്കുകൾ ഇനി ലൈവ് ലാൻഡിംഗ് പേജ് തുറക്കും; ടെക്സ്റ്റ് ഗൈഡ്‌ലൈനുകളും വേഗത്തിൽ പ്രാബല്യത്തിൽ വരും.",
+      "why": "If you manage Google Search campaigns, these small changes save time and help avoid tracking mistakes.",
+      "links": [
+        {
+          "t": "Search Engine Land",
+          "u": "https://searchengineland.com/google-ads-rolls-out-four-ai-max-workflow-improvements-504468"
+        }
+      ]
+    },
+    {
       "date": "2026-12-18",
       "cat": "Meta Ads",
       "title": "Meta announces Muse Video 2 and Muse Image 2 for Facebook and Instagram ad tools",
@@ -89,17 +119,32 @@
       ]
     },
     {
+      "date": "2026-12-16",
+      "cat": "Google Ads",
+      "title": "Google Ads offers credits to advertisers launching their first Demand Gen campaign",
+      "short": "Eligible advertisers can get ad credits for a first Demand Gen campaign; amounts are not stated.",
+      "summary": "Search Engine Land reports Google is offering credits for a first Demand Gen campaign. The account must be directly managed by the advertiser, active for at least 90 days and meet a minimum spend. Credits expire within 60 days; the amount and countries were not stated.",
+      "ml": "ആദ്യ Demand Gen ക്യാമ്പെയ്ൻ തുടങ്ങുന്ന പരസ്യദാതാക്കൾക്ക് ഗൂഗിൾ ക്രെഡിറ്റ് നൽകുന്നതായി Search Engine Land റിപ്പോർട്ട് ചെയ്യുന്നു. അക്കൗണ്ട് പരസ്യദാതാവ് നേരിട്ട് മാനേജ് ചെയ്യുന്നതും കുറഞ്ഞത് 90 ദിവസം സജീവവും ഒരു കുറഞ്ഞ ചെലവ് പരിധി പാലിക്കുന്നതും ആയിരിക്കണം. ക്രെഡിറ്റ് 60 ദിവസത്തിനുള്ളിൽ കാലഹരണപ്പെടും; തുകയും രാജ്യങ്ങളും വ്യക്തമാക്കിയിട്ടില്ല.",
+      "why": "Check your Google Ads account for the offer before trying Demand Gen, but confirm eligibility in India first.",
+      "links": [
+        {
+          "t": "Search Engine Land",
+          "u": "https://searchengineland.com/google-ads-offers-credits-to-advertisers-launching-their-first-demand-gen-campaign-504486"
+        }
+      ]
+    },
+    {
       "date": "2026-12-18",
-      "cat": "Google Search · AI Mode",
-      "title": "Google AI Mode now offers the Gemini Helium model to AI Pro and Ultra subscribers",
-      "short": "Paying Google AI Pro and Ultra users can pick Gemini Helium, Google's newest model, in AI Mode.",
-      "summary": "Google AI Mode in Search now offers Gemini Helium, Google's latest Gemini model, to Google AI Pro and Ultra subscribers. Google says it is faster and cheaper than the earlier Gemini Hydrogen model and is also coming to the Gemini API and the Gemini app.",
-      "ml": "ഗൂഗിൾ AI Mode-ൽ ഗൂഗിളിന്റെ ഏറ്റവും പുതിയ Gemini മോഡലായ Gemini Helium ഇപ്പോൾ Google AI Pro, Ultra വരിക്കാർക്ക് ലഭ്യമാണ്. മുൻ മോഡലായ Gemini Hydrogen-നേക്കാൾ വേഗവും ചെലവ് കുറവുമാണെന്ന് ഗൂഗിൾ പറയുന്നു; Gemini API-യിലും Gemini ആപ്പിലും ഇത് എത്തും.",
-      "why": "AI search keeps getting smarter, so learn how your content appears in AI answers.",
+      "cat": "SEO",
+      "title": "Google Search Relations' Martin Splitt leaves Google after 8 years",
+      "short": "Martin Splitt, a familiar Google voice for SEOs, says he is leaving after 8 years.",
+      "summary": "Martin Splitt of Google's Search Relations team announced on LinkedIn and his blog that he is leaving after eight years. He said Google's leadership and Search organization have changed, bringing an attitude he no longer feels at home in.",
+      "ml": "ഗൂഗിളിന്റെ സെർച്ച് റിലേഷൻസ് ടീമിലെ മാർട്ടിൻ സ്പ്ലിറ്റ് എട്ട് വർഷത്തിനു ശേഷം ഗൂഗിൾ വിടുന്നതായി LinkedIn-ലും ബ്ലോഗിലും അറിയിച്ചു. ഗൂഗിളിലെ നേതൃത്വവും സെർച്ച് വിഭാഗവും മാറിയെന്നും ആ മനോഭാവത്തിൽ തനിക്ക് സുഖം തോന്നുന്നില്ലെന്നും അദ്ദേഹം പറഞ്ഞു.",
+      "why": "He explained Google Search to the SEO community, so expect less direct guidance from Google's side.",
       "links": [
         {
           "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/google-ai-mode-gemini-helium-42798.html"
+          "u": "https://www.seroundtable.com/martin-splitt-leaves-google-42794.html"
         }
       ]
     },
@@ -115,40 +160,6 @@
         {
           "t": "PPC Land",
           "u": "https://ppc.land/meta-says-cyber-5-purchases-cost-advertisers-13-less-than-in-october/"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-18",
-      "cat": "Google Business Profile · Local SEO",
-      "title": "Restaurants can now show their logo next to 'Order online' links in Google",
-      "short": "Direct order links in local results and Business Profiles can now show a logo instead of a globe icon.",
-      "summary": "Google now shows a restaurant's logo beside direct 'Order online' links in local results and Business Profiles. It appears automatically when the order link uses the profile's website domain and the site has a square favicon.",
-      "ml": "ഗൂഗിൾ ലോക്കൽ റിസൾട്ടുകളിലും ബിസിനസ് പ്രൊഫൈലുകളിലും 'Order online' ലിങ്കിന് അടുത്ത് ഇനി റസ്റ്റോറന്റിന്റെ ലോഗോ കാണിക്കും. ഓർഡർ ലിങ്ക് പ്രൊഫൈലിന്റെ വെബ്സൈറ്റ് ഡൊമെയ്‌നിൽ ആയിരിക്കുകയും സൈറ്റിന് സ്ക്വയർ ഫേവിക്കോൺ ഉണ്ടായിരിക്കുകയും ചെയ്താൽ ഇത് സ്വയം വരും.",
-      "why": "A quick local SEO win for restaurant clients: set a square favicon and use your own domain for ordering links.",
-      "links": [
-        {
-          "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/google-local-order-online-logo-links-42788.html"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-16",
-      "cat": "Google Search · SEO",
-      "title": "Google Search now asks signed-out users to sign in after 30 results",
-      "short": "Results beyond page 3 now need a Google sign-in on desktop, hitting rank-tracking tools.",
-      "summary": "Google now asks signed-out desktop users to sign in to prove they are human before seeing results beyond the top 30. SEO rank trackers such as AccuRanker, Keyword.com and Semrush reported limits or delays for positions 31 to 100. Mobile search is not affected.",
-      "ml": "ഗൂഗിൾ ഇപ്പോൾ ഡെസ്ക്ടോപ്പിൽ ആദ്യ 30 റിസൾട്ടുകൾക്ക് അപ്പുറം കാണാൻ സൈൻ-ഇൻ ചെയ്യണമെന്ന് ആവശ്യപ്പെടുന്നു. അതിനാൽ AccuRanker, Keyword.com, Semrush പോലുള്ള റാങ്ക് ട്രാക്കിംഗ് ടൂളുകൾക്ക് 31 മുതൽ 100 വരെയുള്ള റാങ്കുകളിൽ പരിമിതികളും താമസവും ഉണ്ടായി. മൊബൈൽ സെർച്ചിനെ ഇത് ബാധിക്കുന്നില്ല.",
-      "why": "If you report rankings to clients, expect gaps beyond position 30 and focus on top-30 keywords.",
-      "links": [
-        {
-          "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/google-search-login-30-results-42783.html"
-        },
-        {
-          "t": "Daily Search Forum Recap",
-          "u": "https://www.seroundtable.com/recap-12-17-2026-42787.html"
         }
       ]
     }
