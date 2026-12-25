@@ -1,6 +1,100 @@
 {
-  "updated": "2026-12-24T06:35:00+05:30",
+  "updated": "2026-12-25T06:45:00+05:30",
   "items": [
+    {
+      "date": "2026-12-24",
+      "cat": "Google Ads",
+      "title": "Google tests AI-written summaries above ads inside AI Overviews",
+      "short": "Ads in AI Overviews may soon show an intro line and bullet points written by AI.",
+      "summary": "Google is testing more detailed ad descriptions in AI Overviews. An AI-written intro line and bullet-point summary appears above the ads shown below it. It may be part of the 'Intentional Discovery' ads test reported earlier this week.",
+      "ml": "AI ഓവർവ്യൂസിനുള്ളിലെ പരസ്യങ്ങൾക്ക് കൂടുതൽ വിശദമായ വിവരണം നൽകുന്ന ഒരു പരീക്ഷണം ഗൂഗിൾ നടത്തുന്നു. പരസ്യങ്ങൾക്ക് മുകളിൽ AI എഴുതിയ ഒരു ആമുഖ വരിയും ബുള്ളറ്റ് പോയിന്റ് സംഗ്രഹവും കാണിക്കും. ഈ ആഴ്ച നേരത്തെ റിപ്പോർട്ട് ചെയ്ത 'Intentional Discovery' പരസ്യ പരീക്ഷണത്തിന്റെ ഭാഗമായിരിക്കാം ഇത്.",
+      "why": "Ad text and landing pages may need to be clear enough for AI to summarise well, so small advertisers should keep their offers simple and specific.",
+      "links": [
+        {
+          "t": "Search Engine Roundtable",
+          "u": "https://www.seroundtable.com/google-ai-overviews-detailed-ad-descriptions-42843.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "cat": "SEO",
+      "title": "OpenAI explains how ChatGPT search ranks results and uses Memory",
+      "short": "ChatGPT search ranks by relevance, recency and intent, and Memory can change what it shows.",
+      "summary": "OpenAI published a document saying ChatGPT search ranks web results by relevance, recency and intent. It also says Memory, built from past chats and saved preferences, can shape what ChatGPT searches for and how it presents answers. Users can switch Memory on or off in Settings.",
+      "ml": "ChatGPT സെർച്ച് വെബ് ഫലങ്ങളെ പ്രസക്തി, പുതുമ, ഉദ്ദേശ്യം (intent) എന്നിവ നോക്കിയാണ് റാങ്ക് ചെയ്യുന്നതെന്ന് OpenAI ഒരു രേഖയിൽ പറയുന്നു. പഴയ ചാറ്റുകളും സേവ് ചെയ്ത മുൻഗണനകളും അടങ്ങുന്ന Memory എന്തു തിരയണം, ഉത്തരം എങ്ങനെ കാണിക്കണം എന്നതിനെ സ്വാധീനിക്കാം. Settings-ൽ Memory ഓണോ ഓഫോ ആക്കാം.",
+      "why": "Students and freelancers doing SEO now need content that is relevant, fresh and matches search intent for AI search tools too, not only Google.",
+      "links": [
+        {
+          "t": "Search Engine Roundtable",
+          "u": "https://www.seroundtable.com/openai-chatgpt-search-ranks-web-results-42844.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "cat": "Google Ads",
+      "title": "Google Merchant Center will auto-upscale low-resolution product images from Jan 14",
+      "short": "Auto image fixes start Jan 14, 2027, and the 500x500 pixel minimum is enforced Jan 31.",
+      "summary": "Google's automatic image improvements can remove promotional overlays and upscale low-resolution product images, and a fixed image goes live only after it passes quality checks. Automatic upscaling turns on January 14, 2027 for notified accounts that do not opt out. The 500 x 500 pixel minimum is enforced from January 31, 2027.",
+      "ml": "പ്രൊമോഷണൽ ഓവർലേകൾ നീക്കം ചെയ്യാനും റെസല്യൂഷൻ കുറഞ്ഞ ഉൽപ്പന്ന ചിത്രങ്ങൾ വലുതാക്കാനും ഗൂഗിളിന്റെ ഓട്ടോമാറ്റിക് ഇമേജ് മെച്ചപ്പെടുത്തലിന് കഴിയും. ക്വാളിറ്റി പരിശോധന പാസായ ശേഷമേ പുതിയ ചിത്രം ലൈവ് ആകൂ. അറിയിപ്പ് ലഭിച്ച അക്കൗണ്ടുകളിൽ ഓപ്റ്റ് ഔട്ട് ചെയ്തില്ലെങ്കിൽ 2027 ജനുവരി 14 മുതൽ ഇത് ഓണാകും. 500 x 500 പിക്സൽ കുറഞ്ഞ വലുപ്പം 2027 ജനുവരി 31 മുതൽ നിർബന്ധമാണ്.",
+      "why": "Online shop owners running Shopping ads should check their product image sizes before January 31 to avoid disapprovals.",
+      "links": [
+        {
+          "t": "Search Engine Roundtable",
+          "u": "https://www.seroundtable.com/google-merchant-center-image-update-faq-42838.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "cat": "Google Ads",
+      "title": "Google Ads web console now has dark mode",
+      "short": "You can switch Google Ads to dark mode from the Appearance settings.",
+      "summary": "The Google Ads web interface now offers dark mode in its Appearance settings. The mobile app already had it since 2020. It is a small comfort change for people who work in Google Ads for long hours.",
+      "ml": "Google Ads വെബ് ഇന്റർഫേസിൽ ഇപ്പോൾ Appearance സെറ്റിംഗ്സിൽ ഡാർക്ക് മോഡ് ലഭ്യമാണ്. മൊബൈൽ ആപ്പിൽ 2020 മുതൽ ഇത് ഉണ്ടായിരുന്നു. ദീർഘനേരം Google Ads-ൽ ജോലി ചെയ്യുന്നവർക്ക് ഇത് ഒരു ചെറിയ സൗകര്യമാണ്.",
+      "why": "A small quality-of-life update for freelancers and students who spend hours managing ad accounts.",
+      "links": [
+        {
+          "t": "Search Engine Roundtable",
+          "u": "https://www.seroundtable.com/google-ads-dark-mode-42845.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "cat": "Google Search",
+      "title": "Google Business Profile adds 'Faster' phone and email verification",
+      "short": "Some verification options now carry a 'Faster' label that should speed up approval.",
+      "summary": "Google added 'Faster' labels to some phone number and email verification options in Business Profiles. Choosing one should speed up verification. Google may use phone numbers or emails from a trusted source to help.",
+      "ml": "ബിസിനസ് പ്രൊഫൈലുകളിലെ ചില ഫോൺ നമ്പർ, ഇമെയിൽ വെരിഫിക്കേഷൻ ഓപ്ഷനുകളിൽ ഗൂഗിൾ 'Faster' ലേബൽ ചേർത്തു. ഇത് തിരഞ്ഞെടുത്താൽ വെരിഫിക്കേഷൻ വേഗത്തിലാകും. വിശ്വസനീയമായ ഉറവിടത്തിൽ നിന്നുള്ള ഫോൺ നമ്പറോ ഇമെയിലോ ഗൂഗിൾ ഇതിനായി ഉപയോഗിച്ചേക്കാം.",
+      "why": "Local business owners and freelancers setting up Google Business Profiles for clients can get listings live sooner.",
+      "links": [
+        {
+          "t": "Search Engine Roundtable",
+          "u": "https://www.seroundtable.com/google-business-profile-faster-phone-email-verification-42839.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "cat": "Instagram · Facebook",
+      "title": "Meta adds teen limits on Instagram and Facebook, more coming in February",
+      "short": "Teens get break reminders now; a default 2-hour daily limit and hidden likes follow in February.",
+      "summary": "Meta announced new teen standards for Instagram and Facebook. Teens in the US now get break reminders, and parents can require a chronological feed. In February Meta plans a default two-hour daily limit, Night Mode, School Mode, hidden like counts and limits on cosmetic-surgery-style filters.",
+      "ml": "ഇൻസ്റ്റാഗ്രാമിനും ഫേസ്ബുക്കിനും പുതിയ ടീൻ സുരക്ഷാ മാനദണ്ഡങ്ങൾ മെറ്റ പ്രഖ്യാപിച്ചു. യുഎസിലെ ടീനേജർമാർക്ക് ഇപ്പോൾ ബ്രേക്ക് ഓർമ്മപ്പെടുത്തലുകൾ ലഭിക്കും, മാതാപിതാക്കൾക്ക് ക്രോണോളജിക്കൽ ഫീഡ് നിർബന്ധമാക്കാം. ഫെബ്രുവരിയിൽ രണ്ട് മണിക്കൂർ ഡിഫോൾട്ട് ദിവസ പരിധി, നൈറ്റ് മോഡ്, സ്കൂൾ മോഡ്, ലൈക്ക് കൗണ്ട് മറയ്ക്കൽ, കോസ്മെറ്റിക് സർജറി ഫിൽട്ടറുകളുടെ നിയന്ത്രണം എന്നിവ വരും.",
+      "why": "If your audience or ad targeting includes teens, expect less screen time and reach, so plan content and campaigns accordingly.",
+      "links": [
+        {
+          "t": "Meta Newsroom",
+          "u": "https://about.fb.com/news/2026/12/introducing-strongest-standard-teens-instagram-and-facebook/"
+        },
+        {
+          "t": "PetaPixel",
+          "u": "https://petapixel.com/2026/12/23/meta-rolls-out-new-teen-safety-measures-including-restrictions-on-beauty-filters-and-likes/"
+        }
+      ]
+    },
     {
       "date": "2026-12-23",
       "cat": "Google Search · SEO",
@@ -47,40 +141,6 @@
       ]
     },
     {
-      "date": "2026-12-20",
-      "cat": "Meta Ads",
-      "title": "Meta launches 'Interests' for Muse; ads won't use it before March 31, 2027",
-      "short": "Muse can share an interest summary with Instagram and Facebook, with ad use not before March 31.",
-      "summary": "Meta added an optional Interests connector that lets its Muse agent share a summary of users' interests and shopping preferences with Instagram and Facebook. It is on by default for new Muse users with other profiles, and users can edit or disconnect it. Meta says ads will not be personalized with it any earlier than March 31, 2027.",
-      "ml": "മ്യൂസ് ഏജന്റിന് ഉപയോക്താവിന്റെ താൽപ്പര്യങ്ങളുടെയും ഷോപ്പിംഗ് ഇഷ്ടങ്ങളുടെയും സംഗ്രഹം ഇൻസ്റ്റാഗ്രാമിലും ഫേസ്ബുക്കിലും പങ്കിടാൻ അനുവദിക്കുന്ന 'ഇന്ററസ്റ്റ്സ്' കണക്ടർ മെറ്റ കൊണ്ടുവന്നു. മറ്റ് പ്രൊഫൈലുകളുള്ള പുതിയ മ്യൂസ് ഉപയോക്താക്കൾക്ക് ഇത് ഡിഫോൾട്ടായി ഓണാണ്; എഡിറ്റ് ചെയ്യാനോ വിച്ഛേദിക്കാനോ കഴിയും. 2027 മാർച്ച് 31-ന് മുമ്പ് ഇത് പരസ്യ പേഴ്സണലൈസേഷന് ഉപയോഗിക്കില്ലെന്ന് മെറ്റ പറയുന്നു.",
-      "why": "It signals Meta will use AI chat signals for ad targeting later, so watch your audience and privacy messaging.",
-      "links": [
-        {
-          "t": "PPC Land",
-          "u": "https://ppc.land/muse-chat-summaries-head-to-instagram-with-ads-no-earlier-than-march-31/"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-23",
-      "cat": "Google Ads",
-      "title": "Google explains how to remove AI-generated assets from Google Ads",
-      "short": "A new help page shows how to remove AI-generated assets using the Associations report.",
-      "summary": "Google Ads published a help document explaining how advertisers can remove AI-generated assets from their campaigns. The steps use the Associations report. This gives advertisers more control over what automated tools add to their ads.",
-      "ml": "AI നിർമ്മിത അസറ്റുകൾ കാമ്പെയ്നുകളിൽ നിന്ന് എങ്ങനെ നീക്കം ചെയ്യാമെന്ന് വിശദീകരിക്കുന്ന പുതിയ ഹെൽപ്പ് ഡോക്യുമെന്റ് ഗൂഗിൾ ആഡ്സ് പ്രസിദ്ധീകരിച്ചു. അസോസിയേഷൻസ് റിപ്പോർട്ട് വഴിയാണ് ഇത് ചെയ്യുന്നത്. ഓട്ടോമേറ്റഡ് ടൂളുകൾ ചേർക്കുന്നവയിൽ പരസ്യദാതാവിന് കൂടുതൽ നിയന്ത്രണം ലഭിക്കും.",
-      "why": "You can keep off-brand AI text or images out of your clients' ads.",
-      "links": [
-        {
-          "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/google-ads-removing-ai-generated-assets-42811.html"
-        },
-        {
-          "t": "SER Daily Recap",
-          "u": "https://www.seroundtable.com/recap-12-23-2026-42841.html"
-        }
-      ]
-    },
-    {
       "date": "2026-12-18",
       "cat": "Google Search · SEO",
       "title": "Google December core update finished after 16 days; January 2027 update announced",
@@ -100,66 +160,6 @@
         {
           "t": "Search Engine Roundtable",
           "u": "https://www.seroundtable.com/google-preannounces-january-2027-core-update-42786.html"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-22",
-      "cat": "Google Ads",
-      "title": "Google is testing new ad formats inside AI Overviews and AI Mode",
-      "short": "Per a WSJ report, Google is testing ads placed inside AI answers to lift falling click-through rates.",
-      "summary": "The Wall Street Journal reports that Google is testing new ways to show ads inside AI Overviews and AI Mode, including text formats, product carousels and a conversational Sponsored section powered by Gemini. Advertisers still cannot buy ads directly in these places and only see blended search ad results. Google also plans to test crediting ads for later purchases and to let advertisers compare AI search ads with standard search.",
-      "ml": "AI ഓവർവ്യൂസിലും AI മോഡിലും പരസ്യങ്ങൾ കാണിക്കാനുള്ള പുതിയ രീതികൾ ഗൂഗിൾ പരീക്ഷിക്കുന്നതായി വാൾ സ്ട്രീറ്റ് ജേണൽ റിപ്പോർട്ട് ചെയ്യുന്നു. ടെക്സ്റ്റ് ഫോർമാറ്റുകൾ, പ്രൊഡക്റ്റ് കറൗസലുകൾ, ജെമിനി ഉപയോഗിക്കുന്ന സംഭാഷണ രൂപത്തിലുള്ള 'സ്പോൺസേർഡ്' ഭാഗം എന്നിവ ഇതിൽ ഉൾപ്പെടുന്നു. പരസ്യദാതാക്കൾക്ക് ഇവിടെ നേരിട്ട് പരസ്യം വാങ്ങാൻ ഇപ്പോഴും കഴിയില്ല; സാധാരണ സെർച്ച് പരസ്യങ്ങളുടെ മിശ്രിത റിപ്പോർട്ട് മാത്രമേ ലഭിക്കൂ.",
-      "why": "AI answers are where search ads are heading, so freelancers and small businesses should expect new ad placements and reporting changes.",
-      "links": [
-        {
-          "t": "Search Engine Roundtable",
-          "u": "https://seroundtable.com/google-new-ad-formats-in-ai-search-42818.html"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-22",
-      "cat": "Google Search Console",
-      "title": "Google appears to have an unannounced Search Console MCP server",
-      "short": "SEOs found a Search Console MCP server that lets AI agents read clicks, impressions and AI data.",
-      "summary": "SEOs found that Google seems to have a Search Console MCP server at searchconsole.googleapis.com/mcp, which Google has not announced. Testers say it returns clicks, impressions, CTR and position, with AI Overviews and AI Mode data by day and page, but URL inspection and sitemaps are missing. It lets AI agents read Search Console data after a short OAuth setup.",
-      "ml": "സെർച്ച് കൺസോളിനായി searchconsole.googleapis.com/mcp എന്ന MCP സെർവർ ഗൂഗിളിനുണ്ടെന്ന് SEO വിദഗ്ധർ കണ്ടെത്തി; ഗൂഗിൾ ഇതുവരെ ഇത് പ്രഖ്യാപിച്ചിട്ടില്ല. ക്ലിക്ക്, ഇംപ്രഷൻ, CTR, പൊസിഷൻ എന്നിവയും ദിവസം/പേജ് അടിസ്ഥാനത്തിൽ AI ഓവർവ്യൂസ്, AI മോഡ് ഡാറ്റയും ഇത് നൽകുന്നു; URL ഇൻസ്പെക്ഷനും സൈറ്റ്മാപ്പുകളും ഇല്ല. ചെറിയ OAuth സെറ്റപ്പിലൂടെ AI ഏജന്റുകൾക്ക് ഡാറ്റ വായിക്കാം.",
-      "why": "Freelancers can soon let AI assistants pull Search Console reports for clients, saving reporting time.",
-      "links": [
-        {
-          "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/google-search-console-mcp-42834.html"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-22",
-      "cat": "Google Ads",
-      "title": "Google Ads adds 'new branded searches' metric for YouTube and Demand Gen",
-      "short": "A new column counts branded searches from people who had not searched your brand in 53 days.",
-      "summary": "Google Ads added a 'New branded searches' column for YouTube and Demand Gen campaigns, currently only for allowlisted advertisers. It counts branded searches from users who had not searched for the brand in the previous 53 days, and a separate metric counts all branded searches. It does not prove the searches would not have happened without the ads.",
-      "ml": "YouTube, Demand Gen കാമ്പയിനുകൾക്കായി 'New branded searches' എന്ന പുതിയ കോളം ഗൂഗിൾ ആഡ്സ് ചേർത്തു; ഇപ്പോൾ അനുവദിച്ച പരസ്യദാതാക്കൾക്ക് മാത്രം. കഴിഞ്ഞ 53 ദിവസത്തിനുള്ളിൽ ബ്രാൻഡ് സെർച്ച് ചെയ്യാത്തവരുടെ ബ്രാൻഡഡ് സെർച്ചുകളാണ് ഇത് എണ്ണുന്നത്. പരസ്യമില്ലെങ്കിൽ ഈ സെർച്ചുകൾ നടക്കില്ലായിരുന്നു എന്ന് ഇത് തെളിയിക്കുന്നില്ല.",
-      "why": "It helps small businesses see if video ads make new people search for their brand name.",
-      "links": [
-        {
-          "t": "Search Engine Land",
-          "u": "https://searchengineland.com/google-ads-adds-new-branded-searches-metric-for-youtube-and-demand-gen-504879"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-22",
-      "cat": "Google Search · SEO",
-      "title": "Sites report huge Google traffic losses after November, December core and spam updates",
-      "short": "SEOs share sites that lost most Google traffic after the Nov core, Dec spam and Dec core updates.",
-      "summary": "Search Engine Roundtable collected examples from X of sites that lost most of their Google traffic after the November core update (10-24 Nov), December spam update (8-9 Dec) and December core update (2-18 Dec). SEO experts point to mass AI-generated content, thin or off-topic pages and unnatural links as likely reasons. One view says Google is shifting away from free informational traffic.",
-      "ml": "നവംബർ കോർ അപ്ഡേറ്റ് (നവം. 10-24), ഡിസംബർ സ്പാം അപ്ഡേറ്റ് (ഡിസം. 8-9), ഡിസംബർ കോർ അപ്ഡേറ്റ് (ഡിസം. 2-18) എന്നിവയ്ക്കു ശേഷം ഗൂഗിൾ ട്രാഫിക്കിന്റെ ഭൂരിഭാഗവും നഷ്ടപ്പെട്ട സൈറ്റുകളുടെ ഉദാഹരണങ്ങൾ സെർച്ച് എഞ്ചിൻ റൗണ്ട്ടേബിൾ ശേഖരിച്ചു. വൻതോതിലുള്ള AI എഴുത്ത് ഉള്ളടക്കം, മൂല്യം കുറഞ്ഞ പേജുകൾ, അസ്വാഭാവിക ലിങ്കുകൾ എന്നിവയാണ് കാരണങ്ങളായി SEO വിദഗ്ധർ ചൂണ്ടിക്കാട്ടുന്നത്.",
-      "why": "Students and site owners should avoid publishing hundreds of thin AI-written pages and focus on genuinely useful content.",
-      "links": [
-        {
-          "t": "Search Engine Roundtable",
-          "u": "https://seroundtable.com/google-search-holiday-update-hits-42813.html"
         }
       ]
     }
