@@ -1,112 +1,45 @@
 {
-  "updated": "2026-12-25T06:45:00+05:30",
+  "updated": "2026-12-26T06:35:00+05:30",
   "items": [
     {
       "date": "2026-12-24",
       "cat": "Google Ads",
-      "title": "Google tests AI-written summaries above ads inside AI Overviews",
-      "short": "Ads in AI Overviews may soon show an intro line and bullet points written by AI.",
-      "summary": "Google is testing more detailed ad descriptions in AI Overviews. An AI-written intro line and bullet-point summary appears above the ads shown below it. It may be part of the 'Intentional Discovery' ads test reported earlier this week.",
-      "ml": "AI ഓവർവ്യൂസിനുള്ളിലെ പരസ്യങ്ങൾക്ക് കൂടുതൽ വിശദമായ വിവരണം നൽകുന്ന ഒരു പരീക്ഷണം ഗൂഗിൾ നടത്തുന്നു. പരസ്യങ്ങൾക്ക് മുകളിൽ AI എഴുതിയ ഒരു ആമുഖ വരിയും ബുള്ളറ്റ് പോയിന്റ് സംഗ്രഹവും കാണിക്കും. ഈ ആഴ്ച നേരത്തെ റിപ്പോർട്ട് ചെയ്ത 'Intentional Discovery' പരസ്യ പരീക്ഷണത്തിന്റെ ഭാഗമായിരിക്കാം ഇത്.",
-      "why": "Ad text and landing pages may need to be clear enough for AI to summarise well, so small advertisers should keep their offers simple and specific.",
+      "title": "Google tests new AI ad formats and detailed ad summaries in AI Overviews",
+      "short": "Google is trying new ad types inside AI answers to win back falling click-through rates.",
+      "summary": "The Wall Street Journal reports Google is testing new ad formats in AI Overviews and AI Mode, including an 'Intentional Discovery' sponsored section with a Gemini-written reason why a product fits. Ads in AI Overviews are also showing longer descriptions. Advertisers cannot buy these placements directly yet and get little detailed data.",
+      "ml": "AI ഓവർവ്യൂസിലും AI മോഡിലും പുതിയ പരസ്യ ഫോർമാറ്റുകൾ ഗൂഗിൾ പരീക്ഷിക്കുന്നതായി വാൾ സ്ട്രീറ്റ് ജേണൽ റിപ്പോർട്ട് ചെയ്യുന്നു. ഒരു ഉൽപ്പന്നം എന്തുകൊണ്ട് യോജിക്കുന്നു എന്ന് ജെമിനി എഴുതിയ വിശദീകരണമുള്ള 'Intentional Discovery' എന്ന സ്പോൺസേഡ് വിഭാഗവും ഇതിലുണ്ട്. AI ഓവർവ്യൂസിലെ പരസ്യങ്ങളിൽ ദൈർഘ്യമേറിയ വിവരണങ്ങളും കാണുന്നു. ഈ സ്ഥാനങ്ങൾ ഇപ്പോൾ നേരിട്ട് വാങ്ങാൻ കഴിയില്ല, വിശദമായ ഡാറ്റയും കുറവാണ്.",
+      "why": "Clear, specific ad copy and landing pages will matter more as AI starts summarising offers, so small advertisers should keep their offers simple.",
       "links": [
         {
-          "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/google-ai-overviews-detailed-ad-descriptions-42843.html"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-24",
-      "cat": "SEO",
-      "title": "OpenAI explains how ChatGPT search ranks results and uses Memory",
-      "short": "ChatGPT search ranks by relevance, recency and intent, and Memory can change what it shows.",
-      "summary": "OpenAI published a document saying ChatGPT search ranks web results by relevance, recency and intent. It also says Memory, built from past chats and saved preferences, can shape what ChatGPT searches for and how it presents answers. Users can switch Memory on or off in Settings.",
-      "ml": "ChatGPT സെർച്ച് വെബ് ഫലങ്ങളെ പ്രസക്തി, പുതുമ, ഉദ്ദേശ്യം (intent) എന്നിവ നോക്കിയാണ് റാങ്ക് ചെയ്യുന്നതെന്ന് OpenAI ഒരു രേഖയിൽ പറയുന്നു. പഴയ ചാറ്റുകളും സേവ് ചെയ്ത മുൻഗണനകളും അടങ്ങുന്ന Memory എന്തു തിരയണം, ഉത്തരം എങ്ങനെ കാണിക്കണം എന്നതിനെ സ്വാധീനിക്കാം. Settings-ൽ Memory ഓണോ ഓഫോ ആക്കാം.",
-      "why": "Students and freelancers doing SEO now need content that is relevant, fresh and matches search intent for AI search tools too, not only Google.",
-      "links": [
-        {
-          "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/openai-chatgpt-search-ranks-web-results-42844.html"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-24",
-      "cat": "Google Ads",
-      "title": "Google Merchant Center will auto-upscale low-resolution product images from Jan 14",
-      "short": "Auto image fixes start Jan 14, 2027, and the 500x500 pixel minimum is enforced Jan 31.",
-      "summary": "Google's automatic image improvements can remove promotional overlays and upscale low-resolution product images, and a fixed image goes live only after it passes quality checks. Automatic upscaling turns on January 14, 2027 for notified accounts that do not opt out. The 500 x 500 pixel minimum is enforced from January 31, 2027.",
-      "ml": "പ്രൊമോഷണൽ ഓവർലേകൾ നീക്കം ചെയ്യാനും റെസല്യൂഷൻ കുറഞ്ഞ ഉൽപ്പന്ന ചിത്രങ്ങൾ വലുതാക്കാനും ഗൂഗിളിന്റെ ഓട്ടോമാറ്റിക് ഇമേജ് മെച്ചപ്പെടുത്തലിന് കഴിയും. ക്വാളിറ്റി പരിശോധന പാസായ ശേഷമേ പുതിയ ചിത്രം ലൈവ് ആകൂ. അറിയിപ്പ് ലഭിച്ച അക്കൗണ്ടുകളിൽ ഓപ്റ്റ് ഔട്ട് ചെയ്തില്ലെങ്കിൽ 2027 ജനുവരി 14 മുതൽ ഇത് ഓണാകും. 500 x 500 പിക്സൽ കുറഞ്ഞ വലുപ്പം 2027 ജനുവരി 31 മുതൽ നിർബന്ധമാണ്.",
-      "why": "Online shop owners running Shopping ads should check their product image sizes before January 31 to avoid disapprovals.",
-      "links": [
-        {
-          "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/google-merchant-center-image-update-faq-42838.html"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-24",
-      "cat": "Google Ads",
-      "title": "Google Ads web console now has dark mode",
-      "short": "You can switch Google Ads to dark mode from the Appearance settings.",
-      "summary": "The Google Ads web interface now offers dark mode in its Appearance settings. The mobile app already had it since 2020. It is a small comfort change for people who work in Google Ads for long hours.",
-      "ml": "Google Ads വെബ് ഇന്റർഫേസിൽ ഇപ്പോൾ Appearance സെറ്റിംഗ്സിൽ ഡാർക്ക് മോഡ് ലഭ്യമാണ്. മൊബൈൽ ആപ്പിൽ 2020 മുതൽ ഇത് ഉണ്ടായിരുന്നു. ദീർഘനേരം Google Ads-ൽ ജോലി ചെയ്യുന്നവർക്ക് ഇത് ഒരു ചെറിയ സൗകര്യമാണ്.",
-      "why": "A small quality-of-life update for freelancers and students who spend hours managing ad accounts.",
-      "links": [
-        {
-          "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/google-ads-dark-mode-42845.html"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-24",
-      "cat": "Google Search",
-      "title": "Google Business Profile adds 'Faster' phone and email verification",
-      "short": "Some verification options now carry a 'Faster' label that should speed up approval.",
-      "summary": "Google added 'Faster' labels to some phone number and email verification options in Business Profiles. Choosing one should speed up verification. Google may use phone numbers or emails from a trusted source to help.",
-      "ml": "ബിസിനസ് പ്രൊഫൈലുകളിലെ ചില ഫോൺ നമ്പർ, ഇമെയിൽ വെരിഫിക്കേഷൻ ഓപ്ഷനുകളിൽ ഗൂഗിൾ 'Faster' ലേബൽ ചേർത്തു. ഇത് തിരഞ്ഞെടുത്താൽ വെരിഫിക്കേഷൻ വേഗത്തിലാകും. വിശ്വസനീയമായ ഉറവിടത്തിൽ നിന്നുള്ള ഫോൺ നമ്പറോ ഇമെയിലോ ഗൂഗിൾ ഇതിനായി ഉപയോഗിച്ചേക്കാം.",
-      "why": "Local business owners and freelancers setting up Google Business Profiles for clients can get listings live sooner.",
-      "links": [
-        {
-          "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/google-business-profile-faster-phone-email-verification-42839.html"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-16",
-      "cat": "Instagram · Facebook",
-      "title": "Meta adds teen limits on Instagram and Facebook, more coming in February",
-      "short": "Teens get break reminders now; a default 2-hour daily limit and hidden likes follow in February.",
-      "summary": "Meta announced new teen standards for Instagram and Facebook. Teens in the US now get break reminders, and parents can require a chronological feed. In February Meta plans a default two-hour daily limit, Night Mode, School Mode, hidden like counts and limits on cosmetic-surgery-style filters.",
-      "ml": "ഇൻസ്റ്റാഗ്രാമിനും ഫേസ്ബുക്കിനും പുതിയ ടീൻ സുരക്ഷാ മാനദണ്ഡങ്ങൾ മെറ്റ പ്രഖ്യാപിച്ചു. യുഎസിലെ ടീനേജർമാർക്ക് ഇപ്പോൾ ബ്രേക്ക് ഓർമ്മപ്പെടുത്തലുകൾ ലഭിക്കും, മാതാപിതാക്കൾക്ക് ക്രോണോളജിക്കൽ ഫീഡ് നിർബന്ധമാക്കാം. ഫെബ്രുവരിയിൽ രണ്ട് മണിക്കൂർ ഡിഫോൾട്ട് ദിവസ പരിധി, നൈറ്റ് മോഡ്, സ്കൂൾ മോഡ്, ലൈക്ക് കൗണ്ട് മറയ്ക്കൽ, കോസ്മെറ്റിക് സർജറി ഫിൽട്ടറുകളുടെ നിയന്ത്രണം എന്നിവ വരും.",
-      "why": "If your audience or ad targeting includes teens, expect less screen time and reach, so plan content and campaigns accordingly.",
-      "links": [
-        {
-          "t": "Meta Newsroom",
-          "u": "https://about.fb.com/news/2026/12/introducing-strongest-standard-teens-instagram-and-facebook/"
+          "t": "Search Engine Roundtable (WSJ report)",
+          "u": "https://www.seroundtable.com/google-new-ad-formats-in-ai-search-42818.html"
         },
         {
-          "t": "PetaPixel",
-          "u": "https://petapixel.com/2026/12/23/meta-rolls-out-new-teen-safety-measures-including-restrictions-on-beauty-filters-and-likes/"
+          "t": "Search Engine Roundtable (detailed descriptions)",
+          "u": "https://www.seroundtable.com/google-ai-overviews-detailed-ad-descriptions-42843.html"
+        },
+        {
+          "t": "Search Engine Land",
+          "u": "https://searchengineland.com/google-tests-detailed-ad-summaries-in-ai-overviews-504993"
         }
       ]
     },
     {
-      "date": "2026-12-23",
-      "cat": "Google Search · SEO",
-      "title": "Google may target sites that sell 'AI visibility' with a site reputation abuse policy",
-      "short": "Google may soon act on publishers that rent out their domain's reputation to get brands into AI answers.",
-      "summary": "Reports say big publishers such as The Atlantic, Time and People Inc. sell 'AI visibility' advertising, where a brand's content is placed on a trusted site so AI answer engines pick it up. Google may now issue a new or updated site reputation abuse policy against this. Its own AI guide already says faking 'mentions' around the web does not help.",
-      "ml": "ദി അറ്റ്ലാന്റിക്, ടൈം, പീപ്പിൾ ഇൻക് തുടങ്ങിയ വലിയ പ്രസാധകർ 'AI വിസിബിലിറ്റി' പരസ്യങ്ങൾ വിൽക്കുന്നതായി റിപ്പോർട്ടുകളുണ്ട്. അതായത് വിശ്വസനീയമായ സൈറ്റിൽ ബ്രാൻഡിന്റെ കണ്ടന്റ് വച്ച് AI ഉത്തരങ്ങളിൽ വരാൻ ശ്രമിക്കുന്ന രീതി. ഇതിനെതിരെ ഗൂഗിൾ പുതിയതോ പുതുക്കിയതോ ആയ സൈറ്റ് റെപ്യൂട്ടേഷൻ ദുരുപയോഗ നയം കൊണ്ടുവന്നേക്കാം. വെബിൽ വ്യാജ 'മെൻഷനുകൾ' ഉണ്ടാക്കുന്നത് സഹായിക്കില്ലെന്ന് ഗൂഗിളിന്റെ സ്വന്തം AI ഗൈഡും പറയുന്നു.",
-      "why": "Clients may be pitched 'AI visibility' shortcuts, so stick to real, earned mentions and quality content.",
+      "date": "2026-12-20",
+      "cat": "Meta Ads",
+      "title": "Meta's Muse AI will share your interests with Instagram and Facebook for ads",
+      "short": "A new 'Interests' connector links Muse AI chats to Meta apps; ad use starts no earlier than 31 March 2027.",
+      "summary": "Meta began rolling out 'Interests', which lets its Muse AI assistant share a summary of a user's interests and shopping preferences with Instagram and Facebook. It is on by default for new Muse users and can be turned off in Settings. Meta says it will not use it to personalise ads before 31 March 2027.",
+      "ml": "മ്യൂസ് AI അസിസ്റ്റന്റിന് ഉപയോക്താവിന്റെ താൽപര്യങ്ങളുടെയും ഷോപ്പിംഗ് ഇഷ്ടങ്ങളുടെയും സംഗ്രഹം ഇൻസ്റ്റാഗ്രാമുമായും ഫേസ്ബുക്കുമായും പങ്കിടാൻ അനുവദിക്കുന്ന 'Interests' എന്ന സംവിധാനം മെറ്റ പുറത്തിറക്കിത്തുടങ്ങി. പുതിയ മ്യൂസ് ഉപയോക്താക്കൾക്ക് ഇത് ഡീഫോൾട്ടായി ഓണാണ്, സെറ്റിംഗ്സിൽ ഓഫ് ചെയ്യാം. 2027 മാർച്ച് 31-ന് മുമ്പ് ഇത് പരസ്യങ്ങൾക്കായി ഉപയോഗിക്കില്ലെന്ന് മെറ്റ പറയുന്നു.",
+      "why": "Meta ad targeting is moving further towards AI-driven interests, so advertisers should expect changes in audiences from spring 2027.",
       "links": [
         {
-          "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/google-ai-visibility-site-reputation-abuse-42837.html"
+          "t": "PPC Land",
+          "u": "https://ppc.land/muse-chat-summaries-head-to-instagram-with-ads-no-earlier-than-march-31/"
+        },
+        {
+          "t": "Digital Trends",
+          "u": "https://www.digitaltrends.com/computing/metas-muse-ai-assistant-will-share-your-interests-with-instagram-and-facebook-to-personalise-ads/"
         }
       ]
     },
@@ -128,15 +61,15 @@
     {
       "date": "2026-12-23",
       "cat": "Google Ads",
-      "title": "Google is not blocking AI agents in Google Ads, but a new ad-platform policy is coming",
-      "short": "From January 2027 some Google ad platforms will ban unauthorized autonomous browser access.",
-      "summary": "Rumours said Google Ads would block AI agents, but that is not true. Google told partners that from January 2027 its Platform Program Policies will prohibit unauthorized autonomous browser access on tools like Ad Manager, Search Ads 360 and Display & Video 360, not Google Ads itself. Google suggests using official APIs, and Google Ads has a published MCP server.",
-      "ml": "ഗൂഗിൾ ആഡ്സ് AI ഏജന്റുകളെ തടയുമെന്ന അഭ്യൂഹം ശരിയല്ല. എന്നാൽ 2027 ജനുവരി മുതൽ ആഡ് മാനേജർ, സെർച്ച് ആഡ്സ് 360, ഡിസ്പ്ലേ & വീഡിയോ 360 തുടങ്ങിയ പ്ലാറ്റ്ഫോമുകളിൽ അനധികൃത ഓട്ടോണമസ് ബ്രൗസർ ആക്സസ് വിലക്കുമെന്ന് ഗൂഗിൾ പങ്കാളികളെ അറിയിച്ചു. ഗൂഗിൾ ആഡ്സിനെ ഇത് ബാധിക്കുന്നില്ല. ഓട്ടോമേഷന് ഔദ്യോഗിക API ഉപയോഗിക്കാൻ ഗൂഗിൾ നിർദ്ദേശിക്കുന്നു.",
-      "why": "If you automate reports or ad tasks with AI tools, use official APIs to avoid account problems.",
+      "title": "Google Ads: long-cancelled accounts may not be reactivated",
+      "short": "Google changed its help page: an account cancelled for a long time may not be reactivated.",
+      "summary": "Google removed the line 'You'll always be able to reactivate your canceled account' from its help page. It now warns that if an account stays cancelled for an extended period, the option to reactivate may not be available. Admin users can still reactivate accounts.",
+      "ml": "'റദ്ദാക്കിയ അക്കൗണ്ട് എപ്പോഴും വീണ്ടും സജീവമാക്കാം' എന്ന വരി ഗൂഗിൾ അതിന്റെ ഹെൽപ്പ് പേജിൽ നിന്ന് നീക്കി. ദീർഘകാലം റദ്ദാക്കിയ നിലയിൽ തുടർന്നാൽ വീണ്ടും സജീവമാക്കാനുള്ള ഓപ്ഷൻ ലഭിക്കണമെന്നില്ലെന്ന് ഇപ്പോൾ മുന്നറിയിപ്പുണ്ട്. അഡ്മിൻ ആക്സസ് ഉള്ളവർക്ക് ഇപ്പോഴും അക്കൗണ്ട് വീണ്ടും സജീവമാക്കാം.",
+      "why": "Freelancers managing client accounts should not leave old Google Ads accounts cancelled for long if they may need them again.",
       "links": [
         {
           "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/google-ads-ai-agents-block-42835.html"
+          "u": "https://www.seroundtable.com/google-ads-canceled-accounts-may-not-be-able-to-be-reactivated-42815.html"
         }
       ]
     },
@@ -160,6 +93,85 @@
         {
           "t": "Search Engine Roundtable",
           "u": "https://www.seroundtable.com/google-preannounces-january-2027-core-update-42786.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "cat": "Google Search · SEO",
+      "title": "Google may target sites that sell 'AI visibility' with a site reputation abuse policy",
+      "short": "Google may soon act on publishers that rent out their domain's reputation to get brands into AI answers.",
+      "summary": "Reports say big publishers such as The Atlantic, Time and People Inc. sell 'AI visibility' advertising, where a brand's content is placed on a trusted site so AI answer engines pick it up. Google may now issue a new or updated site reputation abuse policy against this. Its own AI guide already says faking 'mentions' around the web does not help.",
+      "ml": "ദി അറ്റ്ലാന്റിക്, ടൈം, പീപ്പിൾ ഇൻക് തുടങ്ങിയ വലിയ പ്രസാധകർ 'AI വിസിബിലിറ്റി' പരസ്യങ്ങൾ വിൽക്കുന്നതായി റിപ്പോർട്ടുകളുണ്ട്. അതായത് വിശ്വസനീയമായ സൈറ്റിൽ ബ്രാൻഡിന്റെ കണ്ടന്റ് വച്ച് AI ഉത്തരങ്ങളിൽ വരാൻ ശ്രമിക്കുന്ന രീതി. ഇതിനെതിരെ ഗൂഗിൾ പുതിയതോ പുതുക്കിയതോ ആയ സൈറ്റ് റെപ്യൂട്ടേഷൻ ദുരുപയോഗ നയം കൊണ്ടുവന്നേക്കാം. വെബിൽ വ്യാജ 'മെൻഷനുകൾ' ഉണ്ടാക്കുന്നത് സഹായിക്കില്ലെന്ന് ഗൂഗിളിന്റെ സ്വന്തം AI ഗൈഡും പറയുന്നു.",
+      "why": "Clients may be pitched 'AI visibility' shortcuts, so stick to real, earned mentions and quality content.",
+      "links": [
+        {
+          "t": "Search Engine Roundtable",
+          "u": "https://www.seroundtable.com/google-ai-visibility-site-reputation-abuse-42837.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "cat": "Google Search Console",
+      "title": "Google's unofficial Search Console MCP server will be taken down",
+      "short": "John Mueller says the leaked Search Console MCP is not official and will be removed soon.",
+      "summary": "SEOs found an unannounced Search Console MCP server that gave clicks, impressions, CTR, position and AI Overviews data. John Mueller said it is not an official MCP server yet and will be taken down. He advises using the normal Search Console API for anything lasting.",
+      "ml": "പ്രഖ്യാപനമില്ലാതെ വന്ന ഒരു സെർച്ച് കൺസോൾ MCP സെർവർ എസ്.ഇ.ഒ. വിദഗ്ധർ കണ്ടെത്തി. ഇതിൽ ക്ലിക്ക്, ഇംപ്രഷൻ, CTR, പൊസിഷൻ, AI ഓവർവ്യൂസ് ഡാറ്റ എന്നിവ ലഭിച്ചിരുന്നു. ഇത് ഔദ്യോഗികമല്ലെന്നും ഉടൻ നീക്കം ചെയ്യുമെന്നും ജോൺ മ്യൂല്ലർ സ്ഥിരീകരിച്ചു. സ്ഥിരമായ ഉപയോഗത്തിന് സാധാരണ സെർച്ച് കൺസോൾ API ഉപയോഗിക്കാൻ അദ്ദേഹം ഉപദേശിക്കുന്നു.",
+      "why": "If you build SEO reports or tools, rely on the official Search Console API rather than this temporary connection.",
+      "links": [
+        {
+          "t": "Search Engine Roundtable",
+          "u": "https://www.seroundtable.com/google-search-console-mcp-going-away-42854.html"
+        },
+        {
+          "t": "Search Engine Roundtable (first report)",
+          "u": "https://www.seroundtable.com/google-search-console-mcp-42834.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "cat": "Google Search Console",
+      "title": "Google says Search Console already filters most spammy 404 errors",
+      "short": "Mueller: spam-generated 404s are filtered, but the 404 report cannot be reset.",
+      "summary": "John Mueller confirmed that 404 errors caused by spammy third-party sites already pass through a filter in Search Console. He said there is no way to reset the 404 reports. He suggests checking them against analytics and focusing on 404 pages that actually get traffic.",
+      "ml": "സ്പാം സൈറ്റുകൾ ഉണ്ടാക്കുന്ന 404 പിശകുകൾ സെർച്ച് കൺസോളിൽ ഇതിനകം ഫിൽട്ടർ ചെയ്യപ്പെടുന്നുണ്ടെന്ന് ജോൺ മ്യൂല്ലർ സ്ഥിരീകരിച്ചു. 404 റിപ്പോർട്ടുകൾ റീസെറ്റ് ചെയ്യാൻ മാർഗമില്ല. അനലിറ്റിക്സുമായി താരതമ്യം ചെയ്ത് ട്രാഫിക് കിട്ടുന്ന 404 പേജുകളിൽ മാത്രം ശ്രദ്ധിക്കാൻ അദ്ദേഹം നിർദ്ദേശിക്കുന്നു.",
+      "why": "Beginners need not panic over every 404 in Search Console; fix only the ones that real visitors reach.",
+      "links": [
+        {
+          "t": "Search Engine Roundtable",
+          "u": "https://www.seroundtable.com/google-search-console-filters-out-spammy-404-pages-42795.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "cat": "Google Ads",
+      "title": "Google exploring account-level negative keywords for Performance Max pay-per-lead",
+      "short": "Google's Ads Liaison says account-level negative keyword lists are being explored for PMax lead goals.",
+      "summary": "Ginny Marvin, the Google Ads Liaison, said Google is exploring account-level negative keyword lists. Performance Max for pay-per-lead goals does not support negative keywords today because it uses keywordless targeting based on the job types in your Business Profile.",
+      "ml": "അക്കൗണ്ട് തലത്തിലുള്ള നെഗറ്റീവ് കീവേഡ് ലിസ്റ്റുകൾ പരിഗണിക്കുന്നുണ്ടെന്ന് ഗൂഗിൾ ആഡ്സ് ലയസൺ ജിന്നി മാർവിൻ പറഞ്ഞു. പേ-പെർ-ലീഡ് ലക്ഷ്യങ്ങൾക്കുള്ള പെർഫോമൻസ് മാക്സ് ഇപ്പോൾ നെഗറ്റീവ് കീവേഡുകൾ പിന്തുണയ്ക്കുന്നില്ല, കാരണം ഇത് ബിസിനസ് പ്രൊഫൈലിലെ ജോബ് ടൈപ്പുകളെ അടിസ്ഥാനമാക്കിയുള്ള കീവേഡ് രഹിത ടാർഗറ്റിംഗ് ആണ് ഉപയോഗിക്കുന്നത്.",
+      "why": "Local service advertisers could soon block irrelevant searches and waste less budget.",
+      "links": [
+        {
+          "t": "Search Engine Roundtable",
+          "u": "https://www.seroundtable.com/google-ads-pmax-pay-per-lead-goals-negative-keywords-42816.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "cat": "Google Search",
+      "title": "Google deletes blog post admitting far fewer people click through from AI search",
+      "short": "A Google Cloud post said fewer people click sources in AI search; Google removed it and apologised.",
+      "summary": "A Google Cloud blog post said 'far fewer people click through to see the source' with AI search features. Google took it down, and a spokesperson said it was framed too broadly and apologised for an editorial lapse.",
+      "ml": "AI സെർച്ച് ഫീച്ചറുകളിൽ 'ഉറവിടം കാണാൻ ക്ലിക്ക് ചെയ്യുന്നവർ വളരെ കുറവാണ്' എന്ന് ഒരു ഗൂഗിൾ ക്ലൗഡ് ബ്ലോഗ് പോസ്റ്റ് പറഞ്ഞു. ഗൂഗിൾ അത് നീക്കം ചെയ്തു; വളരെ വിശാലമായി എഴുതിയതാണെന്ന് വക്താവ് പറഞ്ഞു, എഡിറ്റോറിയൽ പിഴവിന് ക്ഷമ ചോദിച്ചു.",
+      "why": "Website traffic from Google may keep shrinking, so small businesses should build other channels like social, email and WhatsApp.",
+      "links": [
+        {
+          "t": "Search Engine Roundtable",
+          "u": "https://www.seroundtable.com/google-far-fewer-people-click-through-to-see-the-source-42804.html"
         }
       ]
     }
