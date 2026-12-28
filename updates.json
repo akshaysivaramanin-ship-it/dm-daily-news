@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-27T06:40:00+05:30",
+  "updated": "2026-12-28T06:30:00+05:30",
   "items": [
+    {
+      "date": "2026-12-23",
+      "cat": "Google Search · SEO",
+      "title": "Google warns: chasing fake 'mentions' to win in AI search isn't worth it",
+      "short": "Google says buying inauthentic web mentions for AI visibility 'isn't as helpful as it might seem'.",
+      "summary": "Google has warned that seeking inauthentic mentions across the web to appear in AI answers isn't as helpful as it might seem. It says its core ranking systems focus on high-quality content and other systems block spam, and its generative AI features depend on both. Search Engine Roundtable notes this comes as some publishers sell 'AI visibility' programs.",
+      "ml": "AI ഉത്തരങ്ങളിൽ വരാൻ വേണ്ടി വെബിൽ വ്യാജ 'മെൻഷനുകൾ' ഉണ്ടാക്കുന്നത് തോന്നുന്നത്ര പ്രയോജനകരമല്ലെന്ന് ഗൂഗിൾ മുന്നറിയിപ്പ് നൽകി. ഗൂഗിളിന്റെ കോർ റാങ്കിംഗ് സിസ്റ്റങ്ങൾ ഗുണമേന്മയുള്ള ഉള്ളടക്കത്തെയാണ് നോക്കുന്നതെന്നും സ്പാം തടയാൻ വേറെ സിസ്റ്റങ്ങളുണ്ടെന്നും, ജനറേറ്റീവ് AI ഫീച്ചറുകൾ ഇവ രണ്ടിനെയും ആശ്രയിക്കുന്നുവെന്നും ഗൂഗിൾ പറയുന്നു.",
+      "why": "Students and freelancers selling 'AI visibility' shortcuts should focus on genuine, helpful content instead of paid or fake mentions.",
+      "links": [
+        {
+          "t": "Search Engine Roundtable",
+          "u": "https://seroundtable.com/google-ai-visibility-site-reputation-abuse-42837.html"
+        }
+      ]
+    },
     {
       "date": "2026-12-18",
       "cat": "Google Search · SEO",
@@ -21,6 +36,25 @@
         {
           "t": "Search Engine Roundtable",
           "u": "https://www.seroundtable.com/google-preannounces-january-2027-core-update-42786.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "cat": "Google Search Console",
+      "title": "Google's unannounced Search Console MCP server will be taken down, says Mueller",
+      "short": "Mueller says the unofficial Search Console MCP for AI assistants is 'not a supported interface'.",
+      "summary": "Google quietly ran an MCP server that lets AI assistants read Search Console data (clicks, impressions, CTR and position). John Mueller said it is not official and 'will be taken down', and advised using the normal Search Console API for anything lasting. Google has not said when it will go offline.",
+      "ml": "AI അസിസ്റ്റന്റുകൾക്ക് സെർച്ച് കൺസോൾ ഡാറ്റ (ക്ലിക്ക്, ഇംപ്രഷൻ, CTR, പൊസിഷൻ) വായിക്കാൻ കഴിയുന്ന ഒരു MCP സെർവർ ഗൂഗിൾ അറിയിപ്പില്ലാതെ പ്രവർത്തിപ്പിച്ചിരുന്നു. ഇത് ഔദ്യോഗികമല്ലെന്നും 'നീക്കം ചെയ്യും' എന്നും ജോൺ മ്യൂല്ലർ പറഞ്ഞു; സ്ഥിരമായ ആവശ്യങ്ങൾക്ക് സാധാരണ സെർച്ച് കൺസോൾ API ഉപയോഗിക്കാൻ അദ്ദേഹം നിർദ്ദേശിച്ചു. എപ്പോഴാണ് ഓഫ്‌ലൈൻ ആകുക എന്ന് ഗൂഗിൾ പറഞ്ഞിട്ടില്ല.",
+      "why": "If you build SEO reports with AI tools, rely on the official Search Console API so your workflow doesn't break.",
+      "links": [
+        {
+          "t": "Search Engine Roundtable",
+          "u": "https://www.seroundtable.com/google-search-console-mcp-going-away-42854.html"
+        },
+        {
+          "t": "PPC Land",
+          "u": "https://ppc.land/google-left-a-search-console-door-open-for-ai-mueller-expects-it-to-shut/"
         }
       ]
     },
@@ -86,6 +120,25 @@
       ]
     },
     {
+      "date": "2026-12-20",
+      "cat": "Meta Ads",
+      "title": "Meta's Muse AI will share your interests with Instagram and Facebook for ads",
+      "short": "A new 'Interests' connector links Muse AI chats to Meta apps; ad use starts no earlier than 31 March 2027.",
+      "summary": "Meta began rolling out 'Interests', which lets its Muse AI assistant share a summary of a user's interests and shopping preferences with Instagram and Facebook. It is on by default for new Muse users and can be turned off in Settings. Meta says it will not use it to personalise ads before 31 March 2027.",
+      "ml": "മ്യൂസ് AI അസിസ്റ്റന്റിന് ഉപയോക്താവിന്റെ താൽപര്യങ്ങളുടെയും ഷോപ്പിംഗ് ഇഷ്ടങ്ങളുടെയും സംഗ്രഹം ഇൻസ്റ്റാഗ്രാമുമായും ഫേസ്ബുക്കുമായും പങ്കിടാൻ അനുവദിക്കുന്ന 'Interests' എന്ന സംവിധാനം മെറ്റ പുറത്തിറക്കിത്തുടങ്ങി. പുതിയ മ്യൂസ് ഉപയോക്താക്കൾക്ക് ഇത് ഡീഫോൾട്ടായി ഓണാണ്, സെറ്റിംഗ്സിൽ ഓഫ് ചെയ്യാം. 2027 മാർച്ച് 31-ന് മുമ്പ് ഇത് പരസ്യങ്ങൾക്കായി ഉപയോഗിക്കില്ലെന്ന് മെറ്റ പറയുന്നു.",
+      "why": "Meta ad targeting is moving further towards AI-driven interests, so advertisers should expect changes in audiences from spring 2027.",
+      "links": [
+        {
+          "t": "PPC Land",
+          "u": "https://ppc.land/muse-chat-summaries-head-to-instagram-with-ads-no-earlier-than-march-31/"
+        },
+        {
+          "t": "Digital Trends",
+          "u": "https://www.digitaltrends.com/computing/metas-muse-ai-assistant-will-share-your-interests-with-instagram-and-facebook-to-personalise-ads/"
+        }
+      ]
+    },
+    {
       "date": "2026-12-24",
       "cat": "SEO",
       "title": "OpenAI explains how ChatGPT search ranks web results",
@@ -120,25 +173,6 @@
       ]
     },
     {
-      "date": "2026-12-25",
-      "cat": "Google Ads",
-      "title": "Google Ads web console now has dark mode",
-      "short": "Google Ads added dark mode to its web interface, years after the mobile app got it.",
-      "summary": "Google Ads has added a dark mode to its web advertiser console. The mobile app already had it for years. It makes long sessions of campaign work easier on the eyes.",
-      "ml": "ഗൂഗിൾ ആഡ്സ് വെബ് കൺസോളിൽ ഡാർക്ക് മോഡ് ചേർത്തു. മൊബൈൽ ആപ്പിൽ ഇത് വർഷങ്ങളായി ഉണ്ടായിരുന്നു. ദീർഘനേരം കാമ്പെയ്ൻ ജോലി ചെയ്യുമ്പോൾ കണ്ണിന് ഇത് സുഖം നൽകും.",
-      "why": "A small comfort upgrade for freelancers and students who spend hours inside Google Ads.",
-      "links": [
-        {
-          "t": "Search Engine Land",
-          "u": "https://searchengineland.com/google-ads-introduces-dark-mode-to-its-web-interface-504998"
-        },
-        {
-          "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/google-ads-dark-mode-42845.html"
-        }
-      ]
-    },
-    {
       "date": "2026-12-24",
       "cat": "Google Business Profile",
       "title": "Google Business Profile adds 'Faster' phone and email verification",
@@ -150,44 +184,6 @@
         {
           "t": "Search Engine Roundtable",
           "u": "https://www.seroundtable.com/google-business-profile-faster-phone-email-verification-42839.html"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-24",
-      "cat": "Google Merchant Center",
-      "title": "Google shares more details on automatic image improvements for products",
-      "short": "Google posted a larger FAQ on Merchant Center's automatic fixes for low-resolution product images.",
-      "summary": "Google posted more details and a larger FAQ on Merchant Center's automatic image improvements for low-resolution product images. Earlier reports said the feature turns on for some accounts on January 14, 2027.",
-      "ml": "കുറഞ്ഞ റെസല്യൂഷനുള്ള ഉൽപ്പന്ന ചിത്രങ്ങൾ മെർച്ചന്റ് സെന്റർ സ്വയം മെച്ചപ്പെടുത്തുന്നതിനെക്കുറിച്ച് ഗൂഗിൾ കൂടുതൽ വിവരങ്ങളും വിപുലമായ FAQ-യും പ്രസിദ്ധീകരിച്ചു. ചില അക്കൗണ്ടുകളിൽ 2027 ജനുവരി 14 മുതൽ ഇത് ഓണാകുമെന്ന് നേരത്തെ റിപ്പോർട്ട് ചെയ്തിരുന്നു.",
-      "why": "Small online sellers should check their product images and read the FAQ before the feature starts changing their listings.",
-      "links": [
-        {
-          "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/google-merchant-center-image-update-faq-42838.html"
-        },
-        {
-          "t": "Search Engine Roundtable (earlier report)",
-          "u": "https://www.seroundtable.com/google-merchant-center-automatic-image-improvements-42761.html"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-20",
-      "cat": "Meta Ads",
-      "title": "Meta's Muse AI will share your interests with Instagram and Facebook for ads",
-      "short": "A new 'Interests' connector links Muse AI chats to Meta apps; ad use starts no earlier than 31 March 2027.",
-      "summary": "Meta began rolling out 'Interests', which lets its Muse AI assistant share a summary of a user's interests and shopping preferences with Instagram and Facebook. It is on by default for new Muse users and can be turned off in Settings. Meta says it will not use it to personalise ads before 31 March 2027.",
-      "ml": "മ്യൂസ് AI അസിസ്റ്റന്റിന് ഉപയോക്താവിന്റെ താൽപര്യങ്ങളുടെയും ഷോപ്പിംഗ് ഇഷ്ടങ്ങളുടെയും സംഗ്രഹം ഇൻസ്റ്റാഗ്രാമുമായും ഫേസ്ബുക്കുമായും പങ്കിടാൻ അനുവദിക്കുന്ന 'Interests' എന്ന സംവിധാനം മെറ്റ പുറത്തിറക്കിത്തുടങ്ങി. പുതിയ മ്യൂസ് ഉപയോക്താക്കൾക്ക് ഇത് ഡീഫോൾട്ടായി ഓണാണ്, സെറ്റിംഗ്സിൽ ഓഫ് ചെയ്യാം. 2027 മാർച്ച് 31-ന് മുമ്പ് ഇത് പരസ്യങ്ങൾക്കായി ഉപയോഗിക്കില്ലെന്ന് മെറ്റ പറയുന്നു.",
-      "why": "Meta ad targeting is moving further towards AI-driven interests, so advertisers should expect changes in audiences from spring 2027.",
-      "links": [
-        {
-          "t": "PPC Land",
-          "u": "https://ppc.land/muse-chat-summaries-head-to-instagram-with-ads-no-earlier-than-march-31/"
-        },
-        {
-          "t": "Digital Trends",
-          "u": "https://www.digitaltrends.com/computing/metas-muse-ai-assistant-will-share-your-interests-with-instagram-and-facebook-to-personalise-ads/"
         }
       ]
     }
