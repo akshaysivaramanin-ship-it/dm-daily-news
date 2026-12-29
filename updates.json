@@ -1,18 +1,48 @@
 {
-  "updated": "2026-12-28T06:30:00+05:30",
+  "updated": "2026-12-29T06:45:00+05:30",
   "items": [
     {
-      "date": "2026-12-23",
-      "cat": "Google Search · SEO",
-      "title": "Google warns: chasing fake 'mentions' to win in AI search isn't worth it",
-      "short": "Google says buying inauthentic web mentions for AI visibility 'isn't as helpful as it might seem'.",
-      "summary": "Google has warned that seeking inauthentic mentions across the web to appear in AI answers isn't as helpful as it might seem. It says its core ranking systems focus on high-quality content and other systems block spam, and its generative AI features depend on both. Search Engine Roundtable notes this comes as some publishers sell 'AI visibility' programs.",
-      "ml": "AI ഉത്തരങ്ങളിൽ വരാൻ വേണ്ടി വെബിൽ വ്യാജ 'മെൻഷനുകൾ' ഉണ്ടാക്കുന്നത് തോന്നുന്നത്ര പ്രയോജനകരമല്ലെന്ന് ഗൂഗിൾ മുന്നറിയിപ്പ് നൽകി. ഗൂഗിളിന്റെ കോർ റാങ്കിംഗ് സിസ്റ്റങ്ങൾ ഗുണമേന്മയുള്ള ഉള്ളടക്കത്തെയാണ് നോക്കുന്നതെന്നും സ്പാം തടയാൻ വേറെ സിസ്റ്റങ്ങളുണ്ടെന്നും, ജനറേറ്റീവ് AI ഫീച്ചറുകൾ ഇവ രണ്ടിനെയും ആശ്രയിക്കുന്നുവെന്നും ഗൂഗിൾ പറയുന്നു.",
-      "why": "Students and freelancers selling 'AI visibility' shortcuts should focus on genuine, helpful content instead of paid or fake mentions.",
+      "date": "2026-12-27",
+      "cat": "Google Business Profile",
+      "title": "Spike in Google Business Profile suspensions reported over Christmas",
+      "short": "Many businesses got suspension notices from about 23 Dec; Google hasn't explained why.",
+      "summary": "Search Engine Roundtable reports a large jump in Google Business Profile suspension notices starting around 23 December. One consultant saw seven profiles suspended within minutes, all with coworking or virtual-office addresses. Google hasn't said whether it is a holiday bug or an intentional sweep, and a tracking tool showed only a moderate rise.",
+      "ml": "ഡിസംബർ 23 മുതൽ ഗൂഗിൾ ബിസിനസ് പ്രൊഫൈൽ സസ്പെൻഷൻ നോട്ടീസുകളിൽ വലിയ വർധനയുണ്ടെന്ന് സെർച്ച് എൻജിൻ റൗണ്ട്ടേബിൾ റിപ്പോർട്ട് ചെയ്യുന്നു. ഒരു കൺസൾട്ടന്റിന്റെ ഏഴ് പ്രൊഫൈലുകൾ മിനിറ്റുകൾക്കുള്ളിൽ സസ്പെൻഡ് ചെയ്യപ്പെട്ടു; എല്ലാം കോവർക്കിംഗ്/വെർച്വൽ ഓഫീസ് വിലാസങ്ങളായിരുന്നു. ഇത് ഹോളിഡേ ബഗ്ഗാണോ മനഃപൂർവമായ നടപടിയാണോ എന്ന് ഗൂഗിൾ വ്യക്തമാക്കിയിട്ടില്ല.",
+      "why": "Local businesses and freelancers using shared or virtual addresses should double-check their profile details and watch for suspension notices.",
       "links": [
         {
           "t": "Search Engine Roundtable",
-          "u": "https://seroundtable.com/google-ai-visibility-site-reputation-abuse-42837.html"
+          "u": "https://www.seroundtable.com/reports-google-business-profile-suspensions-42863.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "cat": "Google Search",
+      "title": "Google adds autocomplete suggestions to AI Overviews and AI Mode",
+      "short": "Autocomplete now appears in the follow-up search box of AI Overviews and AI Mode.",
+      "summary": "Search Engine Roundtable reports that autocomplete suggestions started showing in the follow-up question box of AI Overviews and AI Mode around 25 December. This means people get suggested questions as they type their next query inside AI answers.",
+      "ml": "AI ഓവർവ്യൂസിലെയും AI മോഡിലെയും ഫോളോ-അപ്പ് ചോദ്യ ബോക്സിൽ ഡിസംബർ 25 മുതൽ ഓട്ടോകംപ്ലീറ്റ് നിർദേശങ്ങൾ കാണുന്നുണ്ടെന്ന് സെർച്ച് എൻജിൻ റൗണ്ട്ടേബിൾ റിപ്പോർട്ട് ചെയ്യുന്നു. AI ഉത്തരങ്ങൾക്കുള്ളിൽ അടുത്ത ചോദ്യം ടൈപ്പ് ചെയ്യുമ്പോൾ നിർദേശങ്ങൾ ലഭിക്കും.",
+      "why": "Writing content that answers natural follow-up questions can help you show up as people dig deeper in AI search.",
+      "links": [
+        {
+          "t": "Search Engine Roundtable",
+          "u": "https://www.seroundtable.com/google-ai-overviews-and-ai-mode-autocomplete-42860.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "cat": "SEO",
+      "title": "LinkedIn company pages lose Google rankings after core and spam updates",
+      "short": "Glenn Gabe says LinkedIn's /company/ pages dropped heavily after recent Google updates.",
+      "summary": "SEO consultant Glenn Gabe found that LinkedIn's rankings in Google fell after the November and December 2026 core updates and the December spam update. Company pages were hit hardest and many vanished from AI Overviews. LinkedIn's /advice/ section now redirects to /top-content/.",
+      "ml": "നവംബർ, ഡിസംബർ കോർ അപ്ഡേറ്റുകൾക്കും ഡിസംബർ സ്പാം അപ്ഡേറ്റിനും ശേഷം ഗൂഗിളിൽ ലിങ്ക്ഡ്ഇന്നിന്റെ റാങ്കിംഗ് ഇടിഞ്ഞെന്ന് എസ്ഇഒ കൺസൾട്ടന്റ് ഗ്ലെൻ ഗേബ് കണ്ടെത്തി. കമ്പനി പേജുകളെയാണ് ഏറ്റവും കൂടുതൽ ബാധിച്ചത്, പലതും AI ഓവർവ്യൂസിൽ നിന്ന് അപ്രത്യക്ഷമായി. ലിങ്ക്ഡ്ഇന്നിന്റെ /advice/ വിഭാഗം ഇപ്പോൾ /top-content/ ലേക്ക് റീഡയറക്ട് ചെയ്യുന്നു.",
+      "why": "Don't rely only on big platforms like LinkedIn to rank for your brand; build your own website as the main asset.",
+      "links": [
+        {
+          "t": "Search Engine Roundtable",
+          "u": "https://www.seroundtable.com/linkedin-company-pages-hit-google-42868.html"
         }
       ]
     },
@@ -40,21 +70,36 @@
       ]
     },
     {
-      "date": "2026-12-24",
-      "cat": "Google Search Console",
-      "title": "Google's unannounced Search Console MCP server will be taken down, says Mueller",
-      "short": "Mueller says the unofficial Search Console MCP for AI assistants is 'not a supported interface'.",
-      "summary": "Google quietly ran an MCP server that lets AI assistants read Search Console data (clicks, impressions, CTR and position). John Mueller said it is not official and 'will be taken down', and advised using the normal Search Console API for anything lasting. Google has not said when it will go offline.",
-      "ml": "AI അസിസ്റ്റന്റുകൾക്ക് സെർച്ച് കൺസോൾ ഡാറ്റ (ക്ലിക്ക്, ഇംപ്രഷൻ, CTR, പൊസിഷൻ) വായിക്കാൻ കഴിയുന്ന ഒരു MCP സെർവർ ഗൂഗിൾ അറിയിപ്പില്ലാതെ പ്രവർത്തിപ്പിച്ചിരുന്നു. ഇത് ഔദ്യോഗികമല്ലെന്നും 'നീക്കം ചെയ്യും' എന്നും ജോൺ മ്യൂല്ലർ പറഞ്ഞു; സ്ഥിരമായ ആവശ്യങ്ങൾക്ക് സാധാരണ സെർച്ച് കൺസോൾ API ഉപയോഗിക്കാൻ അദ്ദേഹം നിർദ്ദേശിച്ചു. എപ്പോഴാണ് ഓഫ്‌ലൈൻ ആകുക എന്ന് ഗൂഗിൾ പറഞ്ഞിട്ടില്ല.",
-      "why": "If you build SEO reports with AI tools, rely on the official Search Console API so your workflow doesn't break.",
+      "date": "2026-12-28",
+      "cat": "Google Search",
+      "title": "Google confirmed 10 search ranking updates in 2026",
+      "short": "Four core updates, five spam updates and one Discover core update were confirmed this year.",
+      "summary": "Search Engine Roundtable's 2026 infographic shows Google confirmed 10 ranking updates this year: four core updates, five spam updates and one Discover core update. It is a handy recap of how often rankings can shift.",
+      "ml": "ഈ വർഷം ഗൂഗിൾ 10 റാങ്കിംഗ് അപ്ഡേറ്റുകൾ സ്ഥിരീകരിച്ചു: നാല് കോർ, അഞ്ച് സ്പാം, ഒരു ഡിസ്കവർ കോർ അപ്ഡേറ്റ്. റാങ്കിംഗ് എത്ര തവണ മാറാം എന്നതിന്റെ നല്ലൊരു സംഗ്രഹമാണ് സെർച്ച് എൻജിൻ റൗണ്ട്ടേബിളിന്റെ ഈ ഇൻഫോഗ്രാഫിക്.",
+      "why": "Students can use it to learn when updates happen so they can explain traffic changes to clients.",
       "links": [
         {
           "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/google-search-console-mcp-going-away-42854.html"
+          "u": "https://www.seroundtable.com/google-2026-algorithm-updates-infographic-42801.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "cat": "Meta Ads",
+      "title": "Meta to turn on Automatic Events for existing Pixels unless you opt out",
+      "short": "Existing Meta Pixels will get Automatic Events switched on by default unless advertisers opt out.",
+      "summary": "Meta is turning on Automatic Events for existing Pixels unless the advertiser opts out. This means Meta may track more website actions on its own. Check your Pixel settings if you want to control what is tracked.",
+      "ml": "നിലവിലുള്ള പിക്സലുകളിൽ 'ഓട്ടോമാറ്റിക് ഇവന്റ്സ്' മെറ്റ സ്വയം ഓൺ ചെയ്യും, പരസ്യദാതാവ് ഒഴിവാക്കാൻ (opt out) തിരഞ്ഞെടുത്താൽ ഒഴികെ. അതായത് വെബ്സൈറ്റിലെ കൂടുതൽ പ്രവർത്തനങ്ങൾ മെറ്റ സ്വയം ട്രാക്ക് ചെയ്തേക്കാം. എന്ത് ട്രാക്ക് ചെയ്യണമെന്ന് നിയന്ത്രിക്കണമെങ്കിൽ പിക്സൽ സെറ്റിങ്സ് പരിശോധിക്കുക.",
+      "why": "Clients running Meta ads should check their Pixel settings now so tracking matches what they actually want to measure.",
+      "links": [
+        {
+          "t": "Power Ads",
+          "u": "https://powerads.group/news/meta-pixel-automatic-events-existing-pixels-30-day-opt-out/"
         },
         {
-          "t": "PPC Land",
-          "u": "https://ppc.land/google-left-a-search-console-door-open-for-ai-mueller-expects-it-to-shut/"
+          "t": "JXT Group weekly roundup",
+          "u": "https://www.jxtgroup.com/this-week-google-meta-ads-dec-21-2026/"
         }
       ]
     },
@@ -82,108 +127,51 @@
       ]
     },
     {
-      "date": "2026-12-18",
-      "cat": "Meta Ads",
-      "title": "Meta to turn on Automatic Events for existing Pixels unless you opt out",
-      "short": "Existing Meta Pixels will get Automatic Events switched on by default unless advertisers opt out.",
-      "summary": "Meta is turning on Automatic Events for existing Pixels unless the advertiser opts out. This means Meta may track more website actions on its own. Check your Pixel settings if you want to control what is tracked.",
-      "ml": "നിലവിലുള്ള പിക്സലുകളിൽ 'ഓട്ടോമാറ്റിക് ഇവന്റ്സ്' മെറ്റ സ്വയം ഓൺ ചെയ്യും, പരസ്യദാതാവ് ഒഴിവാക്കാൻ (opt out) തിരഞ്ഞെടുത്താൽ ഒഴികെ. അതായത് വെബ്സൈറ്റിലെ കൂടുതൽ പ്രവർത്തനങ്ങൾ മെറ്റ സ്വയം ട്രാക്ക് ചെയ്തേക്കാം. എന്ത് ട്രാക്ക് ചെയ്യണമെന്ന് നിയന്ത്രിക്കണമെങ്കിൽ പിക്സൽ സെറ്റിങ്സ് പരിശോധിക്കുക.",
-      "why": "Clients running Meta ads should check their Pixel settings now so tracking matches what they actually want to measure.",
-      "links": [
-        {
-          "t": "Power Ads",
-          "u": "https://powerads.group/news/meta-pixel-automatic-events-existing-pixels-30-day-opt-out/"
-        },
-        {
-          "t": "JXT Group weekly roundup",
-          "u": "https://www.jxtgroup.com/this-week-google-meta-ads-dec-21-2026/"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-17",
-      "cat": "Google Ads",
-      "title": "Shopping campaigns in portfolio bid strategies get Smart Bidding Exploration on Jan 18",
-      "short": "From Jan 18, 2027, Shopping campaigns in portfolio strategies inherit Smart Bidding Exploration settings.",
-      "summary": "Google is expanding Smart Bidding Exploration to Shopping campaigns. On January 18, 2027, Shopping campaigns inside portfolio bid strategies will inherit those settings. Review your portfolio strategies before that date.",
-      "ml": "സ്മാർട്ട് ബിഡ്ഡിംഗ് എക്സ്പ്ലൊറേഷൻ ഗൂഗിൾ ഷോപ്പിംഗ് കാമ്പെയ്നുകളിലേക്കും വ്യാപിപ്പിക്കുന്നു. 2027 ജനുവരി 18 മുതൽ പോർട്ട്ഫോളിയോ ബിഡ് സ്ട്രാറ്റജിയിലെ ഷോപ്പിംഗ് കാമ്പെയ്നുകൾക്ക് ഈ സെറ്റിങ്സ് ബാധകമാകും. അതിനുമുമ്പ് നിങ്ങളുടെ സ്ട്രാറ്റജികൾ പരിശോധിക്കുക.",
-      "why": "Online shop owners using Shopping ads should check their bid strategy settings before the date so results do not shift unexpectedly.",
-      "links": [
-        {
-          "t": "Search Engine Land",
-          "u": "https://searchengineland.com/google-expands-smart-bidding-exploration-to-shopping-campaigns-504597"
-        },
-        {
-          "t": "JXT Group weekly roundup",
-          "u": "https://www.jxtgroup.com/this-week-google-meta-ads-dec-21-2026/"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-20",
-      "cat": "Meta Ads",
-      "title": "Meta's Muse AI will share your interests with Instagram and Facebook for ads",
-      "short": "A new 'Interests' connector links Muse AI chats to Meta apps; ad use starts no earlier than 31 March 2027.",
-      "summary": "Meta began rolling out 'Interests', which lets its Muse AI assistant share a summary of a user's interests and shopping preferences with Instagram and Facebook. It is on by default for new Muse users and can be turned off in Settings. Meta says it will not use it to personalise ads before 31 March 2027.",
-      "ml": "മ്യൂസ് AI അസിസ്റ്റന്റിന് ഉപയോക്താവിന്റെ താൽപര്യങ്ങളുടെയും ഷോപ്പിംഗ് ഇഷ്ടങ്ങളുടെയും സംഗ്രഹം ഇൻസ്റ്റാഗ്രാമുമായും ഫേസ്ബുക്കുമായും പങ്കിടാൻ അനുവദിക്കുന്ന 'Interests' എന്ന സംവിധാനം മെറ്റ പുറത്തിറക്കിത്തുടങ്ങി. പുതിയ മ്യൂസ് ഉപയോക്താക്കൾക്ക് ഇത് ഡീഫോൾട്ടായി ഓണാണ്, സെറ്റിംഗ്സിൽ ഓഫ് ചെയ്യാം. 2027 മാർച്ച് 31-ന് മുമ്പ് ഇത് പരസ്യങ്ങൾക്കായി ഉപയോഗിക്കില്ലെന്ന് മെറ്റ പറയുന്നു.",
-      "why": "Meta ad targeting is moving further towards AI-driven interests, so advertisers should expect changes in audiences from spring 2027.",
-      "links": [
-        {
-          "t": "PPC Land",
-          "u": "https://ppc.land/muse-chat-summaries-head-to-instagram-with-ads-no-earlier-than-march-31/"
-        },
-        {
-          "t": "Digital Trends",
-          "u": "https://www.digitaltrends.com/computing/metas-muse-ai-assistant-will-share-your-interests-with-instagram-and-facebook-to-personalise-ads/"
-        }
-      ]
-    },
-    {
       "date": "2026-12-24",
-      "cat": "SEO",
-      "title": "OpenAI explains how ChatGPT search ranks web results",
-      "short": "OpenAI published a document on how ChatGPT search ranks results and how memory affects them.",
-      "summary": "OpenAI published a document describing how ChatGPT search ranks web results. It also covers how memory and personalization can affect what a user sees.",
-      "ml": "ചാറ്റ്ജിപിടി സെർച്ച് വെബ് ഫലങ്ങൾ എങ്ങനെ റാങ്ക് ചെയ്യുന്നു എന്ന് വിശദീകരിക്കുന്ന ഒരു രേഖ ഓപ്പൺഎഐ പ്രസിദ്ധീകരിച്ചു. മെമ്മറിയും വ്യക്തിഗതമാക്കലും ഒരാൾ കാണുന്ന ഫലങ്ങളെ എങ്ങനെ ബാധിക്കാമെന്നും ഇതിൽ പറയുന്നു.",
-      "why": "Students and freelancers doing SEO can now learn directly from OpenAI how to be found in AI search, not just Google.",
+      "cat": "Google Search Console",
+      "title": "Google's unannounced Search Console MCP server will be taken down, says Mueller",
+      "short": "Mueller says the unofficial Search Console MCP for AI assistants is 'not a supported interface'.",
+      "summary": "Google quietly ran an MCP server that lets AI assistants read Search Console data (clicks, impressions, CTR and position). John Mueller said it is not official and 'will be taken down', and advised using the normal Search Console API for anything lasting. Google has not said when it will go offline.",
+      "ml": "AI അസിസ്റ്റന്റുകൾക്ക് സെർച്ച് കൺസോൾ ഡാറ്റ (ക്ലിക്ക്, ഇംപ്രഷൻ, CTR, പൊസിഷൻ) വായിക്കാൻ കഴിയുന്ന ഒരു MCP സെർവർ ഗൂഗിൾ അറിയിപ്പില്ലാതെ പ്രവർത്തിപ്പിച്ചിരുന്നു. ഇത് ഔദ്യോഗികമല്ലെന്നും 'നീക്കം ചെയ്യും' എന്നും ജോൺ മ്യൂല്ലർ പറഞ്ഞു; സ്ഥിരമായ ആവശ്യങ്ങൾക്ക് സാധാരണ സെർച്ച് കൺസോൾ API ഉപയോഗിക്കാൻ അദ്ദേഹം നിർദ്ദേശിച്ചു. എപ്പോഴാണ് ഓഫ്‌ലൈൻ ആകുക എന്ന് ഗൂഗിൾ പറഞ്ഞിട്ടില്ല.",
+      "why": "If you build SEO reports with AI tools, rely on the official Search Console API so your workflow doesn't break.",
       "links": [
         {
           "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/openai-chatgpt-search-ranks-web-results-42844.html"
+          "u": "https://www.seroundtable.com/google-search-console-mcp-going-away-42854.html"
         },
         {
-          "t": "Search Engine Roundtable recap",
-          "u": "https://seroundtable.com/recap-12-24-2026-42846.html"
+          "t": "PPC Land",
+          "u": "https://ppc.land/google-left-a-search-console-door-open-for-ai-mueller-expects-it-to-shut/"
         }
       ]
     },
     {
       "date": "2026-12-23",
-      "cat": "Google Ads",
-      "title": "Google Ads AI translation tool now supports 32 languages, including Hindi",
-      "short": "The renamed AI campaign translation tool grows from 10 to 32 languages, adding Hindi and Arabic.",
-      "summary": "Google Ads renamed its 'AI campaign localization tool' to the 'AI campaign translation tool' for Search campaigns. It now supports 32 languages instead of 10, including Hindi, Arabic, Japanese, Korean, Thai and Turkish.",
-      "ml": "സെർച്ച് കാമ്പെയ്നുകൾക്കായുള്ള 'AI കാമ്പെയ്ൻ ലോക്കലൈസേഷൻ ടൂൾ' ഗൂഗിൾ ആഡ്സ് 'AI കാമ്പെയ്ൻ ട്രാൻസ്ലേഷൻ ടൂൾ' എന്ന് പേരുമാറ്റി. ഇനി 10-ന് പകരം 32 ഭാഷകൾ പിന്തുണയ്ക്കും, ഹിന്ദി, അറബിക്, ജാപ്പനീസ്, കൊറിയൻ, തായ്, ടർക്കിഷ് എന്നിവയും ഉൾപ്പെടുന്നു.",
-      "why": "Small Indian businesses can reuse one English campaign in Hindi and other markets faster.",
+      "cat": "Google Search · SEO",
+      "title": "Google warns: chasing fake 'mentions' to win in AI search isn't worth it",
+      "short": "Google says buying inauthentic web mentions for AI visibility 'isn't as helpful as it might seem'.",
+      "summary": "Google has warned that seeking inauthentic mentions across the web to appear in AI answers isn't as helpful as it might seem. It says its core ranking systems focus on high-quality content and other systems block spam, and its generative AI features depend on both. Search Engine Roundtable notes this comes as some publishers sell 'AI visibility' programs.",
+      "ml": "AI ഉത്തരങ്ങളിൽ വരാൻ വേണ്ടി വെബിൽ വ്യാജ 'മെൻഷനുകൾ' ഉണ്ടാക്കുന്നത് തോന്നുന്നത്ര പ്രയോജനകരമല്ലെന്ന് ഗൂഗിൾ മുന്നറിയിപ്പ് നൽകി. ഗൂഗിളിന്റെ കോർ റാങ്കിംഗ് സിസ്റ്റങ്ങൾ ഗുണമേന്മയുള്ള ഉള്ളടക്കത്തെയാണ് നോക്കുന്നതെന്നും സ്പാം തടയാൻ വേറെ സിസ്റ്റങ്ങളുണ്ടെന്നും, ജനറേറ്റീവ് AI ഫീച്ചറുകൾ ഇവ രണ്ടിനെയും ആശ്രയിക്കുന്നുവെന്നും ഗൂഗിൾ പറയുന്നു.",
+      "why": "Students and freelancers selling 'AI visibility' shortcuts should focus on genuine, helpful content instead of paid or fake mentions.",
       "links": [
         {
           "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/google-ads-expands-ai-campaign-translation-42840.html"
+          "u": "https://seroundtable.com/google-ai-visibility-site-reputation-abuse-42837.html"
         }
       ]
     },
     {
-      "date": "2026-12-24",
-      "cat": "Google Business Profile",
-      "title": "Google Business Profile adds 'Faster' phone and email verification",
-      "short": "Business Profile now offers faster verification options by phone and email.",
-      "summary": "Google Business Profile added 'Faster' options for phone and email verification. These speed up the process of proving you own a business listing.",
-      "ml": "ഗൂഗിൾ ബിസിനസ് പ്രൊഫൈലിൽ ഫോൺ, ഇമെയിൽ വെരിഫിക്കേഷന് 'Faster' ഓപ്ഷനുകൾ ചേർത്തു. ബിസിനസ് ലിസ്റ്റിംഗ് നിങ്ങളുടേതാണെന്ന് തെളിയിക്കുന്ന പ്രക്രിയ ഇത് വേഗത്തിലാക്കുന്നു.",
-      "why": "Local shops and freelancers setting up listings for clients can get verified and start showing on Google Maps sooner.",
+      "date": "2026-12-28",
+      "cat": "Google Search",
+      "title": "Mueller: a site lost all image traffic, fix overall site quality",
+      "short": "After losing Image Search traffic since February, Google advised focusing on overall site quality.",
+      "summary": "A site lost all its Google Image Search traffic on 24 February 2026 and it hadn't returned months later. Google's John Mueller advised focusing on overall site quality rather than looking for a single technical fix.",
+      "ml": "2026 ഫെബ്രുവരി 24-ന് ഒരു സൈറ്റിന് ഗൂഗിൾ ഇമേജ് സെർച്ച് ട്രാഫിക് മുഴുവൻ നഷ്ടപ്പെട്ടു, മാസങ്ങൾക്ക് ശേഷവും തിരിച്ചുവന്നില്ല. ഒറ്റ സാങ്കേതിക പരിഹാരം തേടാതെ സൈറ്റിന്റെ മൊത്തത്തിലുള്ള ഗുണമേന്മ മെച്ചപ്പെടുത്താൻ ഗൂഗിളിന്റെ ജോൺ മ്യൂല്ലർ ഉപദേശിച്ചു.",
+      "why": "Traffic drops are often about overall quality, so improve the whole site instead of hunting for one quick fix.",
       "links": [
         {
           "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/google-business-profile-faster-phone-email-verification-42839.html"
+          "u": "https://www.seroundtable.com/google-image-traffic-drop-site-quality-42861.html"
         }
       ]
     }
