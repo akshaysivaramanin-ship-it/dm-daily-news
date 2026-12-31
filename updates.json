@@ -1,33 +1,22 @@
 {
-  "updated": "2026-12-30T06:35:00+05:30",
+  "updated": "2026-12-31T06:40:00+05:30",
   "items": [
     {
-      "date": "2026-12-27",
-      "cat": "Google Business Profile",
-      "title": "Spike in Google Business Profile suspensions reported over Christmas",
-      "short": "Many businesses got suspension notices from about 23 Dec; Google hasn't explained why.",
-      "summary": "Search Engine Roundtable reports a large jump in Google Business Profile suspension notices starting around 23 December. One consultant saw seven profiles suspended within minutes, all with coworking or virtual-office addresses. Google hasn't said whether it is a holiday bug or an intentional sweep, and a tracking tool showed only a moderate rise.",
-      "ml": "ഡിസംബർ 23 മുതൽ ഗൂഗിൾ ബിസിനസ് പ്രൊഫൈൽ സസ്പെൻഷൻ നോട്ടീസുകളിൽ വലിയ വർധനയുണ്ടെന്ന് സെർച്ച് എൻജിൻ റൗണ്ട്ടേബിൾ റിപ്പോർട്ട് ചെയ്യുന്നു. ഒരു കൺസൾട്ടന്റിന്റെ ഏഴ് പ്രൊഫൈലുകൾ മിനിറ്റുകൾക്കുള്ളിൽ സസ്പെൻഡ് ചെയ്യപ്പെട്ടു; എല്ലാം കോവർക്കിംഗ്/വെർച്വൽ ഓഫീസ് വിലാസങ്ങളായിരുന്നു. ഇത് ഹോളിഡേ ബഗ്ഗാണോ മനഃപൂർവമായ നടപടിയാണോ എന്ന് ഗൂഗിൾ വ്യക്തമാക്കിയിട്ടില്ല.",
-      "why": "Local businesses and freelancers using shared or virtual addresses should double-check their profile details and watch for suspension notices.",
+      "date": "2026-12-29",
+      "cat": "Google Ads",
+      "title": "Google spells out lead form asset rules: $1,000 spend, verification, RSAs only",
+      "short": "Google's help page now lists spend, verification and bidding requirements for lead forms in ads.",
+      "summary": "Google expanded its help pages on lead form assets, which let a click on an ad headline open a sign-up form instead of a website. The form-opening format needs more than $1,000 account spend (or $15,000 across accounts), advertiser verification, responsive search ads and a conversion-focused bidding strategy. Forms can have up to 18 questions, but Google recommends 7 or fewer.",
+      "ml": "പരസ്യ ഹെഡ്‌ലൈനിൽ ക്ലിക്ക് ചെയ്താൽ വെബ്‌സൈറ്റിന് പകരം സൈൻ-അപ്പ് ഫോം തുറക്കുന്ന ലീഡ് ഫോം അസറ്റുകളെക്കുറിച്ചുള്ള ഹെൽപ്പ് പേജുകൾ ഗൂഗിൾ വിപുലീകരിച്ചു. ഈ ഫോർമാറ്റിന് അക്കൗണ്ടിൽ 1,000 ഡോളറിലധികം ചെലവ് (അല്ലെങ്കിൽ എല്ലാ അക്കൗണ്ടുകളിലുമായി 15,000 ഡോളർ), അഡ്വർടൈസർ വെരിഫിക്കേഷൻ, റെസ്പോൺസീവ് സെർച്ച് ആഡുകൾ, കൺവേർഷൻ-കേന്ദ്രീകൃത ബിഡ്ഡിംഗ് എന്നിവ വേണം. ഫോമിൽ 18 ചോദ്യങ്ങൾ വരെ ആകാം, പക്ഷേ 7 ഓ അതിൽ കുറവോ മതിയെന്ന് ഗൂഗിൾ ശുപാർശ ചെയ്യുന്നു.",
+      "why": "Small advertisers with low spend may not get the form-on-headline format, so plan lead generation with landing pages too.",
       "links": [
         {
           "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/reports-google-business-profile-suspensions-42863.html"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-28",
-      "cat": "Google Search",
-      "title": "Google adds autocomplete suggestions to AI Overviews and AI Mode",
-      "short": "Autocomplete now appears in the follow-up search box of AI Overviews and AI Mode.",
-      "summary": "Search Engine Roundtable reports that autocomplete suggestions started showing in the follow-up question box of AI Overviews and AI Mode around 25 December. This means people get suggested questions as they type their next query inside AI answers.",
-      "ml": "AI ഓവർവ്യൂസിലെയും AI മോഡിലെയും ഫോളോ-അപ്പ് ചോദ്യ ബോക്സിൽ ഡിസംബർ 25 മുതൽ ഓട്ടോകംപ്ലീറ്റ് നിർദേശങ്ങൾ കാണുന്നുണ്ടെന്ന് സെർച്ച് എൻജിൻ റൗണ്ട്ടേബിൾ റിപ്പോർട്ട് ചെയ്യുന്നു. AI ഉത്തരങ്ങൾക്കുള്ളിൽ അടുത്ത ചോദ്യം ടൈപ്പ് ചെയ്യുമ്പോൾ നിർദേശങ്ങൾ ലഭിക്കും.",
-      "why": "Writing content that answers natural follow-up questions can help you show up as people dig deeper in AI search.",
-      "links": [
+          "u": "https://www.seroundtable.com/google-ads-lead-form-assets-doc-42802.html"
+        },
         {
-          "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/google-ai-overviews-and-ai-mode-autocomplete-42860.html"
+          "t": "PPC Land",
+          "u": "https://ppc.land/google-wants-1-000-of-ad-spend-before-a-headline-can-open-a-form/"
         }
       ]
     },
@@ -55,17 +44,62 @@
       ]
     },
     {
-      "date": "2026-12-28",
-      "cat": "Google Search",
-      "title": "Google confirmed 10 search ranking updates in 2026",
-      "short": "Four core updates, five spam updates and one Discover core update were confirmed this year.",
-      "summary": "Search Engine Roundtable's 2026 infographic shows Google confirmed 10 ranking updates this year: four core updates, five spam updates and one Discover core update. It is a handy recap of how often rankings can shift.",
-      "ml": "ഈ വർഷം ഗൂഗിൾ 10 റാങ്കിംഗ് അപ്ഡേറ്റുകൾ സ്ഥിരീകരിച്ചു: നാല് കോർ, അഞ്ച് സ്പാം, ഒരു ഡിസ്കവർ കോർ അപ്ഡേറ്റ്. റാങ്കിംഗ് എത്ര തവണ മാറാം എന്നതിന്റെ നല്ലൊരു സംഗ്രഹമാണ് സെർച്ച് എൻജിൻ റൗണ്ട്ടേബിളിന്റെ ഈ ഇൻഫോഗ്രാഫിക്.",
-      "why": "Students can use it to learn when updates happen so they can explain traffic changes to clients.",
+      "date": "2026-12-29",
+      "cat": "Google Ads",
+      "title": "Google's 'Not a government website' label now appearing on real search ads",
+      "short": "The label, with a warning triangle, now shows on ads for government documents and services.",
+      "summary": "Google's policy that adds a 'Not a government website' disclosure has now been spotted on live Search ads. Google adds it automatically to ads promoting government documents or services unless the advertiser is certified as a government provider. Advertisers who help people with forms or applications may see this label on their ads.",
+      "ml": "'ഇത് സർക്കാർ വെബ്‌സൈറ്റ് അല്ല' എന്ന ഗൂഗിളിന്റെ ഡിസ്‌ക്ലോഷർ ഇപ്പോൾ യഥാർത്ഥ സെർച്ച് പരസ്യങ്ങളിൽ കണ്ടുതുടങ്ങി. സർക്കാർ രേഖകളോ സേവനങ്ങളോ പ്രോത്സാഹിപ്പിക്കുന്ന പരസ്യങ്ങളിൽ, പരസ്യദാതാവ് സർക്കാർ ദാതാവായി സർട്ടിഫൈ ചെയ്തിട്ടില്ലെങ്കിൽ ഗൂഗിൾ ഇത് സ്വയം ചേർക്കും. ഫോമുകളോ അപേക്ഷകളോ സഹായിക്കുന്ന പരസ്യദാതാക്കളുടെ പരസ്യങ്ങളിൽ ഈ ലേബൽ കണ്ടേക്കാം.",
+      "why": "If you run ads for services like forms, certificates or applications, expect this label to reduce clicks.",
       "links": [
         {
           "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/google-2026-algorithm-updates-infographic-42801.html"
+          "u": "https://www.seroundtable.com/google-ads-not-a-government-website-label-42865.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "cat": "SEO",
+      "title": "Mueller: avoid hosting your site on a GitHub domain; use your own domain",
+      "short": "Google may be cautious about content on github.io and might ignore sitemaps hosted there.",
+      "summary": "Google's John Mueller said a lot of weird or questionable content is hosted on GitHub domains, so Google may be more careful with what it finds there. A sitemap hosted on such a domain might not even be read. He advised getting your own long-term domain name and pointing it at your GitHub Pages site.",
+      "ml": "ഗിറ്റ്ഹബ് ഡൊമെയ്‌നുകളിൽ വിചിത്രവും സംശയാസ്പദവുമായ ഉള്ളടക്കം ധാരാളമുണ്ടെന്നും അതിനാൽ ഗൂഗിൾ അവിടെ കാണുന്നതിൽ കൂടുതൽ ശ്രദ്ധ പുലർത്തുമെന്നും ജോൺ മ്യൂലർ പറഞ്ഞു. അവിടെ ഹോസ്റ്റ് ചെയ്ത സൈറ്റ്മാപ്പ് വായിക്കപ്പെടണമെന്നുമില്ല. സ്വന്തം ഡൊമെയ്ൻ വാങ്ങി ഗിറ്റ്ഹബ് പേജസ് സൈറ്റിലേക്ക് പോയിന്റ് ചെയ്യാനാണ് ഉപദേശം.",
+      "why": "Students and freelancers with portfolio sites on free hosting should move to their own domain to rank better.",
+      "links": [
+        {
+          "t": "Search Engine Roundtable",
+          "u": "https://www.seroundtable.com/google-weird-questionable-github-42871.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "cat": "Google Ads",
+      "title": "Google tests store location labels on product images in AI Mode ads",
+      "short": "Sponsored product images in AI Mode may show the merchant's city and store distance.",
+      "summary": "An SEO spotted Google testing city-based merchant location labels on product images in sponsored results inside AI Mode. Similar labels already show in normal shopping results along with how far the store is. It is only a test and not everyone can see it yet.",
+      "ml": "AI മോഡിലെ സ്പോൺസേർഡ് ഫലങ്ങളിൽ ഉൽപ്പന്ന ചിത്രങ്ങളിൽ വ്യാപാരിയുടെ നഗരം കാണിക്കുന്ന ലേബലുകൾ ഗൂഗിൾ പരീക്ഷിക്കുന്നതായി ഒരാൾ കണ്ടെത്തി. സാധാരണ ഷോപ്പിംഗ് ഫലങ്ങളിൽ ഇത്തരം ലേബലുകളും സ്റ്റോറിലേക്കുള്ള ദൂരവും നേരത്തേ കാണിക്കുന്നുണ്ട്. ഇത് പരീക്ഷണം മാത്രമാണ്, എല്ലാവർക്കും ഇതുവരെ കാണാനാകില്ല.",
+      "why": "Local shops selling online should keep Merchant Center and Business Profile location details accurate.",
+      "links": [
+        {
+          "t": "Search Engine Roundtable",
+          "u": "https://www.seroundtable.com/google-ai-mode-location-tags-on-product-images-42799.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "cat": "Google Search",
+      "title": "Google adds autocomplete suggestions to AI Overviews and AI Mode",
+      "short": "Autocomplete now appears in the follow-up search box of AI Overviews and AI Mode.",
+      "summary": "Search Engine Roundtable reports that autocomplete suggestions started showing in the follow-up question box of AI Overviews and AI Mode around 25 December. This means people get suggested questions as they type their next query inside AI answers.",
+      "ml": "AI ഓവർവ്യൂസിലെയും AI മോഡിലെയും ഫോളോ-അപ്പ് ചോദ്യ ബോക്സിൽ ഡിസംബർ 25 മുതൽ ഓട്ടോകംപ്ലീറ്റ് നിർദേശങ്ങൾ കാണുന്നുണ്ടെന്ന് സെർച്ച് എൻജിൻ റൗണ്ട്ടേബിൾ റിപ്പോർട്ട് ചെയ്യുന്നു. AI ഉത്തരങ്ങൾക്കുള്ളിൽ അടുത്ത ചോദ്യം ടൈപ്പ് ചെയ്യുമ്പോൾ നിർദേശങ്ങൾ ലഭിക്കും.",
+      "why": "Writing content that answers natural follow-up questions can help you show up as people dig deeper in AI search.",
+      "links": [
+        {
+          "t": "Search Engine Roundtable",
+          "u": "https://www.seroundtable.com/google-ai-overviews-and-ai-mode-autocomplete-42860.html"
         }
       ]
     },
@@ -104,48 +138,6 @@
       ]
     },
     {
-      "date": "2026-12-24",
-      "cat": "Google Ads",
-      "title": "Google tests new AI ad formats and detailed ad summaries in AI Overviews",
-      "short": "Google is trying new ad types inside AI answers to win back falling click-through rates.",
-      "summary": "The Wall Street Journal reports Google is testing new ad formats in AI Overviews and AI Mode, including an 'Intentional Discovery' sponsored section with a Gemini-written reason why a product fits. Ads in AI Overviews are also showing longer descriptions. Advertisers cannot buy these placements directly yet and get little detailed data.",
-      "ml": "AI ഓവർവ്യൂസിലും AI മോഡിലും പുതിയ പരസ്യ ഫോർമാറ്റുകൾ ഗൂഗിൾ പരീക്ഷിക്കുന്നതായി വാൾ സ്ട്രീറ്റ് ജേണൽ റിപ്പോർട്ട് ചെയ്യുന്നു. ഒരു ഉൽപ്പന്നം എന്തുകൊണ്ട് യോജിക്കുന്നു എന്ന് ജെമിനി എഴുതിയ വിശദീകരണമുള്ള 'Intentional Discovery' എന്ന സ്പോൺസേഡ് വിഭാഗവും ഇതിലുണ്ട്. AI ഓവർവ്യൂസിലെ പരസ്യങ്ങളിൽ ദൈർഘ്യമേറിയ വിവരണങ്ങളും കാണുന്നു. ഈ സ്ഥാനങ്ങൾ ഇപ്പോൾ നേരിട്ട് വാങ്ങാൻ കഴിയില്ല, വിശദമായ ഡാറ്റയും കുറവാണ്.",
-      "why": "Clear, specific ad copy and landing pages will matter more as AI starts summarising offers, so small advertisers should keep their offers simple.",
-      "links": [
-        {
-          "t": "Search Engine Roundtable (WSJ report)",
-          "u": "https://www.seroundtable.com/google-new-ad-formats-in-ai-search-42818.html"
-        },
-        {
-          "t": "Search Engine Roundtable (detailed descriptions)",
-          "u": "https://www.seroundtable.com/google-ai-overviews-detailed-ad-descriptions-42843.html"
-        },
-        {
-          "t": "Search Engine Land",
-          "u": "https://searchengineland.com/google-tests-detailed-ad-summaries-in-ai-overviews-504993"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-24",
-      "cat": "Google Search Console",
-      "title": "Google's unannounced Search Console MCP server will be taken down, says Mueller",
-      "short": "Mueller says the unofficial Search Console MCP for AI assistants is 'not a supported interface'.",
-      "summary": "Google quietly ran an MCP server that lets AI assistants read Search Console data (clicks, impressions, CTR and position). John Mueller said it is not official and 'will be taken down', and advised using the normal Search Console API for anything lasting. Google has not said when it will go offline.",
-      "ml": "AI അസിസ്റ്റന്റുകൾക്ക് സെർച്ച് കൺസോൾ ഡാറ്റ (ക്ലിക്ക്, ഇംപ്രഷൻ, CTR, പൊസിഷൻ) വായിക്കാൻ കഴിയുന്ന ഒരു MCP സെർവർ ഗൂഗിൾ അറിയിപ്പില്ലാതെ പ്രവർത്തിപ്പിച്ചിരുന്നു. ഇത് ഔദ്യോഗികമല്ലെന്നും 'നീക്കം ചെയ്യും' എന്നും ജോൺ മ്യൂല്ലർ പറഞ്ഞു; സ്ഥിരമായ ആവശ്യങ്ങൾക്ക് സാധാരണ സെർച്ച് കൺസോൾ API ഉപയോഗിക്കാൻ അദ്ദേഹം നിർദ്ദേശിച്ചു. എപ്പോഴാണ് ഓഫ്‌ലൈൻ ആകുക എന്ന് ഗൂഗിൾ പറഞ്ഞിട്ടില്ല.",
-      "why": "If you build SEO reports with AI tools, rely on the official Search Console API so your workflow doesn't break.",
-      "links": [
-        {
-          "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/google-search-console-mcp-going-away-42854.html"
-        },
-        {
-          "t": "PPC Land",
-          "u": "https://ppc.land/google-left-a-search-console-door-open-for-ai-mueller-expects-it-to-shut/"
-        }
-      ]
-    },
-    {
       "date": "2026-12-21",
       "cat": "Meta Ads",
       "title": "Meta carousel ads now run in Reels by default; 28-day app value window added",
@@ -161,17 +153,17 @@
       ]
     },
     {
-      "date": "2026-12-23",
-      "cat": "Google Search · SEO",
-      "title": "Google warns: chasing fake 'mentions' to win in AI search isn't worth it",
-      "short": "Google says buying inauthentic web mentions for AI visibility 'isn't as helpful as it might seem'.",
-      "summary": "Google has warned that seeking inauthentic mentions across the web to appear in AI answers isn't as helpful as it might seem. It says its core ranking systems focus on high-quality content and other systems block spam, and its generative AI features depend on both. Search Engine Roundtable notes this comes as some publishers sell 'AI visibility' programs.",
-      "ml": "AI ഉത്തരങ്ങളിൽ വരാൻ വേണ്ടി വെബിൽ വ്യാജ 'മെൻഷനുകൾ' ഉണ്ടാക്കുന്നത് തോന്നുന്നത്ര പ്രയോജനകരമല്ലെന്ന് ഗൂഗിൾ മുന്നറിയിപ്പ് നൽകി. ഗൂഗിളിന്റെ കോർ റാങ്കിംഗ് സിസ്റ്റങ്ങൾ ഗുണമേന്മയുള്ള ഉള്ളടക്കത്തെയാണ് നോക്കുന്നതെന്നും സ്പാം തടയാൻ വേറെ സിസ്റ്റങ്ങളുണ്ടെന്നും, ജനറേറ്റീവ് AI ഫീച്ചറുകൾ ഇവ രണ്ടിനെയും ആശ്രയിക്കുന്നുവെന്നും ഗൂഗിൾ പറയുന്നു.",
-      "why": "Students and freelancers selling 'AI visibility' shortcuts should focus on genuine, helpful content instead of paid or fake mentions.",
+      "date": "2026-12-27",
+      "cat": "Google Business Profile",
+      "title": "Spike in Google Business Profile suspensions reported over Christmas",
+      "short": "Many businesses got suspension notices from about 23 Dec; Google hasn't explained why.",
+      "summary": "Search Engine Roundtable reports a large jump in Google Business Profile suspension notices starting around 23 December. One consultant saw seven profiles suspended within minutes, all with coworking or virtual-office addresses. Google hasn't said whether it is a holiday bug or an intentional sweep, and a tracking tool showed only a moderate rise.",
+      "ml": "ഡിസംബർ 23 മുതൽ ഗൂഗിൾ ബിസിനസ് പ്രൊഫൈൽ സസ്പെൻഷൻ നോട്ടീസുകളിൽ വലിയ വർധനയുണ്ടെന്ന് സെർച്ച് എൻജിൻ റൗണ്ട്ടേബിൾ റിപ്പോർട്ട് ചെയ്യുന്നു. ഒരു കൺസൾട്ടന്റിന്റെ ഏഴ് പ്രൊഫൈലുകൾ മിനിറ്റുകൾക്കുള്ളിൽ സസ്പെൻഡ് ചെയ്യപ്പെട്ടു; എല്ലാം കോവർക്കിംഗ്/വെർച്വൽ ഓഫീസ് വിലാസങ്ങളായിരുന്നു. ഇത് ഹോളിഡേ ബഗ്ഗാണോ മനഃപൂർവമായ നടപടിയാണോ എന്ന് ഗൂഗിൾ വ്യക്തമാക്കിയിട്ടില്ല.",
+      "why": "Local businesses and freelancers using shared or virtual addresses should double-check their profile details and watch for suspension notices.",
       "links": [
         {
           "t": "Search Engine Roundtable",
-          "u": "https://seroundtable.com/google-ai-visibility-site-reputation-abuse-42837.html"
+          "u": "https://www.seroundtable.com/reports-google-business-profile-suspensions-42863.html"
         }
       ]
     }
