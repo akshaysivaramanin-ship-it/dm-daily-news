@@ -1,25 +1,6 @@
 {
-  "updated": "2027-01-01T06:35:00+05:30",
+  "updated": "2027-01-02T06:40:00+05:30",
   "items": [
-    {
-      "date": "2026-12-30",
-      "cat": "Google Ads",
-      "title": "Google Ads to pause accounts running restricted ads without required certification",
-      "short": "From January 2027, Google will pause accounts serving restricted ads without valid certification.",
-      "summary": "Google expanded its account-pausing policy, which earlier covered only online gambling. Now any account serving ads for restricted content or features that need certification or verification can be paused. Deleting the ads will not lift the pause; the advertiser must get the required certification first. Enforcement starts in January 2027 and rolls out over the following weeks.",
-      "ml": "മുമ്പ് ഓൺലൈൻ ഗാംബ്ലിങ്ങിന് മാത്രം ബാധകമായിരുന്ന അക്കൗണ്ട് പോസ് നയം ഗൂഗിൾ വിപുലീകരിച്ചു. സർട്ടിഫിക്കേഷനോ വെരിഫിക്കേഷനോ ആവശ്യമുള്ള നിയന്ത്രിത ഉള്ളടക്കത്തിനോ ഫീച്ചറുകൾക്കോ പരസ്യം ചെയ്യുന്ന അക്കൗണ്ടുകൾ ഇനി പോസ് ചെയ്യപ്പെടാം. പരസ്യങ്ങൾ ഡിലീറ്റ് ചെയ്താൽ പോസ് മാറില്ല, ആവശ്യമായ സർട്ടിഫിക്കേഷൻ നേടണം. 2027 ജനുവരി മുതൽ നടപ്പാക്കൽ തുടങ്ങി അടുത്ത ആഴ്ചകളിൽ പൂർണമാകും.",
-      "why": "Freelancers managing client accounts in regulated niches should check certification now to avoid a sudden account pause.",
-      "links": [
-        {
-          "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/google-ads-pause-without-cert-42879.html"
-        },
-        {
-          "t": "Google Ads policy update",
-          "u": "https://support.google.com/adspolicy/answer/19018884?hl=en"
-        }
-      ]
-    },
     {
       "date": "2026-12-18",
       "cat": "Google Search · SEO",
@@ -46,79 +27,34 @@
     {
       "date": "2026-12-30",
       "cat": "Google Ads",
-      "title": "Google Ads now shows an Automated bidding option at ad group level",
-      "short": "Advertisers are spotting an 'Automated' bid option inside ad groups, though Google has not announced it.",
-      "summary": "An advertiser noticed a new 'Automated' option at ad group level, described as letting Google optimize the bid based on real-time auction dynamics. It was reported from a LinkedIn post and screenshot, and Google has not officially announced it. Account types and campaign types covered are not yet clear.",
-      "ml": "ആഡ് ഗ്രൂപ്പ് തലത്തിൽ 'Automated' എന്ന പുതിയ ബിഡ്ഡിങ് ഓപ്ഷൻ ഒരു പരസ്യദാതാവ് കണ്ടെത്തി. തത്സമയ ലേല സാഹചര്യം അനുസരിച്ച് ഗൂഗിൾ ബിഡ് ഒപ്റ്റിമൈസ് ചെയ്യുമെന്നാണ് വിവരണം. ലിങ്ക്ഡ്ഇൻ പോസ്റ്റിനെ ആശ്രയിച്ചുള്ള റിപ്പോർട്ടാണിത്, ഗൂഗിൾ ഔദ്യോഗികമായി പ്രഖ്യാപിച്ചിട്ടില്ല. ഏതൊക്കെ അക്കൗണ്ടുകൾക്കാണെന്ന് വ്യക്തമല്ല.",
-      "why": "It could make bid control simpler for small advertisers, but test it carefully since it is not officially confirmed.",
+      "title": "Google Ads to pause accounts running restricted ads without required certification",
+      "short": "From January 2027, Google will pause accounts serving restricted ads without valid certification.",
+      "summary": "Google expanded its account-pausing policy, which earlier covered only online gambling. Now any account serving ads for restricted content or features that need certification or verification can be paused. Deleting the ads will not lift the pause; the advertiser must get the required certification first. Enforcement starts in January 2027 and rolls out over the following weeks.",
+      "ml": "മുമ്പ് ഓൺലൈൻ ഗാംബ്ലിങ്ങിന് മാത്രം ബാധകമായിരുന്ന അക്കൗണ്ട് പോസ് നയം ഗൂഗിൾ വിപുലീകരിച്ചു. സർട്ടിഫിക്കേഷനോ വെരിഫിക്കേഷനോ ആവശ്യമുള്ള നിയന്ത്രിത ഉള്ളടക്കത്തിനോ ഫീച്ചറുകൾക്കോ പരസ്യം ചെയ്യുന്ന അക്കൗണ്ടുകൾ ഇനി പോസ് ചെയ്യപ്പെടാം. പരസ്യങ്ങൾ ഡിലീറ്റ് ചെയ്താൽ പോസ് മാറില്ല, ആവശ്യമായ സർട്ടിഫിക്കേഷൻ നേടണം. 2027 ജനുവരി മുതൽ നടപ്പാക്കൽ തുടങ്ങി അടുത്ത ആഴ്ചകളിൽ പൂർണമാകും.",
+      "why": "Freelancers managing client accounts in regulated niches should check certification now to avoid a sudden account pause.",
       "links": [
         {
           "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/google-ads-automated-bidding-ad-group-level-42874.html"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-30",
-      "cat": "Google Ads",
-      "title": "Gemini can connect to your Google Ads account to check performance",
-      "short": "You can ask Gemini about campaigns by linking Google Ads, and the option has existed for months.",
-      "summary": "Gemini can connect to Google Ads so you can ask about campaign status, performance or recommendations by mentioning @Google Ads. Your Ads account must be linked to the Google Account you use in Gemini. Google's help page says the connection is optional, and it has been possible since at least October 2026.",
-      "ml": "@Google Ads എന്ന് പരാമർശിച്ച് കാമ്പെയ്ൻ സ്റ്റാറ്റസ്, പെർഫോമൻസ്, ശുപാർശകൾ എന്നിവ ജെമിനിയോട് ചോദിക്കാൻ Google Ads കണക്ട് ചെയ്യാം. ജെമിനിയിൽ ഉപയോഗിക്കുന്ന ഗൂഗിൾ അക്കൗണ്ടുമായി പരസ്യ അക്കൗണ്ട് ലിങ്ക് ചെയ്തിരിക്കണം. ഈ കണക്ഷൻ ഓപ്ഷണലാണ്, 2026 ഒക്ടോബർ മുതൽ ലഭ്യമാണെന്ന് റിപ്പോർട്ട് പറയുന്നു.",
-      "why": "Students and freelancers can get quick account summaries, but should review data-sharing before linking client accounts.",
-      "links": [
+          "u": "https://www.seroundtable.com/google-ads-pause-without-cert-42879.html"
+        },
         {
-          "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/gemini-connect-to-google-ads-42864.html"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-30",
-      "cat": "Google Ads",
-      "title": "Google Ads 'AI-qualified call leads' conversion spotted in a live account",
-      "short": "A new call conversion that uses AI to judge call recordings has appeared in an ad account.",
-      "summary": "AI-qualified call leads is a Google Ads conversion action that uses AI to evaluate call recordings for buying intent, such as asking about services or scheduling a consultation. It needs call recording turned on. It was first documented in April 2026 and now an advertiser saw it live, seemingly as an upgrade of Calls from Ads.",
-      "ml": "കോൾ റെക്കോർഡിംഗുകൾ AI ഉപയോഗിച്ച് വിലയിരുത്തി വാങ്ങൽ താൽപര്യമുള്ള കോളുകൾ കണ്ടെത്തുന്ന പുതിയ കൺവേർഷൻ ആക്ഷനാണ് AI-qualified call leads. ഇതിന് കോൾ റെക്കോർഡിംഗ് ഓൺ ആയിരിക്കണം. 2026 ഏപ്രിലിൽ ഹെൽപ്പ് പേജിൽ വന്ന ഇത് ഇപ്പോൾ ഒരു പരസ്യ അക്കൗണ്ടിൽ ലൈവായി കണ്ടു.",
-      "why": "Local businesses that rely on phone enquiries can measure real leads instead of every call.",
-      "links": [
-        {
-          "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/google-ads-ai-qualified-call-leads-42870.html"
+          "t": "Google Ads policy update",
+          "u": "https://support.google.com/adspolicy/answer/19018884?hl=en"
         }
       ]
     },
     {
       "date": "2026-12-31",
       "cat": "SEO",
-      "title": "Mueller: noindex or 404 removes pages, but quality of the whole site must improve",
-      "short": "Google's John Mueller explains how to remove AI-generated pages and what else is needed.",
-      "summary": "Replying to a site owner with over 100,000 AI-generated pages, John Mueller said noindex and 404 both remove pages from Google's index, though recrawling can take months. URL removal tools only hide pages temporarily. He added that deleting low-quality pages is not enough; the rest of the site needs clear, significant improvement.",
-      "ml": "ഒരു ലക്ഷത്തിലധികം AI-നിർമിത പേജുകളുള്ള സൈറ്റ് ഉടമയ്ക്ക് മറുപടിയായി, noindex-ഉം 404-ഉം പേജുകളെ ഗൂഗിൾ ഇൻഡെക്സിൽ നിന്ന് നീക്കുമെന്ന് ജോൺ മ്യൂല്ലർ പറഞ്ഞു; റീക്രോൾ മാസങ്ങൾ എടുക്കാം. URL റിമൂവൽ ടൂൾ താൽക്കാലികമായി മറയ്ക്കുക മാത്രമാണ് ചെയ്യുന്നത്. മോശം പേജുകൾ നീക്കിയാൽ മാത്രം പോരാ, സൈറ്റിന്റെ ബാക്കി ഭാഗത്തും വ്യക്തമായ മെച്ചപ്പെടുത്തൽ വേണം.",
-      "why": "Anyone who mass-published thin AI content for clients should clean it up and improve quality, not just hide it.",
+      "title": "OpenAI bans Instagram links as ChatGPT ad destinations",
+      "short": "ChatGPT Ads policy now blocks Instagram URLs and direct messaging-chat links as landing pages.",
+      "summary": "OpenAI updated its ChatGPT Ads policy so ad links may not point to Instagram or directly to messaging chats or groups, even through redirects. Its help article tells advertisers not to use an Instagram URL or a link that redirects to Instagram. The change was added to OpenAI's documents a few days before it was reported.",
+      "ml": "ചാറ്റ്ജിപിടി പരസ്യങ്ങളുടെ നയം ഓപ്പൺഎഐ പുതുക്കി. പരസ്യത്തിന്റെ ലിങ്ക് ഇൻസ്റ്റഗ്രാമിലേക്കോ മെസേജിങ് ചാറ്റുകളിലേക്കോ ഗ്രൂപ്പുകളിലേക്കോ നേരിട്ട് പോകാൻ പാടില്ല, റീഡയറക്ട് വഴിയും പാടില്ല. ഇൻസ്റ്റഗ്രാം ലിങ്ക് ഉപയോഗിക്കരുതെന്ന് അവരുടെ ഹെൽപ്പ് ലേഖനം പറയുന്നു.",
+      "why": "If you plan to test ChatGPT Ads for clients, send people to your website landing page, not an Instagram profile.",
       "links": [
         {
           "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/google-ai-content-removal-42875.html"
-        },
-        {
-          "t": "John Mueller on Bluesky",
-          "u": "https://bsky.app/profile/johnmu.com/post/3n5ur7qwbat2l"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-18",
-      "cat": "Meta Ads",
-      "title": "Meta launches Muse Video 2 and Muse Image 2, planned for its ad creative tools",
-      "short": "Meta's new AI video model makes clips up to 30 seconds with sound and is headed for ad tools.",
-      "summary": "On December 16 Meta released Muse Video 2, which creates 4 to 30 second clips with synchronized sound, and Muse Image 2. Meta says they will power Advantage+ creative and Ads Creative Studio, but gave no date, markets or pricing for advertisers. Developers can already use them through the Meta Model API.",
-      "ml": "ഡിസംബർ 16-ന് മെറ്റ Muse Video 2 (ശബ്ദത്തോടുകൂടിയ 4 മുതൽ 30 സെക്കൻഡ് വരെ വീഡിയോ) യും Muse Image 2 വും പുറത്തിറക്കി. ഇവ Advantage+ creative, Ads Creative Studio എന്നിവയിൽ വരുമെന്ന് മെറ്റ പറയുന്നു, പക്ഷേ തീയതിയോ വിലയോ പ്രഖ്യാപിച്ചിട്ടില്ല. ഡെവലപ്പർമാർക്ക് Meta Model API വഴി ഇപ്പോൾ ഉപയോഗിക്കാം.",
-      "why": "Small businesses may soon make video ads without a shoot, so learn the basics of ad creative now.",
-      "links": [
-        {
-          "t": "PPC Land",
-          "u": "https://ppc.land/thirty-seconds-sound-included-metas-new-video-model-heads-for-ad-tools/"
+          "u": "https://www.seroundtable.com/openai-prohibits-instagram-urls-chatgpt-ads-42876.html"
         }
       ]
     },
@@ -142,6 +78,55 @@
       ]
     },
     {
+      "date": "2026-11-04",
+      "cat": "Meta Ads",
+      "title": "Meta Graph API v21.0 shuts down on January 21, 2027",
+      "short": "Apps and tools using Meta Graph/Marketing API v21.0 must upgrade before January 21, 2027.",
+      "summary": "Meta released Marketing API v27.0 in November and said v21.0 will be removed on January 21, 2027 and v22.0 on May 20, 2027. The new version also changes some defaults, such as product showcase possibly being on by default for new ads. Agencies and reporting tools that use old versions need to upgrade.",
+      "ml": "മെറ്റ നവംബറിൽ മാർക്കറ്റിങ് എപിഐ v27.0 പുറത്തിറക്കി. v21.0 2027 ജനുവരി 21-നും v22.0 2027 മെയ് 20-നും നീക്കം ചെയ്യുമെന്ന് അറിയിച്ചു. പുതിയ പതിപ്പിൽ ചില ഡിഫോൾട്ടുകളും മാറുന്നു. പഴയ പതിപ്പ് ഉപയോഗിക്കുന്ന ടൂളുകൾ അപ്ഗ്രേഡ് ചെയ്യണം.",
+      "why": "If your reporting tools or ad automations break around January 21, an outdated API version is the first thing to check.",
+      "links": [
+        {
+          "t": "PPC Land",
+          "u": "https://ppc.land/metas-api-v27-may-add-catalog-products-to-new-ads-by-default/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "cat": "Google Ads",
+      "title": "Google Ads now shows an Automated bidding option at ad group level",
+      "short": "Advertisers are spotting an 'Automated' bid option inside ad groups, though Google has not announced it.",
+      "summary": "An advertiser noticed a new 'Automated' option at ad group level, described as letting Google optimize the bid based on real-time auction dynamics. It was reported from a LinkedIn post and screenshot, and Google has not officially announced it. Account types and campaign types covered are not yet clear.",
+      "ml": "ആഡ് ഗ്രൂപ്പ് തലത്തിൽ 'Automated' എന്ന പുതിയ ബിഡ്ഡിങ് ഓപ്ഷൻ ഒരു പരസ്യദാതാവ് കണ്ടെത്തി. തത്സമയ ലേല സാഹചര്യം അനുസരിച്ച് ഗൂഗിൾ ബിഡ് ഒപ്റ്റിമൈസ് ചെയ്യുമെന്നാണ് വിവരണം. ലിങ്ക്ഡ്ഇൻ പോസ്റ്റിനെ ആശ്രയിച്ചുള്ള റിപ്പോർട്ടാണിത്, ഗൂഗിൾ ഔദ്യോഗികമായി പ്രഖ്യാപിച്ചിട്ടില്ല. ഏതൊക്കെ അക്കൗണ്ടുകൾക്കാണെന്ന് വ്യക്തമല്ല.",
+      "why": "It could make bid control simpler for small advertisers, but test it carefully since it is not officially confirmed.",
+      "links": [
+        {
+          "t": "Search Engine Roundtable",
+          "u": "https://www.seroundtable.com/google-ads-automated-bidding-ad-group-level-42874.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "cat": "SEO",
+      "title": "Mueller: noindex or 404 removes pages, but quality of the whole site must improve",
+      "short": "Google's John Mueller explains how to remove AI-generated pages and what else is needed.",
+      "summary": "Replying to a site owner with over 100,000 AI-generated pages, John Mueller said noindex and 404 both remove pages from Google's index, though recrawling can take months. URL removal tools only hide pages temporarily. He added that deleting low-quality pages is not enough; the rest of the site needs clear, significant improvement.",
+      "ml": "ഒരു ലക്ഷത്തിലധികം AI-നിർമിത പേജുകളുള്ള സൈറ്റ് ഉടമയ്ക്ക് മറുപടിയായി, noindex-ഉം 404-ഉം പേജുകളെ ഗൂഗിൾ ഇൻഡെക്സിൽ നിന്ന് നീക്കുമെന്ന് ജോൺ മ്യൂല്ലർ പറഞ്ഞു; റീക്രോൾ മാസങ്ങൾ എടുക്കാം. URL റിമൂവൽ ടൂൾ താൽക്കാലികമായി മറയ്ക്കുക മാത്രമാണ് ചെയ്യുന്നത്. മോശം പേജുകൾ നീക്കിയാൽ മാത്രം പോരാ, സൈറ്റിന്റെ ബാക്കി ഭാഗത്തും വ്യക്തമായ മെച്ചപ്പെടുത്തൽ വേണം.",
+      "why": "Anyone who mass-published thin AI content for clients should clean it up and improve quality, not just hide it.",
+      "links": [
+        {
+          "t": "Search Engine Roundtable",
+          "u": "https://www.seroundtable.com/google-ai-content-removal-42875.html"
+        },
+        {
+          "t": "John Mueller on Bluesky",
+          "u": "https://bsky.app/profile/johnmu.com/post/3n5ur7qwbat2l"
+        }
+      ]
+    },
+    {
       "date": "2026-12-27",
       "cat": "Google Search Console",
       "title": "Search Console AI reports now show clicks and CTR, plus social profiles",
@@ -157,21 +142,32 @@
       ]
     },
     {
-      "date": "2026-12-29",
+      "date": "2026-11-28",
       "cat": "Google Ads",
-      "title": "Google spells out lead form asset rules: $1,000 spend, verification, RSAs only",
-      "short": "Google's help page now lists spend, verification and bidding requirements for lead forms in ads.",
-      "summary": "Google expanded its help pages on lead form assets, which let a click on an ad headline open a sign-up form instead of a website. The form-opening format needs more than $1,000 account spend (or $15,000 across accounts), advertiser verification, responsive search ads and a conversion-focused bidding strategy. Forms can have up to 18 questions, but Google recommends 7 or fewer.",
-      "ml": "പരസ്യ ഹെഡ്‌ലൈനിൽ ക്ലിക്ക് ചെയ്താൽ വെബ്‌സൈറ്റിന് പകരം സൈൻ-അപ്പ് ഫോം തുറക്കുന്ന ലീഡ് ഫോം അസറ്റുകളെക്കുറിച്ചുള്ള ഹെൽപ്പ് പേജുകൾ ഗൂഗിൾ വിപുലീകരിച്ചു. ഈ ഫോർമാറ്റിന് അക്കൗണ്ടിൽ 1,000 ഡോളറിലധികം ചെലവ് (അല്ലെങ്കിൽ എല്ലാ അക്കൗണ്ടുകളിലുമായി 15,000 ഡോളർ), അഡ്വർടൈസർ വെരിഫിക്കേഷൻ, റെസ്പോൺസീവ് സെർച്ച് ആഡുകൾ, കൺവേർഷൻ-കേന്ദ്രീകൃത ബിഡ്ഡിംഗ് എന്നിവ വേണം. ഫോമിൽ 18 ചോദ്യങ്ങൾ വരെ ആകാം, പക്ഷേ 7 ഓ അതിൽ കുറവോ മതിയെന്ന് ഗൂഗിൾ ശുപാർശ ചെയ്യുന്നു.",
-      "why": "Small advertisers with low spend may not get the form-on-headline format, so plan lead generation with landing pages too.",
+      "title": "Google merges AdSense for Search and Search ads rules from January 17, 2027",
+      "short": "A single unified policy replaces per-page ad caps, effective January 17, 2027.",
+      "summary": "Google will combine its AdSense for Search and Search ads policies into one rulebook on January 17, 2027. Fixed caps like three ad units per desktop page go away, but new bans cover ads over empty results pages and repeated ads. Paid results also cannot outnumber organic ones.",
+      "ml": "അഡ്സെൻസ് ഫോർ സെർച്ച്, സെർച്ച് ആഡ്സ് നയങ്ങൾ 2027 ജനുവരി 17-ന് ഗൂഗിൾ ഒറ്റ നയമാക്കും. ഒരു പേജിലെ ഫിക്സഡ് പരസ്യ പരിധികൾ ഒഴിവാകും. ഒഴിഞ്ഞ ഫലപേജിലെ പരസ്യങ്ങൾക്കും ആവർത്തിച്ചുള്ള പരസ്യങ്ങൾക്കും വിലക്ക് വരും. പരസ്യ ഫലങ്ങൾ ഓർഗാനിക് ഫലങ്ങളേക്കാൾ കൂടരുത്.",
+      "why": "Bloggers and site owners who earn from search ads should review their page layouts before the date.",
       "links": [
         {
-          "t": "Search Engine Roundtable",
-          "u": "https://www.seroundtable.com/google-ads-lead-form-assets-doc-42802.html"
-        },
+          "t": "PPC Land",
+          "u": "https://ppc.land/google-drops-fixed-ad-limits-from-adsense-search-rules-in-january/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "cat": "Google Ads",
+      "title": "Google Analytics to share European visitor IP addresses with Google Ads from Feb 1, 2027",
+      "short": "For linked accounts in EEA, UK and Switzerland, IPs flow to Google Ads from February 1, 2027.",
+      "summary": "Google Analytics told users that from February 1, 2027 IP addresses collected in the EEA, UK and Switzerland will be passed to linked Google Ads accounts for measurement and personalization. Site owners stay responsible for consent under Google's EU User Consent Policy. Server-side tagging can limit what is sent.",
+      "ml": "2027 ഫെബ്രുവരി 1 മുതൽ യൂറോപ്പ്, യുകെ, സ്വിറ്റ്സർലൻഡ് എന്നിവിടങ്ങളിലെ സന്ദർശകരുടെ ഐപി വിലാസങ്ങൾ ലിങ്ക് ചെയ്ത ഗൂഗിൾ ആഡ്സ് അക്കൗണ്ടുകളിലേക്ക് പോകും. സമ്മതം നേടേണ്ട ഉത്തരവാദിത്വം സൈറ്റ് ഉടമകൾക്കാണ്.",
+      "why": "If you run ads for clients targeting European visitors, check your consent setup before February 1.",
+      "links": [
         {
           "t": "PPC Land",
-          "u": "https://ppc.land/google-wants-1-000-of-ad-spend-before-a-headline-can-open-a-form/"
+          "u": "https://ppc.land/google-ads-gets-european-visitor-ip-addresses-from-analytics-in-2027/"
         }
       ]
     }
